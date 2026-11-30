@@ -1,0 +1,827 @@
+\chapter{Ejercicios}
+%======================================================================
+\section*{Hoja de Problemas N.\textsuperscript{o} 1}
+%======================================================================
+
+\subsection*{Subvariedades proyectivas}
+\begin{enumerate}
+    \item Demostrar que por dos puntos distintos de un espacio proyectivo pasa una única recta (primer axioma de la geometría de Euclides).
+    \item Demostrar que la condición necesaria y suficiente para que tres puntos de un espacio proyectivo estén alineados es que los vectores que los representan sean linealmente dependientes.
+    \item Sea $X$ un subconjunto de un espacio proyectivo $\mathbb{P}$. Demostrar que $X$ es una subvariedad lineal si y sólo si para cualesquiera dos puntos $x, y \in X$ la recta que generan está contenida en $X$.
+    \item Demostrar que dos rectas diferentes de un plano proyectivo siempre se cortan.
+    \item Encontrar la condición necesaria y suficiente para que dos rectas de un espacio proyectivo no se corten.
+    \item Demostrar que una recta y un hiperplano proyectivos siempre se cortan.
+\end{enumerate}
+
+\subsection*{Dimensión}
+\begin{enumerate}[resume]
+    \item Sean $X$ e $Y$ dos variedades proyectivas de un espacio proyectivo $\mathbb{P}$ tales que $\dim X + \dim Y \ge \dim \mathbb{P}$. Probar que $X$ e $Y$ se cortan.
+    \item Demostrar que si los puntos $p_0, p_1, \dots, p_m \in \mathbb{P}_n$ verifican que $p_i$ no yace en la subvariedad proyectiva definida por $p_0, \dots, p_{i-1}$ para todo $0 < i \le m$, entonces $m \le n$.
+    \item Sea $\mathbb{P}$ un espacio proyectivo y $X$ e $Y$ dos subvariedades proyectivas de $\mathbb{P}$ que no se cortan. Demostrar que $X + Y = \mathbb{P}$ si y sólo si $\dim X + \dim Y = \dim \mathbb{P} - 1$.
+    \item Sea $H$ un hiperplano de un espacio proyectivo $\mathbb{P}$. Probar que si una subvariedad $X$ de $\mathbb{P}$ no está contenida en $H$, entonces $\dim(H \cap X) = \dim X - 1$ y por lo tanto $H \cap X$ es un hiperplano de $X$.
+    \item Encontrar la menor dimensión de un espacio proyectivo en el que existan dos planos que no se corten.
+    \item Sea $X \subset \mathbb{P}$ una variedad proyectiva de dimensión $d$, y $a \in \mathbb{P}$ un punto no contenido en ella. Probar que la unión de las rectas $x + a$ con $x \in X$ es una variedad proyectiva de dimensión $d+1$.
+    \item Demostrar que dadas tres rectas cualesquiera $r$, $s$ y $t$ de $\mathbb{P}^4$ que no están contenidas en un mismo hiperplano y que son disjuntas dos a dos, existe una recta única que corta a las tres rectas $r$, $s$ y $t$.
+    \item Demostrar que tres rectas de un plano proyectivo $\mathbb{P}$ forman un triángulo si y sólo si son tres puntos no alineados del plano proyectivo dual $\mathbb{P}^*$.
+\end{enumerate}
+
+\newpage
+%======================================================================
+\section*{Hoja de Problemas N.\textsuperscript{o} 2}
+%======================================================================
+
+\subsection*{Proyectividades (sin uso de sistemas de referencia)}
+\begin{enumerate}
+    \item Sea $\tau \colon \mathbb{P} \longrightarrow \mathbb{P}$ una proyectividad inducida por la aplicación lineal $T \colon V \longrightarrow V$. Probar que un punto $P = \pi(v)$ de $\mathbb{P}$ es fijo por $\tau$ si y sólo si $v$ es un vector propio de $T$.
+    \item Construir una proyectividad $\sigma \colon \mathbb{P}^n \longrightarrow \mathbb{P}^n$ distinta de la identidad que deje fijos $n+1$ puntos de $\mathbb{P}^n$ que sean proyectivamente independientes.
+    \item Probar que dos proyectividades entre rectas proyectivas son iguales si y sólo si coinciden en tres puntos distintos.
+    \item Probar que si una proyectividad $\sigma \colon \mathbb{P}^n \longrightarrow \mathbb{P}^n$ tiene un hiperplano invariante $H$ y dos puntos fijos $x, y$ que no estén en $H$, entonces tiene una recta de puntos fijos.
+    \item Sea $\varphi \colon \mathbb{P}^n \to \mathbb{P}^m$ una aplicación proyectiva con centro $Z \subset \mathbb{P}^n$ (es decir, está definida en $\mathbb{P}^n \setminus Z$) e imagen $Y \subset \mathbb{P}^m$. Demostrar que $\dim \mathbb{P}^n - \dim Z = \dim Y + 1$ y deducir que una aplicación proyectiva constante no puede estar definida en todo el espacio $\mathbb{P}^n$ salvo que $\mathbb{P}^n$ se reduzca a un punto.
+    \item Sean $r$ y $s$ dos rectas de $\mathbb{P}^3$ que se cruzan, y $f \colon r \to r$ y $g \colon s \to s$ dos proyectividades. Demostrar que existen infinitas proyectividades $\sigma \colon \mathbb{P}^3 \to \mathbb{P}^3$ tales que $\sigma|_r = f$ y $\sigma|_s = g$.
+    \item Encontrar una proyectividad $\sigma \colon \mathbb{P}(\mathbb{R}^2) \to \mathbb{P}(\mathbb{R}^2)$ tal que $\sigma^2 = \mathrm{Id}$ pero no exista ninguna aplicación lineal $\phi \colon \mathbb{R}^2 \to \mathbb{R}^2$ que la induzca y cumpla que $\phi^2 = \mathrm{Id}$.
+    \item Construir una proyectividad del espacio proyectivo real $\mathbb{P}(\mathbb{R}^4)$ que no tenga puntos fijos.
+\end{enumerate}
+
+\subsection*{Coordenadas homogéneas}
+\begin{enumerate}[resume]
+    \item Se consideran en el plano proyectivo $\mathbb{P}^2$ los cuatro puntos
+    \[
+        a_0 = (1:0:1), \quad a_1 = (0:2:1), \quad a_2 = (0:0:1), \quad a_3 = (1:-1:0).
+    \]
+    \begin{enumerate}[label=(\alph*)]
+        \item Comprobar que $\mathcal{R} = \{a_0, a_1, a_2; a_3\}$ es una referencia proyectiva, y buscar una base asociada a ella.
+        \item Calcular las coordenadas homogéneas respecto a $\mathcal{R}$ de los puntos $(1:-2:1)$ y $(1:-1:-1)$.
+        \item Calcular las coordenadas homogéneas respecto a $\mathcal{R}$ de un punto arbitrario $(x_0:x_1:x_2)$.
+    \end{enumerate}
+
+    \item Comprobar que los tres puntos $(1:2:2)$, $(3:1:4)$, $(2:1:2)$ de $\mathbb{P}^2$ están alineados, y determinar una ecuación de la recta que pasa por ellos.
+
+    \item En el plano proyectivo $\mathbb{P}^2$ se pide hallar:
+    \begin{enumerate}[label=(\alph*)]
+        \item El punto de intersección de la recta $r$ que pasa por los puntos $(3:1:2)$, $(1:-5:3)$ y la recta $s$ de ecuación $2x_0 - 3x_1 - 4x_2 = 0$.
+        \item La ecuación de la recta que pasa por el punto $(1:2:2)$ y el punto de corte de las rectas $2x_0 - 3x_1 + 7x_2 = 0$ y $5x_0 + 2x_2 = 0$.
+    \end{enumerate}
+
+    \item Se consideran en el plano proyectivo $\mathbb{P}^2$ las dos referencias proyectivas
+    \begin{align*}
+        \mathcal{R} &= \{(2:0:-1), (1:-1:0), (1:-1:1); (1:0:-1)\}, \\
+        \mathcal{R}' &= \{(1:1:1), (0:1:1), (1:0:1); (2:2:3)\}.
+    \end{align*}
+    Se considera asimismo la recta $r \subset \mathbb{P}^2$ que pasa por los puntos $a$ y $b$, cuyas coordenadas homogéneas respecto de la primera referencia son $(1:0:1)$ y $(2:1:0)$, respectivamente.
+    \begin{enumerate}[label=(\alph*)]
+        \item Calcular una ecuación de $r$ respecto de $\mathcal{R}$.
+        \item Calcular las coordenadas de $a$ y $b$ respecto de $\mathcal{R}'$, y la ecuación de $r$ respecto de $\mathcal{R}'$.
+        \item Calcular las ecuaciones del cambio de referencia de $\mathcal{R}'$ a $\mathcal{R}$.
+        \item Utilizar las ecuaciones de cambio de referencia para obtener la ecuación de $r$ respecto de $\mathcal{R}'$ a partir de la ecuación respecto de $\mathcal{R}$.
+    \end{enumerate}
+
+    \item En $\mathbb{P}^4$ se considera la subvariedad $X$ generada por los puntos
+    \[
+        (1:0:-1:0:1), \quad (0:1:0:1:-1), \quad (2:2:-2:1:2),
+    \]
+    y la subvariedad $Y$ de ecuaciones $x_0 - x_1 + x_4 = 0 = 2x_0 + x_2 - x_3$. Determinar las subvariedades $X \cap Y$ y $X + Y$.
+
+    \item Sea $\mathcal{R} = \{a_0, a_1, a_2; a_3\}$ una referencia proyectiva de $\mathbb{P}^2$.
+    \begin{enumerate}[label=(\alph*)]
+        \item Mostrar que cualquier reordenación suya $\mathcal{R}'$ es también una referencia proyectiva.
+        \item Calcular la matriz del cambio de referencia entre dos reordenaciones cualesquiera. ¿Se obtiene siempre la misma matriz? ¿Se obtienen siempre matrices distintas?
+    \end{enumerate}
+
+    \item En el espacio proyectivo $\mathbb{P}^3$ hallar:
+    \begin{enumerate}[label=(\alph*)]
+        \item La ecuación del plano que contiene a la recta $r \equiv x_0 - x_1 + x_2 = 0 = x_1 - 2x_2 + x_3$ y al punto $p = (1:2:0:1)$.
+        \item La ecuación del plano que pasa por los puntos $(1:0:1:1)$, $(1:0:3:2)$ y $(5:2:0:1)$.
+        \item Las ecuaciones de la recta que se obtiene al cortar el plano del apartado (a) % Nota: en el PDF original aparece "(2)"
+        con el plano que pasa por los puntos $(1:1:1:2)$, $(1:0:0:1)$ y $(0:0:1:0)$.
+    \end{enumerate}
+
+    \item Se consideran en $\mathbb{P}^3$ los puntos $a = (1:2:-1:1)$, $a' = (1:-1:2:-1)$, $b = (3:0:1:1)$ y $b' = (-1:1:0:k)$ donde $k$ es un escalar. Sean $r$ la recta que pasa por $a$ y $a'$ y $s$ la que pasa por $b$ y $b'$. Determinar $k$ para que $r \cap s = \emptyset$ y calcular $r + s$.
+
+    \item En cada uno de los casos siguientes encontrar una ecuación de la recta del plano proyectivo complejo $\mathbb{P}^2(\mathbb{C})$ que pasa por los dos puntos dados:
+    \begin{enumerate}[label=(\alph*)]
+        \item $(-1:1:1)$, $(1:3:2i)$;
+        \item $(1:1:\text{?})$, $(i:1:1)$; % Nota: revisar la tercera coordenada del primer punto en el PDF original
+        \item $(1:1:2i)$, $(1:2:2i)$;
+        \item $(1:1:\text{?})$, $(1:1:\text{?})$. % Nota: revisar las terceras coordenadas en el PDF original
+    \end{enumerate}
+
+    \item Determinar si las rectas siguientes de $\mathbb{P}^3$ se cruzan o son incidentes:
+    \[
+        r \equiv x_0 - x_1 + x_2 = 0 = x_1 - 2x_2 + x_3, \qquad s \equiv x_0 + x_2 - 3x_3 = 0 = x_0 - 2x_1 - 2x_2.
+    \]
+
+    \item En $\mathbb{P}^3$ sea $(X, Y, Z, T; E)$ un sistema de referencia y $P = (a:b:c:d)$ un punto tal que $a \cdot b \cdot c \cdot d \neq 0$. Calcular:
+    \begin{enumerate}[label=(\alph*)]
+        \item Ecuaciones de la recta $TP$.
+        \item La ecuación del plano $ZTP$.
+        \item La proyección de la recta $PE$ desde $T$ sobre el plano $XYZ$.
+    \end{enumerate}
+\end{enumerate}
+
+\subsection*{Dualidad y radiaciones}
+\begin{enumerate}[resume]
+    \item Formular en el espacio proyectivo dual los enunciados de los problemas 1 al 7 y el 14 de la Hoja 1.
+    \item Dada la subvariedad de $\mathbb{P}(\mathbb{R}^4)$ definida por $x - y + z = 0$ y $z - 2t + x = 0$, calcular las ecuaciones implícitas de la subvariedad de $\mathbb{P}^*(\mathbb{R}^4)$ que le corresponde por incidencia.
+    \item En $\mathbb{P}^2$ sean los puntos $A = (1:0:2)$ y $B = (1:2:1)$. Calcular la subvariedad base de la radiación del espacio dual que los contiene, interpretando dichos puntos como rectas en el plano proyectivo dual.
+    \item En $\mathbb{P}^2$ sean las rectas
+    \[
+        r_1 \equiv x + y + z = 0 \qquad \text{y} \qquad r_2 \equiv x - y + 2z = 0.
+    \]
+    Dar la ecuación del haz de rectas al que pertenecen dichas rectas y la subvariedad base de dicho haz.
+    \item Dados los planos
+    \[
+        \pi_1 \equiv x - y + z + t = 0 \qquad \text{y} \qquad \pi_2 \equiv 2x - y - z - t = 0,
+    \]
+    decidir si $\pi_1$ y $\pi_2$ forman parte de alguna radiación en $\mathbb{P}^3$. En caso afirmativo calcular la subvariedad base de dicha radiación y dar la ecuación de la radiación.
+    \item Probar que los siguientes planos en $\mathbb{P}^3$ forman un haz y calcular la subvariedad base de la radiación:
+    \begin{align*}
+        \omega_1 &\equiv 3x - 3y + z - 5t = 0, \\
+        \omega_2 &\equiv 5x + 3y - 5z + t = 0, \\
+        \omega_3 &\equiv 3x + 3y - 4z + 2t = 0.
+    \end{align*}
+\end{enumerate}
+
+\newpage
+%======================================================================
+\section*{Hoja de Problemas N.\textsuperscript{o} 3}
+%======================================================================
+
+\subsection*{Proyectividades (utilizando sistemas de referencia)}
+\begin{enumerate}
+    \item Dado el endomorfismo $T$ de $\mathbb{R}^4$ de ecuaciones
+    \begin{align*}
+        x' &= \alpha y - z + t, \\
+        y' &= x + (1 + \alpha)t, \\
+        z' &= x - y - t, \\
+        t' &= \alpha x - y + z,
+    \end{align*}
+    determinar para qué valores del parámetro $\alpha$, $T$ induce una proyectividad definida en todo $\mathbb{P}(\mathbb{R}^4)$.
+
+    \item Dados los sistemas de referencia en $\mathbb{P}^1$
+    \[
+        \{\{5,0\}, \{1,-1\}; \{2,-1\}\}, \qquad \{\{1,-1\}, \{3,-1\}; \{-2,0\}\},
+    \]
+    dar una proyectividad que transforma el primero en el segundo.
+
+    \item Determinar la proyectividad del plano proyectivo real $\mathbb{P}^2$ que transforma los puntos $(1,0,0)$, $(1,-1,0)$, $(0,2,-1)$ y $(3,-3,1)$ en los puntos $(1,0,1)$, $(0,2,1)$, $(0,0,1)$ y $(1,-1,0)$, respectivamente.
+
+    \item En el plano proyectivo $\mathbb{P}^2$ tenemos dos cuaternas de rectas $\{r_i\}_{i=1,\dots,4}$ y $\{r_i'\}_{i=1,\dots,4}$ tales que ninguna de ellas contiene tres rectas concurrentes. Probar que existe exactamente una proyectividad $\varphi \colon \mathbb{P}^2 \to \mathbb{P}^2$ cumpliendo $\varphi(r_i) = r_i'$ para todo $i \in \{1,2,3,4\}$.
+
+    \item Una proyectividad del plano proyectivo real $\mathbb{P}^2$ transforma las rectas de ecuaciones $x_0 = 0$, $x_1 = 0$, $x_2 = 0$ en las rectas de ecuaciones $x_0 - x_1 + x_2 = 0$, $x_0 + 2x_2 = 0$, $x_0 + x_1 = 0$, respectivamente. Además deja fijo el punto $(1,1,1)$. Determinar la expresión analítica de dicha proyectividad.
+
+    \item Sean $a_0$, $a_1$, $a_2$ y $a_3$ cuatro puntos distintos del plano proyectivo real $\mathbb{P}^2$ tales que la variedad proyectiva $a_0 + a_1 + a_2$ no pasa por $a_3$. Demostrar que existe una proyectividad de $\mathbb{P}^2$ que transforma los puntos $a_0$, $a_1$, $a_2$ y $a_3$ en los puntos $a_1$, $a_2$, $a_0$ y $a_3$, respectivamente. ¿Es única esa proyectividad?
+
+    \item Sea $\mathcal{R} = \{a_0, a_1, a_2, a_3; a_4\}$ la referencia proyectiva estándar de $\mathbb{P}^3$, y se consideran los puntos $b_1 = (1,1,0,1)$, $b_4 = (2,1,1,0)$. Mostrar que $\mathcal{R}' = \{a_0, b_1, a_2, a_3; b_4\}$ es una referencia proyectiva, y calcular respecto de ella las ecuaciones de la proyectividad $\varphi \colon \mathbb{P}^3 \to \mathbb{P}^3$ tal que $\varphi(a_0) = (1,-1,0,1)$, $\varphi(a_1) = (1,0,1,0)$, $\varphi(a_2) = (0,0,1,1)$, $\varphi(a_3) = a_3$, $\varphi(a_4) = a_1$.
+
+    \item Sea $\varphi$ una proyectividad de un plano proyectivo $\mathbb{P}^2$ en sí mismo, tal que existen tres puntos no alineados $a, b, c \in \mathbb{P}^2$ tales que
+    \[
+        \varphi(a) \in b+c, \qquad \varphi(b) \in a+c, \qquad \varphi(c) \in a+b.
+    \]
+    Probar que para todo punto $p \in \mathbb{P}^2$ los tres puntos $p$, $\varphi(p)$ y $\varphi^3(p)$ están alineados. (Hacer los cálculos en un sistema de referencia en el que las coordenadas homogéneas de los puntos $a, b, c, \varphi(a), \varphi(b)$ sean $(1,0,0)$, $(0,1,0)$, $(0,0,1)$, $(0,1,1)$, $(1,0,1)$, respectivamente).
+
+    \item Hallar las ecuaciones de la proyectividad $\varphi \neq \mathrm{Id}$ del plano proyectivo $\mathbb{P}_{\mathbb{R}}^2$ que tiene por puntos fijos a $(1,0,0)$, todos los de la recta $x_0 = 0$ y además cumple $\varphi^2(p) = p$ para todo punto $p$ de la recta $x_2 = 0$.
+
+    \item Estudiar si la aplicación proyectiva $\varphi \colon \mathbb{P}^3 \to \mathbb{P}^3$ de ecuaciones
+    \[
+        \begin{cases}
+            \rho x_0' = x_0, \\
+            \rho x_1' = x_3, \\
+            \rho x_2' = x_2, \\
+            \rho x_3' = x_3,
+        \end{cases}
+    \]
+    es una proyección. Calcular las imágenes y las imágenes inversas del punto $p = (1,-1,0,-1)$ y de la recta $r \equiv x_1 = 0 = x_0 + x_2 + x_3$.
+
+    \item Determinar las ecuaciones de la proyección de $\mathbb{P}^3$ sobre el plano de ecuación $x_0 + x_1 + x_2 + x_3 = 0$, de centro $Z = (1,0,1,0)$. Determinar también las ecuaciones de la imagen inversa del punto $(1,1,-1,-1)$ y del hiperplano $x_0 + x_1 = 0$.
+
+    \item Utilizar el teorema de Desargues para mostrar cómo trazar una recta que pasa por un punto dado y por la intersección de dos rectas que se cortan fuera de los límites de la hoja de papel.
+
+    \item En el plano proyectivo real $\mathbb{P}^2$ se consideran las referencias proyectivas $\mathcal{R} = \{a_0, a_1, a_2; a_3\}$ y $\mathcal{R}' = \{a_2, a_3, a_1; a_0\}$. Determinar, respecto de la referencia proyectiva $\mathcal{R}$, la expresión analítica de la homografía que transforma $\mathcal{R}$ en $\mathcal{R}'$. Determinar la expresión analítica de la misma homografía respecto de la referencia $\mathcal{R}'' = \{a_3, a_2, a_0; a_1\}$.
+
+    \item En $\mathbb{P}^2$ se consideran el punto $a = (1,2,1)$ y la recta $r \equiv x_0 + x_1 - x_2 = 0$. Encontrar la expresión analítica de la proyección de centro $a$ e imagen $r$.
+
+    \item En el espacio proyectivo real $\mathbb{P}^3$ se consideran las rectas $r$ de ecuaciones $x_0 - x_1 + x_2 + 2x_3 = 0 = x_1 - 2x_2 + x_3$ y $r'$ de ecuaciones $x_0 + x_2 = 0 = x_1 - x_2 + x_3$. Hallar la expresión analítica de la proyección de $\mathbb{P}^3$ sobre la recta $r'$, de centro la recta $r$.
+\end{enumerate}
+
+\newpage
+%======================================================================
+\section*{Hoja de Problemas N.\textsuperscript{o} 4}
+%======================================================================
+
+\subsection*{Razón doble}
+\begin{enumerate}
+    \item Sean $P_1, P_2, P_3, P_4$ cuatro puntos distintos de una recta proyectiva con coordenadas homogéneas $(x_i, y_i)$ respectivamente (respecto de un sistema de referencia proyectivo). Calcular la expresión analítica de la razón doble $(P_1, P_2; P_3, P_4)$.
+    
+    Repetir ahora en términos de coordenadas afines. Interpretar el resultado en el caso de la recta proyectiva real.
+
+    \item Sean $P_1, P_2, P_3, P_4$ y $Q_1, Q_2, Q_3, Q_4$ dos conjuntos de cuatro puntos distintos de una recta proyectiva. Demostrar que $(P_1, P_2; P_3, P_4) = (Q_1, Q_2; Q_3, Q_4)$ si y sólo si existe $\tau \in \mathrm{PGL}(1)$ tal que $\tau(P_i) = Q_i$ para todo $i$.
+
+    \item Dado un sistema de referencia $\{P_0, \dots, P_n; U\}$, para cada punto $P \in \mathbb{P}^n$ no incidente con las caras del sistema de referencia, se define el punto
+    \[
+        P_{i,j} = (P_0 + \dots + \widehat{P}_i + \dots + \widehat{P}_j + \dots + P_n + P) \cap (P_i + P_j).
+    \]
+    Si las coordenadas homogéneas de $P$ en dicho sistema de referencia son $(x_0 : \dots : x_n)$, demostrar que
+    \[
+        (P_i, P_j; U_{i,j}, P_{i,j}) = \frac{x_i}{x_j}.
+    \]
+    ¿Qué ocurre si el punto $P$ está en alguna de las caras del sistema de referencia? Demostrar que los conjugados armónicos de los puntos $\{P_i, P_j, U_{i,j}\}$ yacen en el hiperplano $U^*$ del sistema de referencia dual al dado.
+    
+    Interpretar este resultado en un espacio afín con un sistema de referencia afín y las coordenadas afines.
+
+    \item Dados los puntos $(5,0)$, $(1,-1)$ y $(0,3)$ de $\mathbb{P}^1$, calcular su conjugado armónico.
+
+    \item Dados los puntos $(5,0)$, $(1,1)$, $(2,1)$ y $(0,3)$ de $\mathbb{P}^1$, calcular su razón doble.
+
+    \item Se consideran en $\mathbb{P}^1$ los cuatro puntos $A = (1,-1)$, $B = (3,-1)$, $C = (1,0)$ y $D = (2,1)$.
+    \begin{enumerate}[label=(\alph*)]
+        \item Calcular la razón doble $(A,B;C,D)$.
+        \item Dado un escalar $k$, hallar el punto $D_k \in \mathbb{P}^1$ tal que $(A,B;C,D_k) = k$.
+    \end{enumerate}
+
+    \item En el plano proyectivo real $\mathbb{P}^2$ se consideran los puntos $A = (1,-1,0)$, $B = (0,1,-1)$ y $C = (1,1,-2)$. Hallar otros dos puntos $C'$ y $D$ tales que $(A,B;C,D) = -1/2$ y $(A,B;C',D) = -2/3$.
+
+    \item \textbf{Propiedad fundamental del cuadrivértice.} Sean $A, B, C$ tres puntos alineados en $\mathbb{P}^2$. Probar que la siguiente construcción geométrica nos proporciona el conjugado armónico, $Z$, de $C$ respecto $(A, B)$, es decir,
+    \[
+        (A,B;C,Z) = -1.
+    \]
+    Tomamos una recta $r$ que pase por $C$ pero no por $A$. Tomamos puntos $X, Y \in r$ distintos de $C$. Trazamos las cuatro rectas que unen $X, Y$ con $A, B$. Sea $A'$ (resp.\ $B'$) el punto de corte de $XA$ con $YB$ (resp.\ $YA$ con $XB$). Sea $Z$ el punto de corte de $AB$ con $A'B'$.
+    
+    \textit{Nota:} la figura resultante se denomina cuadrivértice. Los puntos $A, B, A', B'$ son los vértices, los puntos $X, Y, Z$ son los puntos diagonales. Las rectas $AB$, $AB'$, $AA'$, $A'B'$, $BA'$, $BB'$ son los lados, las rectas $XY$, $XZ$, $YZ$ son las diagonales.
+
+    \item Con la notación del problema anterior, probar:
+    \begin{enumerate}[label=(\alph*)]
+        \item $(Z,R;P,Q) = -1$ siendo $R, P, Q$ los puntos de corte de una recta $t$ que pase por $Z$ con las rectas $XY$, $XB$, $XA$, respectivamente.
+        \item Los dos puntos de intersección de dos lados de un cuadrivértice completo con la recta que une los dos puntos diagonales determinados por los cuatro lados restantes están separados armónicamente por dichos puntos diagonales.
+        \item Enúnciese la construcción dual.
+    \end{enumerate}
+
+    \item Dados los puntos $(5,1,1)$, $(-1,1,-3)$, $(0,0,3)$ y $(1,0,1)$ de $\mathbb{P}^2$, decidir si están en posición general, es decir, no hay tres alineados. En caso afirmativo, determinar (dando las ecuaciones) todos los elementos del cuadrivértice completo que definen (vértices, lados, diagonales y puntos diagonales).
+
+    \item En un plano proyectivo $\mathbb{P}^2$ se consideran los cuatro puntos $A = (1,0,0)$, $B = (1,1,1)$, $C = (0,1,1)$ y $D = (-2,1,1)$. Comprobar que están alineados y calcular la razón doble $(A,B;C,D)$. Hallar el punto $A' \in \mathbb{P}^2$ tal que $(A',B;C,D) = -1$.
+
+    \item Sea $\mathcal{R} = \{a_0, a_1, a_2; a\}$ una referencia proyectiva del plano proyectivo real $\mathbb{P}^2$. Sean $a_3$ el punto de corte de las rectas $a_0 + a$ y $a_1 + a_2$, $a_4$ el punto de corte de las rectas $a_0 + a_1$ y $a_2 + a$, $a_5$ el punto de corte de las rectas $a_1 + a$ y $a_3 + a_4$ y $a_6$ el punto de corte de las rectas $a_0 + a_2$ y $a_3 + a_4$. Calcular la razón doble $(a_3, a_4; a_5, a_6)$.
+
+    \item Calcular, por dos métodos distintos, la razón doble $(a,b;c,d)$ de las cuatro rectas siguientes de $\mathbb{P}^2$:
+    \[
+        a \equiv x_0 - x_1 + 2x_2 = 0, \quad b \equiv x_0 + x_1 - x_2 = 0, \quad c \equiv 2x_0 - 4x_1 + 7x_2 = 0, \quad d \equiv 5x_0 + x_1 + x_2 = 0.
+    \]
+
+    \item Hallar, por dos métodos distintos, la razón doble $(H_1, H_2; H_3, H_4)$ de los siguientes hiperplanos del espacio proyectivo $\mathbb{P}^3$:
+    \[
+        H_1 \equiv -x_1 + 3x_2 = 0, \quad H_2 \equiv x_2 = 0, \quad H_3 \equiv 5x_1 - x_2 = 0, \quad H_4 \equiv 4x_1 - 3x_2 = 0.
+    \]
+
+    \item Una proyectividad $h$ de la recta proyectiva $\mathbb{P}^1$ deja fijos los puntos $A = (1,0)$ y $B = (1,-1)$. También se sabe que la razón doble $(A,B;C,h(C)) = 2$ donde $C$ es el punto $(1,1)$. Obtener la expresión analítica de $h$ en la referencia proyectiva estándar.
+
+    \item Sean $r, r'$ dos rectas en $\mathbb{P}^3$ que se cruzan. Sean $\pi_1, \pi_2, \pi_3, \pi_4$ cuatro planos distintos que contienen a $r$. Teniendo en cuenta que una proyectividad conserva la razón doble, demostrar la siguiente igualdad de razones dobles:
+    \[
+        (\pi_1, \pi_2; \pi_3, \pi_4) = (\pi_1 \cap r', \pi_2 \cap r'; \pi_3 \cap r', \pi_4 \cap r'),
+    \]
+    donde la primera se entiende como cuatro puntos de la radiación de planos de base $r$ y la segunda como cuatro puntos de $r'$.
+
+    \item Sean $P_1, P_2, P_3, P_4$ cuatro puntos distintos de una recta proyectiva. Sea $\sigma$ un elemento del grupo simétrico de 4 letras. Calcular la razón doble $(P_{\sigma(1)}, P_{\sigma(2)}; P_{\sigma(3)}, P_{\sigma(4)})$ en función de la razón doble de $(P_1, P_2; P_3, P_4)$.
+
+    \item Dados 5 puntos distintos $\{P_1, \dots, P_4, Q\}$ alineados, demostrar que se verifica que
+    \[
+        (P_1, P_2; P_3, P_4) = (P_1, P_2; P_3, Q) \cdot (P_1, P_2; Q, P_4).
+    \]
+
+    \item Sean $(A, B, C, P, Q)$ cinco puntos distintos de una recta proyectiva. Sabiendo que
+    \[
+        (A,P;B,C) = (A,B;Q,C) = -1,
+    \]
+    calcular $(A,Q;C,P)$.
+\end{enumerate}
+
+\newpage
+%======================================================================
+\section*{Hoja de Problemas N.\textsuperscript{o} 5}
+%======================================================================
+
+\subsection*{Homologías}
+\begin{enumerate}
+    \item Sea $\phi$ la proyectividad del plano proyectivo real $\mathbb{P}^2$ definida por
+    \[
+        \begin{cases}
+            \rho x_0' = x_1 + x_2, \\
+            \rho x_1' = x_0 + x_2, \\
+            \rho x_2' = x_0 + x_1.
+        \end{cases}
+    \]
+    Demostrar que $\phi$ es una homología no especial. Hallar su vértice, su eje y su razón.
+
+    \item Determinar una homología del plano proyectivo real $\mathbb{P}^2$, sabiendo que su eje es la recta de ecuación $x_0 + x_1 - 2x_2 = 0$, su vértice es el punto $(1,1,0)$, y transforma el punto $(0,1,-1)$ en el punto $(1,0,1)$. Decidir si se trata de una homología no especial, y en caso afirmativo determínese su razón.
+
+    \item Determinar una homología del plano proyectivo real $\mathbb{P}^2$, sabiendo que su eje es la recta de ecuación $x_0 - 2x_1 + 2x_2 = 0$, su vértice es el punto $(2,0,-1)$, y transforma el punto $(1,1,1)$ en el punto $(3,1,0)$. Decidir si la homología es especial.
+
+    \item Determinar la homología especial del plano proyectivo real $\mathbb{P}^2$, sabiendo que su eje es la recta de ecuación $x_0 - 2x_1 + x_2 = 0$, y que transforma el punto $(1,0,1)$ en el punto $(0,1,1)$.
+
+    \item Hállense las ecuaciones de la homología armónica de $\mathbb{P}^2$ de vértice el punto $(1,1,0)$ y de eje la recta $x + y - z = 0$.
+
+    \item Dada la proyectividad de $\mathbb{P}^2(\mathbb{C})$ de ecuaciones
+    \begin{align*}
+        x' &= y + z, \\
+        y' &= x + z, \\
+        z' &= x + y,
+    \end{align*}
+    determinar si es de alguno de los siguientes tipos: homología especial, homología no especial. En caso afirmativo, calcular su eje, su vértice y su módulo.
+
+    \item Dada la homología especial de $\mathbb{P}^2(\mathbb{C})$ de ecuaciones
+    \begin{align*}
+        x' &= y, \\
+        y' &= -x + 2y, \\
+        z' &= -2x + 2y + z,
+    \end{align*}
+    sabemos que tomando como hiperplano del infinito el eje, podemos interpretarla como una traslación. Determinar dicho espacio afín (complementario en $\mathbb{P}^2$ de un hiperplano), así como las ecuaciones de dicha traslación.
+
+    \item Dada la recta $r \equiv x + y - z = 0$, el punto $p = \{1,1,0\}$ y $\mu = 2$, determinar las ecuaciones de la homología de $\mathbb{P}^2$ de eje $r$, vértice $p$ y módulo $\mu$.
+\end{enumerate}
+
+\subsection*{Homografías}
+Una homografía se define como una proyectividad de la recta proyectiva. Aunque se puede expresar en coordenadas homogéneas, clásicamente se utilizan coordenadas afines para expresarla, resultando expresiones analíticas del tipo $\theta' = \frac{\alpha\theta + \beta}{\gamma\theta + \delta}$. Para ello, basta considerar coordenadas homogéneas $(x_0, x_1)$ en $\mathbb{P}_1$ y $(1,0)$ como punto del infinito (i.e.\ $\theta = \frac{x_0}{x_1}$). Desde el punto de vista de análisis complejo son las transformaciones de Möbius definidas en abiertos de $\mathbb{C}$. Una propiedad importante es que son transformaciones conformes, es decir, el ángulo de corte entre dos curvas de $\mathbb{C}$ es igual al ángulo entre las curvas transformadas. Recíprocamente, una aplicación conforme de $\mathbb{P}_1$ en sí mismo es una transformación de Möbius o su conjugada. Estas propiedades permiten introducir directamente la razón doble, y los diversos tipos de homografías (traslación, dilatación, inversión, rotación y homotecia).
+
+\begin{enumerate}[resume]
+    \item Dada la proyectividad de $\mathbb{P}^1(\mathbb{R})$ de ecuaciones
+    \begin{align*}
+        x' &= y + 3x, \\
+        y' &= x - y,
+    \end{align*}
+    determinar (por el número de puntos dobles) si es elíptica (sin puntos dobles), parabólica (un único punto doble) o hiperbólica (dos puntos dobles).
+
+    \item Discútase el carácter de la siguiente familia de homografías reales, según el valor de $\lambda$:
+    \[
+        \theta\theta' + (\lambda - 4)\theta + (\lambda + 4)\theta' + 9 = 0.
+    \]
+
+    \item Hállense los puntos dobles de la involución sobre la recta que aplica el punto $(1,1)$ en el punto $(1,4)$, y el punto $(1,1)$ % Nota: en el PDF original aparece (1,1) o (1,-1); comprobar el signo
+    en el punto $(1,6)$.
+
+    \item Sea $h$ la homografía de $\mathbb{P}^1$ que transforma los puntos $A$, $B$ y $C$ en los puntos $A$, $C$ y $D$, donde $A = (1,0)$, $B = (0,1)$, $C = (1,1)$ y $D = (2,3)$. ¿Qué transformación induce $h$ en la recta afín $\mathbb{P}^1 \setminus \{A\}$?
+
+    \item Hallar la matriz que respecto del sistema de referencia estándar de $\mathbb{P}_1$ tiene la homografía $\sigma \colon \mathbb{P}^1 \to \mathbb{P}^1$ tal que $\sigma((1,2)) = (7,5)$, $\sigma((3,1)) = (9,5)$, $\sigma((2,1)) = (8,5)$. Determinar los puntos fijos de $\sigma$.
+
+    \item Determinar la expresión analítica de una homografía de la recta proyectiva real $\mathbb{P}_1(\mathbb{R})$ de la que se sabe que tiene un punto fijo único, el punto $(0,1)$, y que transforma el punto $(1,2)$ en el punto $(2,5)$.
+
+    \item Hállense las ecuaciones de la proyectividad de la recta proyectiva real que transforma el punto $(1,0)$ en el punto $(0,1)$ y cuyos «puntos dobles imaginarios» son los puntos $(1,i)$, $(1,-i)$. Pruébese que se trata de una involución elíptica.
+
+    \item Dada una proyectividad $\sigma$ de $\mathbb{P}_1$ se elige una aplicación lineal $T$ que induzca $\sigma$. Probar que el cociente $\operatorname{Tr}(T)^2 / \det(T)$ es independiente de la $T$ elegida. Este cociente se denotará por $I(\sigma)$ y recibe el nombre de invariante de $\sigma$.
+
+    \item Sea $\sigma \neq \mathrm{Id}$ una proyectividad de la recta proyectiva compleja. Probar que son equivalentes:
+    \begin{enumerate}[label=(\alph*)]
+        \item $\sigma$ es involución (i.e.\ cíclica de orden $2$);
+        \item $I(\sigma) = 0$;
+        \item $\sigma$ tiene una pareja de puntos homólogos: existen $\{p,q\}$ con $p \neq q$, $\sigma(p) = q$ y $\sigma(q) = p$;
+        \item en un sistema de referencia, $\sigma$ se escribe como $\theta' \cdot \theta = k$ (forma canónica de la involución).
+    \end{enumerate}
+    Y que si una de estas condiciones se cumple, entonces $\sigma$ tiene exactamente dos puntos dobles (i.e.\ distintos). En otras palabras, nunca puede ser parabólica.
+
+    \item Sea $\sigma \neq \mathrm{Id}$ una proyectividad de la recta proyectiva compleja. Pruébese lo siguiente:
+    \begin{enumerate}[label=(\alph*)]
+        \item $\sigma$ es cíclica de orden $3$ si y solo si $I(\sigma) = 1$.
+        \item $\sigma$ es cíclica de orden $4$ si y solo si $I(\sigma) = 2$.
+        \item $\sigma$ es parabólica si y solo si $I(\sigma) = 4$.
+        \item $\sigma$ es cíclica de orden $5$ si y solo si $I(\sigma) = \frac{1}{2}(3 \pm \sqrt{5})$.
+    \end{enumerate}
+
+    \item Dada la proyectividad $\sigma$ de $\mathbb{P}^1$ de ecuaciones
+    \begin{align*}
+        x' &= y + 3x, \\
+        y' &= x - y,
+    \end{align*}
+    calcular su invariante $I(\sigma)$. Y a partir de él decidir si $\sigma$ es cíclica de orden $3$, $4$ ó $5$.
+
+    \item Dada la homografía de ecuación
+    \[
+        3\Theta\Theta' - \Theta + k\Theta' - 7 = 0,
+    \]
+    determinar el valor de $k$ para que sea involución. Para dicho valor, encontrar un sistema de referencia en el cual toma la forma canónica, y calcular dicha forma canónica.
+
+    \item Hállense los pares homólogos comunes a las homografías
+    \[
+        \theta' = \frac{4\theta + 6}{3\theta + 2}, \qquad \theta' = \frac{4\theta + 2}{\theta + 2},
+    \]
+    es decir, parejas de puntos $\{p,q\}$ que tienen el mismo transformado por ambas homografías.
+
+    \item Determinar si las siguientes proyectividades son involuciones y, cuando así sea, calcular también las correspondientes formas canónicas:
+    \[
+        \theta\theta' - 2\theta + 4 = 0; \qquad 4\theta\theta' + 13\theta - \theta' + 9 = 0.
+    \]
+\end{enumerate}
+
+\subsection*{Proyectividades de $\mathbb{P}^2$ y $\mathbb{P}^3$. Afinidades}
+\begin{enumerate}[resume]
+    \item Sea $\sigma \colon r \to s$ una proyectividad entre dos rectas de $\mathbb{P}^2$; entonces al variar $A, B \in r$ los puntos construidos por
+    \[
+        A\sigma(B) \cap B\sigma(A)
+    \]
+    yacen en una recta. Dicha recta se denomina eje transversal.
+    
+    Probar además que el eje transversal pasa por el punto $r \cap s$ si y solo si $\sigma$ es una perspectividad.
+    
+    Enunciar los duales de las propiedades anteriores.
+    
+    Concluir que si $\sigma$ es una proyectividad entre dos haces de rectas tal que la recta que une los puntos base es invariante, entonces el conjunto de puntos $\{r \cap \sigma(r)\}$ al variar $r$ en el primer haz de rectas define una recta.
+
+    \item Como aplicación del eje transversal, probar el \textbf{Teorema de Pappus}. Sean $A_1, A_2, A_3 \in r$ y $B_1, B_2, B_3 \in s$ seis puntos distintos del plano proyectivo y siendo $r, s$ dos rectas. Entonces, los puntos $A_i B_j \cap A_j B_i$ (para $i \neq j$) están alineados.
+
+    \item En el plano proyectivo se considera el triángulo $X'Y'Z'$ de coordenadas homogéneas de la forma $(1, p, p')$, $(q', 1, q)$ y $(r, r', 1)$ respectivamente. Entonces, $X'Y'Z'$ es perspectivo con el triángulo de referencia si y solo si $p \cdot q \cdot r = p' \cdot q' \cdot r'$.
+    
+    Probar que si $XYZ$ es perspectivo con $X'Y'Z'$ y $Y'Z'X'$ entonces también lo es con $Z'X'Y'$.
+    
+    Sean $X'Y'Z'$ y $X''Y''Z''$ dos triángulos circunscrito e inscrito, respectivamente, a un triángulo dado $XYZ$. Pruébese que si cada uno de ellos es perspectivo con el triángulo dado, entonces ambos triángulos son perspectivos entre sí. Indicación: utilizar la expresión en coordenadas como en la primera parte.
+
+    \item Sean ahora dos rectas $r, s$ del plano afín $(\mathbb{P}^2, r_\infty)$. Sean $A_1, A_2, A_3 \in r$ y $B_1, B_2, B_3 \in s$ tres ternas de puntos distintos en la zona afín, y consideremos la proyectividad $\sigma \colon r \to s$ definida por $\sigma(A_i) = B_i$.
+    
+    Hallar sobre cada recta el punto homólogo del punto del infinito de la otra (estos dos puntos se llaman puntos límites de la proyectividad).
+    
+    En el caso en que $r = s$, se llama centro al homólogo del punto del infinito. Probar que si $O$ es el centro y $\theta$ es una coordenada afín, entonces $(\theta(P) - \theta(O)) \cdot (\theta(\sigma(P)) - \theta(O))$ es constante.
+
+    \item Dada la proyectividad $\sigma$ de $\mathbb{P}^3$ de ecuaciones
+    \begin{align*}
+        x' &= y + 3x + 3z, \\
+        y' &= x - 2y, \\
+        z' &= -x - z, \\
+        t' &= x + t,
+    \end{align*}
+    y la recta $r \equiv \{y + x = 0,\; z - y + 2t = 0\}$, decidir si $r$ queda invariante por $\sigma$.
+
+    \item Dada la proyectividad de $\mathbb{P}^2(\mathbb{C})$ de ecuaciones
+    \begin{align*}
+        x' &= x + 3y - z, \\
+        y' &= -7y + z, \\
+        z' &= 3x - z,
+    \end{align*}
+    calcular sus puntos dobles, rectas dobles y rectas invariantes.
+
+    \item Dada la proyectividad de $\mathbb{P}^3(\mathbb{C})$ de ecuaciones
+    \begin{align*}
+        x' &= 2y - z + t, \\
+        y' &= x + t, \\
+        z' &= x - y - t, \\
+        t' &= -y + z,
+    \end{align*}
+    calcular sus elementos dobles (puntos, rectas y planos).
+
+    \item Dada la proyectividad de $\mathbb{P}^2$ de ecuaciones
+    \begin{align*}
+        x' &= y + 3x, \\
+        y' &= x - 2y, \\
+        z' &= -x - 2z,
+    \end{align*}
+    y el hiperplano $H \equiv y + z = 0$, decidir si induce una afinidad del espacio afín $(\mathbb{P}^2, H)$.
+
+    \item Dada la proyectividad $\sigma$ de $\mathbb{P}^2$ de ecuaciones
+    \begin{align*}
+        x' &= y + 3x - z, \\
+        y' &= x - y, \\
+        z' &= -x - y,
+    \end{align*}
+    demostrar que induce una proyectividad de la recta $r \equiv x + z = 0$ en la recta $s \equiv 2x - 3y + 5z = 0$.
+    
+    Comprobar si esta restricción es una perspectividad de $r$ a $s$. En caso afirmativo, calcular su vértice.
+
+    \item Determinar la perspectividad entre las rectas del espacio proyectivo real $\mathbb{P}^3$
+    \[
+        r_1 \equiv \begin{cases} x + y + z + t = 0, \\ x - y = 0, \end{cases}
+        \qquad
+        r_2 \equiv \begin{cases} y + 2z + 2t = 0, \\ z - t = 0, \end{cases}
+    \]
+    sabiendo que su vértice es la recta
+    \[
+        s \equiv \begin{cases} x - y + z = 0, \\ y + 2z + t = 0. \end{cases}
+    \]
+
+    \item Una proyectividad $\varphi$ del espacio proyectivo $\mathbb{P}^3$ se llama proyectividad biaxial si existen dos rectas $r_1$ y $r_2$, llamadas ejes de $\varphi$, tales que:
+    \begin{enumerate}[label=(\alph*)]
+        \item $r_1$ y $r_2$ se cruzan.
+        \item $r_1$ y $r_2$ son rectas de puntos dobles para $\varphi$.
+    \end{enumerate}
+    Pruébese que si $P$ es un punto cualquiera del espacio $\mathbb{P}^3$ (fuera de $r_1 \cup r_2$), entonces existe una única recta $r$ que pasa por $P$ y corta a $r_1$ y $r_2$. Sean $Q_1$ y $Q_2$ las intersecciones de $r$ con $r_1$ y $r_2$ respectivamente, y $P'$ la imagen de $P$ por $\varphi$. Pruébese que la razón doble $\mu = (Q_1, Q_2; P, P')$ es independiente del punto $P$ elegido. Al escalar $\mu$ se le llama módulo de la proyectividad biaxial. Demostrar que una proyectividad biaxial queda determinada por sus ejes y su módulo.
+
+    \item Hállense las ecuaciones de la proyectividad biaxial de módulo $2$, cuyos ejes son las siguientes rectas:
+    \[
+        r_1 \equiv x = y - z = 0, \qquad r_2 \equiv t = y + z = 0.
+    \]
+
+    \item Dada la proyectividad de $\mathbb{P}^3(\mathbb{C})$ de ecuaciones
+    \begin{align*}
+        x' &= y - z + t, \\
+        y' &= x - z + t, \\
+        z' &= x - y + t, \\
+        t' &= x - y + z,
+    \end{align*}
+    determinar si es una proyectividad biaxial. En caso afirmativo, calcular sus ejes y su módulo.
+
+    \item Dadas las rectas $r \equiv x = y - z = 0$ y $s \equiv t = y + z = 0$, y $\mu = -3$, determinar las ecuaciones de la proyectividad biaxial de ejes $r$ y $s$, y módulo $\mu$.
+\end{enumerate}
+
+\newpage
+%======================================================================
+\section*{Hoja de Problemas N.\textsuperscript{o} 6}
+%======================================================================
+
+\subsection*{Repaso Métricas}
+\begin{enumerate}
+    \item Sea $E$ un $\mathbb{Q}$-espacio vectorial de dimensión $3$, con base $\{e_1, e_2, e_3\}$. Probar que la métrica
+    \[
+        T_2 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & -3 \end{pmatrix}
+    \]
+    no tiene vectores isótropos no nulos. Hallar la restricción de $T_2$ al subespacio generado por $e_1 + e_2$ y $e_3$.
+
+    \item En $\mathbb{R}^3$ se tiene la métrica $T_2$ cuya expresión matricial, respecto de la base $\{e_1, e_2, e_3\}$, es
+    \[
+        T_2 = \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}.
+    \]
+    \begin{enumerate}[label=(\alph*)]
+        \item Calcular el $\operatorname{Rad} T_2$.
+        \item Dar un subespacio suplementario a $\operatorname{Rad} T_2$.
+        \item Calcular el ortogonal, respecto de $T_2$, a $\langle e_1 + e_2 + e_3 \rangle$ y $\langle e_1 + e_2 + e_3, e_1 - e_2 \rangle$.
+    \end{enumerate}
+
+    \item En $\mathbb{R}^3$ se tiene la métrica $T_2$ cuya expresión matricial, respecto de la base $\{e_1, e_2, e_3\}$, es
+    \[
+        T_2 = \begin{pmatrix} 0 & 1 & 2 \\ -1 & 0 & 3 \\ -2 & -3 & 0 \end{pmatrix}.
+    \]
+    \begin{enumerate}[label=(\alph*)]
+        \item Calcular $\operatorname{Rad} T_2$.
+        \item Encontrar un subespacio suplementario a $\operatorname{Rad} T_2$.
+        \item Dar la expresión de la métrica irreducible inducida por la restricción de $T_2$ al subespacio $\langle e_1 - e_2, e_1 + e_2 + e_3 \rangle$.
+    \end{enumerate}
+
+    \item Sea $\{e_1, e_2, e_3\}$ una base de $E$ y $\{\omega_1, \omega_2, \omega_3\}$ su base dual. Dada la métrica
+    \[
+        T_2 = \omega_1 \otimes \omega_1 + \omega_1 \otimes \omega_2 + \omega_2 \otimes \omega_1 + \omega_2 \otimes \omega_3 + \omega_3 \otimes \omega_2 - \omega_3 \otimes \omega_3:
+    \]
+    \begin{enumerate}[label=(\alph*)]
+        \item Calcular rango y radical.
+        \item Dar la expresión de la métrica en la base $\{\overline{e}_1 = e_1 + e_2,\; \overline{e}_2 = e_1 + e_3,\; \overline{e}_3 = e_2 - e_1\}$.
+        \item Dado $e = e_1 + 2e_2 - e_3$, calcular $i_e T_2$ en las bases duales de $\{e_1, e_2, e_3\}$ y $\{\overline{e}_1, \overline{e}_2, \overline{e}_3\}$.
+    \end{enumerate}
+
+    \item Sobre el espacio vectorial real $E$ de dimensión $4$, fijada la base $\{e_1, e_2, e_3, e_4\}$ se considera la métrica
+    \[
+        T_2 = \begin{pmatrix}
+            0 & 1 & 1 & 0 \\
+            0 & -1 & 1 & 0 \\
+            0 & 0 & 0 & 3 \\
+            0 & 0 & 0 & 0
+        \end{pmatrix}.
+    \]
+    Calcular el rango y radical de $T_2$. Si $E' = \{x = y + z = t = 0\}$, ¿es $T_2$ proyectable por $p \colon E \to E/E'$?
+
+    \item Sea $E$ un espacio vectorial $4$-dimensional y $T_2$ una métrica en $E$ cuya expresión en coordenadas, respecto de la base $\{e_1, e_2, e_3, e_4\}$, es
+    \[
+        T_2 = \begin{pmatrix}
+            1 & 1 & 0 & 1 \\
+            1 & 0 & 1 & 2 \\
+            0 & 1 & -1 & -1 \\
+            1 & 2 & -1 & 0
+        \end{pmatrix}.
+    \]
+    \begin{enumerate}[label=(\alph*)]
+        \item Calcular el $\operatorname{Rad} T_2$.
+        \item ¿Es $T_2$ proyectable por $p \colon E \to E/E'$, siendo $E' = \langle (1, 2, 5, -3) \rangle$? En caso afirmativo calcular la proyección de $T_2$.
+    \end{enumerate}
+\end{enumerate}
+
+\subsection*{Cuádricas: condiciones}
+\begin{enumerate}[resume]
+    \item Demuéstrese que por cuatro puntos del plano proyectivo $\mathbb{P}^2$ que forman un sistema de referencia pasa un único haz de cónicas. Pruébese que dicho haz posee tres cónicas degeneradas e interprétense éstas en términos del cuadrivértice completo definido por la referencia.
+
+    \item Demuéstrese que por cinco puntos distintos del plano proyectivo $\mathbb{P}^2$, cuatro de los cuales forman un sistema de referencia, pasa una única cónica. Además la cónica es no degenerada si el quinto punto no está alineado con dos cualesquiera de los cuatro que forman la referencia.
+
+    \item Hállense las ecuaciones de las cónicas que pasan por los puntos:
+    \begin{enumerate}[label=(\alph*)]
+        \item $p_1 = (0,1,1)$, $p_2 = (1,0,1)$, $p_3 = (1,1,0)$, $p_4 = (1,1,1)$, $p_5 = (0,2,1)$.
+        \item $q_1 = (1,3,5)$, $q_2 = (1,0,0)$, $q_3 = (0,1,-1)$, $q_4 = (-1,0,1)$, $q_5 = (1,-2,1)$.
+    \end{enumerate}
+
+    \item Sean $r_1, r_2$ dos rectas distintas del plano proyectivo $\mathbb{P}^2$, y sean dos puntos distintos $p_1 \in r_1$, $p_2 \in r_2$. Demuéstrese que el conjunto de las cónicas tangentes en $p_1$ a $r_1$ y en $p_2$ a $r_2$ tiene estructura de una recta proyectiva (se dice que dichas cónicas forman un haz).
+
+    \item Sea $\{p_1, p_2, p_3; u\}$ un sistema de referencia del plano proyectivo $\mathbb{P}^2$. Pruébese que existe una única cónica no degenerada que pasa por $p_1, p_2, p_3$ y cuyas tangentes en $p_1$ y $p_2$ son las rectas $p_1 + u$ y $p_2 + u$.
+
+    \item Hállense las cónicas degeneradas, los puntos base y los puntos fundamentales del haz de cónicas
+    \[
+        (a + b)(x^2 - y^2) + 8bz^2 - 2(a + 3b)xz + 2(a + b)yz = 0.
+    \]
+\end{enumerate}
+
+\subsection*{Cuádricas: polares y tangentes}
+\begin{enumerate}[resume]
+    \item Dada la cónica $x^2 - y^2 + 2z^2 - 3xy + 8xz + 2yz = 0$, calcúlese la polar del punto $(1,-1,-1)$.
+
+    \item Sea $T_2$ una cónica irreducible del plano $\mathbb{P}_2(k)$, y $A$ un punto de dicho plano. Supóngase que la polar de $A$ respecto de $T_2$ corta a la cónica en dos puntos distintos $P, Q$. Pruébese que las rectas $AP$ y $AQ$ son las tangentes a la cónica en los puntos $P$ y $Q$, respectivamente.
+    
+    Sea ahora $X$ un punto de $\mathbb{P}_2(k)$, y supóngase que la recta $AX$ corta a la cónica $T_2$ en dos puntos distintos $Y, Z$. Pruébese que la cuaterna $(A, X; Y, Z)$ es armónica si y sólo si $X$ incide con la polar de $A$.
+
+    \item Dada la cónica $K \equiv x^2 + 2y^2 + z^2 + yz + 3xz + xy = 0$, y el punto $A = (1,1,1)$, se pide hallar:
+    \begin{enumerate}[label=\arabic*)]
+        \item Las tangentes a $K$ desde $A$.
+        \item La polar de $A$ respecto de $K$.
+        \item Los puntos de intersección de la polar de $A$ con $K$.
+        \item El cono formado por las rectas tangentes a $K$ que pasan por $A$.
+    \end{enumerate}
+
+    \item Sea $\mathcal{C}$ una hipercuádrica en un espacio proyectivo $\mathbb{P}$ y una recta $r$ que no es tangente ni corta al vértice de $\mathcal{C}$. Pruébese que la aplicación $\sigma \colon r \to r$ definida por $\sigma(p) = p^\perp \cap r$ es una homografía involutiva cuyos puntos fijos son exactamente $r \cap \mathcal{C}$.
+
+    \item Pruébese que el triángulo diagonal de un cuadrivértice completo inscrito en una cónica es un triángulo autopolar para la cónica. Demuéstrese que los puntos fundamentales de un haz de cónicas con cuatro puntos base forman un triángulo autopolar para todas las cónicas del haz.
+
+    \item Escríbase la ecuación de la cuádrica que corta al plano $t = 0$ según la cónica $x^2 + y^2 - xy + 2xz - z^2 = 0$, es tangente en el punto $(0,0,0,1)$ a la recta que pasa por los puntos $(1,0,0,0)$ y $(1,0,0,1)$ y la cuádrica pasa por el punto $(0,0,-1,2)$.
+
+    \item En $\mathbb{P}_3(k)$ se dan dos planos $\pi_1$ y $\pi_2$, y tres rectas $r_1, r_2, r_3$, de ecuaciones respectivas:
+    \[
+        \pi_1 \equiv x - y = 0, \qquad \pi_2 \equiv x - y + z = 0,
+    \]
+    \[
+        r_1 \equiv \begin{cases} x - y = 0, \\ z + t = 0, \end{cases} \qquad
+        r_2 \equiv \begin{cases} x - y + z = 0, \\ z + t = 0, \end{cases} \qquad
+        r_3 \equiv \begin{cases} x - y - z = 0, \\ z - t = 0. \end{cases}
+    \]
+    Se pide hallar el cono que posee a las rectas $r_1, r_2, r_3$ como generatrices y cuyos planos tangentes a lo largo de $r_1$ y $r_2$ son los planos $\pi_1$ y $\pi_2$, respectivamente.
+\end{enumerate}
+
+\subsection*{Envolvente y Clasificación Proyectiva}
+\begin{enumerate}[resume]
+    \item Hállense las condiciones que deben verificar las coordenadas del plano
+    \[
+        ux + vy + wz + \theta t = 0
+    \]
+    para que éste sea tangente a la cuádrica
+    \[
+        x^2 + y^2 + z^2 + t^2 + 2yz + 2zx + 2xy + 2xt + 2yt - 2zt = 0.
+    \]
+    Clasificar esta cuádrica.
+
+    \item Hallar la ecuación dual de la cónica para la cual el triángulo $A = (1,0,1)$, $B = (0,1,1)$, $C = (1,1,1)$ es autopolar, y además es tangente a las rectas $x - 2z = 0$, $y - 2z = 0$.
+
+    \item Dado el cono dual $2v^2 + 5\theta^2 + 4uw + 2u\theta - 4v\theta + 6w\theta = 0$, donde $(u, v, w, \theta)$ son las coordenadas del espacio dual, hállense las ecuaciones de la cónica que define.
+    
+    Dualmente para $x^2 + y^2 + z^2 + t^2 + 2yz + 2xz + 2xy + 2xt + 2yt - 2zt = 0$. Clasificar ambas cuádricas.
+
+    \item Una cónica $C$ tiene ecuación dual $2u^2 + v^2 - 6w^2 + 2uv - 4uw + vw = 0$. ¿Cuáles de las rectas $2y - z = 0$, $y + z = 0$, $2x - z = 0$, $2x + z = 0$ es tangente a $C$?
+
+    \item Dada la cónica $xy + xz + yz = 0$, calcular su cónica dual.
+
+    \item Calcular un plano y un cono cuya intersección sea la cónica $x = \theta^2 + 1$, $y = \theta - 1$, $z = \theta^2 - 1$, $t = \theta^2 + 3\theta$. Deducir la ecuación de la cuádrica envolvente de dicha cónica.
+
+    \item Para cada número complejo $a$, sea $C_a$ la cónica de ecuación dual
+    \[
+        2au^2 - (2a + a^2)v^2 - w^2 + 2auw = 0.
+    \]
+    Hállense los valores de $a$ para los que $C_a$ es degenerada y determínese en este caso de qué cónicas se trata. Pruébese que las cónicas $C_a$ no degeneradas pasan por cuatro puntos fijos. Hállense las coordenadas de dichos puntos.
+
+    \item En el plano proyectivo complejo se definen las cónicas
+    \[
+        C_a \equiv a(a - 16)x^2 + (9 + a)(a - 16)y^2 + (9 + a)az^2 = 0.
+    \]
+    Hállense los valores de $a$ para los que $C_a$ es degenerada y determínese en este caso de qué cónicas se trata. Pruébese además que para todos los valores de $a$ para los que $C_a$ es no degenerada, la cónica de ecuación $x^2 + y^2 + z^2 = 0$ y $C_a$ poseen cuatro tangentes comunes fijas. Hállense las ecuaciones de dichas tangentes.
+
+    \item Demostrar que la condición necesaria y suficiente para que dos cuádricas sean proyectivamente equivalentes es que exista una proyectividad que transforme el lugar geométrico de una en el de la otra.
+\end{enumerate}
+
+\newpage
+%======================================================================
+\section*{Hoja de Problemas N.\textsuperscript{o} 7}
+%======================================================================
+
+\subsection*{Clasificación de cuádricas}
+\begin{enumerate}
+    \item Clasificar proyectiva y afínmente las siguientes cónicas, calcular sus ecuaciones reducidas e indicar en qué sistemas de referencia se consiguen dichas ecuaciones reducidas:
+    \begin{enumerate}[label=(\alph*)]
+        \item $x^2 + 4y^2 + 2z^2 + 4xy - 2xz - 4yz = 0$
+        \item $3x^2 - 5xy + y^2 - xz + 2yz - z^2 = 0$
+        \item $x^2 + 25y^2 + 9z^2 - 10xy + 6xz - 30yz = 0$
+        \item $x^2 + 3xy + 3y^2 - xz + z^2 = 0$
+        \item $9x^2 + 25y^2 + 6z^2 - 30xy + 15xz - 25yz = 0$
+        \item $x^2 + y^2 + z^2 + xy + xz + yz = 0$
+        \item $x^2 + y^2 + z^2 - xy - xz - yz = 0$
+    \end{enumerate}
+
+    \item Clasificar proyectiva y afínmente las siguientes cuádricas:
+    \begin{enumerate}[label=(\alph*)]
+        \item $2x^2 + 2y^2 + 2z^2 - 2xy + 2xz - 2yz + t^2 = 0$
+        \item $x^2 - 3y^2 - z^2 - t^2 + xy - xz + 5xt - 3yt = 0$
+        \item $25x^2 + 22y^2 + 16z^2 + 44t^2 + 16yz - 4xz - 20xy - 20xt - 40yt - 44zt = 0$
+        \item $2x^2 + 5y^2 + 2z^2 + 26t^2 - 2yz + 4xz - 2xy + 14xt - 16yt + 14zt = 0$
+        \item $4x^2 + 4y^2 + 5z^2 - 4xz - 8yz - 8xt + 16yt + 20zt + t^2 = 0$
+    \end{enumerate}
+\end{enumerate}
+
+\subsection*{Teoremas Clásicos}
+\begin{enumerate}[resume]
+    \item \textbf{(Generación proyectiva de las cónicas. Teorema de Steiner)}
+    El lugar geométrico de los puntos de intersección de las rectas homólogas en una proyectividad entre haces de rectas coplanarias de vértices $A$ y $B$, respectivamente, es una cónica $K$ que pasa por $A$ y $B$. Si la proyectividad no es una perspectividad, $K$ es una cónica irreducible y su tangente en $A$ es la recta que pasa por $A$ y cuya homóloga es la recta $AB$. Si la proyectividad es una perspectividad, $K$ es una cónica degenerada, consistente en el eje de proyección y la recta común a los dos haces, $AB$.
+    
+    Recíprocamente, sea $K$ una cónica irreducible, y $A$ y $B$ dos puntos de su lugar. Considérense los haces $a, b$ de vértices en los puntos $A, B$, respectivamente. Para cada $r \in a$, sea $X$ el punto de intersección de $r$ y $K$. Sea $r' = XB$. Si $X = A$, es decir, si $r$ es tangente a $K$ en $A$, se toma $r' = AB$, y si $X = B$ se toma $r'$ como la tangente a $K$ en $B$. % Nota: en el PDF original ponía "en A" por errata
+    Pruébese que la aplicación $\sigma \colon a \to b$, definida por $\sigma(r) = r'$, es una proyectividad.
+
+    \item Sea $C$ una cónica irreducible y sean $(A, B, C, D, V)$ cinco puntos de $C$. Pruébese que la razón doble $(VA, VB; VC, VD)$ no depende de $V$. Por tanto se puede definir la razón doble de cuatro puntos de una cónica por $(A, B; C, D) := (VA, VB; VC, VD)$.
+    
+    Deducir que toda cónica irreducible es isomorfa a $\mathbb{P}^1$.
+    
+    Probar que la razón doble de cuatro puntos sobre $C$ es igual a la razón doble de las cuatro rectas tangentes sobre esos mismos puntos (como puntos de la cónica envolvente).
+    
+    Probar que toda cónica no degenerada es parametrizable, es decir, isomorfa a una recta proyectiva.
+
+    \item Un triángulo variable es tal que sus lados $YZ, ZX, XY$ pasan respectivamente por tres puntos fijos $A, B, C$. Si los vértices $Y, Z$ yacen sobre dos rectas fijas, pruébese que el lugar geométrico del tercer vértice $X$ es, en general, una cónica. ¿En qué casos es una cónica degenerada?
+
+    \item Si los seis vértices de dos triángulos yacen sobre una cónica, entonces los seis lados de dichos triángulos son tangentes a otra cónica, y recíprocamente.
+
+    \item Si dos triángulos son autopolares respecto de una cónica dada, entonces sus seis vértices yacen sobre una cónica y sus seis lados son tangentes a otra cónica.
+
+    \item \textbf{(Teorema de Pascal)}
+    Pruébese que dado un hexágono inscrito en una cónica, sus tres pares de lados opuestos se cortan en puntos de una misma recta, llamada recta de Pascal. ¿A qué se reduce este enunciado en el caso de que la cónica degenere en un par de rectas? ¿Cuántas rectas de Pascal hay asociadas a seis puntos de una cónica?
+    
+    Demuéstrese también el recíproco: si los tres pares de lados opuestos de un hexágono se cortan en puntos de una misma recta, entonces existe una cónica que pasa por sus seis vértices.
+    
+    Enúnciese el dual (Teorema de Brianchon).
+\end{enumerate}
+
+\subsection*{Plano euclídeo}
+\begin{enumerate}[resume]
+    \item Demostrar que dados cuatro puntos $A, B, C, D$ del espacio euclídeo $n$-dimensional, existe una semejanza $\sigma$ tal que
+    \[
+        \sigma([A, B]) = [C, D],
+    \]
+    es decir, la acción del grupo de las semejanzas sobre el conjunto de los segmentos es transitiva.
+    
+    Sea $\mathcal{S}(\mathcal{E}_n)$ el conjunto de segmentos de $\mathcal{E}_n$, esto es, el conjunto de pares ordenados de puntos distintos. Fijemos un segmento $[O, V]$ que llamaremos segmento unidad. Dados dos puntos $A, B$ de $\mathcal{E}_n$, se define la distancia $d$ de $A$ a $B$ como $0$ si $A = B$ y como la razón de la semejanza que transforma $[O, V]$ en $[A, B]$ si $A \neq B$. Probar que está bien definida (no depende de la semejanza elegida).
+    
+    Probar que tiene las siguientes propiedades:
+    \begin{enumerate}[label=(\alph*)]
+        \item $d(O, V) = 1$,
+        \item $d$ es invariante por movimientos,
+        \item $d$ es aditiva: para cada $C \in [A, B]$ se cumple $d(A, B) = d(A, C) + d(C, B)$.
+    \end{enumerate}
+    Demostrar que si $\overline{d}$ es una función $\mathcal{S}(\mathcal{E}_n) \to \mathbb{R}^+$ con las tres propiedades anteriores, entonces $\overline{d} = d$.
+
+    \item Demostrar que el giro dado por la composición de dos simetrías no paralelas es el giro de ángulo el doble del ángulo formado por los espejos de las simetrías.
+
+    \item Sean $r, s$ dos rectas no paralelas del plano euclídeo. Sea $O$ el punto de corte. Se consideran dos proyectividades $\sigma_1, \sigma_2$ definidas del siguiente modo.
+    
+    Para cada recta $t$ del haz de rectas que pasan por $O$, $\sigma_1(t)$ es la recta que une $O$ con el conjugado armónico de $t \cap H_\infty$ respecto de $\{I, J\}$ (la métrica del absoluto). Por otro lado, se define $\sigma_2(t)$ como la recta que une $O$ con el conjugado armónico de $t \cap H_\infty$ respecto de $\{r \cap H_\infty, s \cap H_\infty\}$.
+    
+    Demostrar que $\sigma_1$ es una involución elíptica, $\sigma_2$ es una involución hiperbólica y que existen exactamente dos rectas del haz que son homólogas respecto de ambas involuciones. Dichas rectas se denominan bisectrices de $r, s$.
+    
+    Demostrar que las bisectrices están caracterizadas por ser los puntos fijos de la involución de $H_\infty$ definida por $I \mapsto J$, $J \mapsto I$, $r \cap H_\infty \mapsto s \cap H_\infty$.
+
+    \item Sea $C$ una cónica en el plano euclídeo. Demostrar que, para una recta $r$, las siguientes condiciones son equivalentes:
+    \begin{itemize}
+        \item $r$ es un diámetro cuyo polo respecto $C$ coincide con su polo respecto del absoluto,
+        \item $r$ es un diámetro que es conjugado respecto de $C$ con todas sus rectas perpendiculares,
+        \item (si $C$ es central, con centro $O$) $r$ es una recta homóloga común respecto de las dos involuciones siguientes:
+        \[
+            h_O \to h_O, \quad r \mapsto O + \text{polo de } r \text{ respecto } C,
+        \]
+        \[
+            h_O \to h_O, \quad r \mapsto O + \text{polo de } r \text{ respecto del absoluto}.
+        \]
+    \end{itemize}
+    Las rectas verificando estas condiciones se denominan ejes.
+
+    \item Probar que:
+    \begin{itemize}
+        \item la hipérbola tiene dos ejes, y estos son las bisectrices de las asíntotas.
+        \item la parábola tiene un único eje y es aquel diámetro perpendicular a la tangente en el punto de corte de la parábola con la recta del infinito.
+        \item si una elipse corta a la recta del infinito en los puntos del absoluto, entonces todo diámetro es eje. En este caso, se denomina circunferencia.
+        \item una elipse general tiene dos ejes.
+        \item si una cónica tiene exactamente dos ejes, entonces estos son perpendiculares entre sí.
+    \end{itemize}
+
+    \item Los vértices son los puntos de corte de la cónica con los ejes. Probar que:
+    \begin{itemize}
+        \item una elipse tiene $4$ vértices reales, excepto si es una circunferencia en cuyo caso todos sus puntos son vértices.
+        \item una hipérbola tiene $2$ vértices reales y $2$ imaginarios.
+        \item una parábola tiene $2$ vértices, uno en la zona afín y otro en la zona del infinito que se denominan propio e impropio respectivamente.
+    \end{itemize}
+
+    \item Sea $C$ una cónica en el plano euclídeo. Sea $T_2$ una métrica asociada a $C$ y $\Omega_2$ una métrica asociada a la cónica del absoluto. Sean $T^2$ y $\Omega^2$ métricas (sobre el espacio vectorial dual) asociadas a las cónicas envolventes de $C$ y del absoluto.
+    
+    Probar que los ejes de una cónica coinciden con las rectas que, como puntos del dual, son los vértices de las cónicas degeneradas de la serie focal $\lambda T^2 + \mu \Omega^2$.
+
+    \item Sea $C$ una cónica en el plano euclídeo. Sea $T_2$ una métrica asociada a $C$ y $\Omega_2$ una métrica asociada a la cónica del absoluto. Sean $T^2$ y $\Omega^2$ métricas (sobre el espacio vectorial dual) asociadas a las cónicas envolventes de $C$ y del absoluto.
+    
+    Probar que para un punto $P$ las siguientes condiciones son equivalentes:
+    \begin{itemize}
+        \item $P$ yace en la cónica envolvente de una de las cónicas degeneradas del haz de cónicas $\lambda T^2 + \mu \Omega^2$,
+        \item la recta definida por $P$ en el dual corta en los mismos puntos a $T^2$ y a $\Omega^2$,
+        \item las tangentes desde $P$ a $T_2$ y a $\Omega_2$ coinciden,
+        \item sobre el haz de rectas que pasan por $P$, las involuciones definidas por conjugación por $C \cap H_\infty$ y por $\Omega_2$ coinciden.
+    \end{itemize}
+    Estos puntos se denominan focos. Demostrar que siempre yacen sobre un eje. Si dos focos yacen sobre el mismo eje, entonces se llaman homólogos. Se llaman directrices a las rectas polares de los focos.
+
+    \item Probar que:
+    \begin{itemize}
+        \item una elipse tiene $2$ focos reales y $2$ imaginarios, excepto si es una circunferencia en cuyo caso tiene un único foco que coincide con el centro.
+        \item una hipérbola tiene $2$ focos reales y $2$ imaginarios.
+        \item una parábola tiene $2$ focos, uno en la zona afín y otro en la zona del infinito que se denominan propio e impropio respectivamente.
+    \end{itemize}
+
+    \item Probar que en una parábola la directriz es el lugar geométrico de los puntos desde los cuales se pueden trazar rectas tangentes a ella que son perpendiculares entre sí. Además, el eje y la directriz son perpendiculares entre sí.
+
+    \item En cualquier cónica, las dos directrices de focos homólogos son paralelas entre sí y perpendiculares al eje que une dichos focos.
+
+    \item En una hipérbola o una elipse, el lugar geométrico de los puntos del plano desde los cuales se pueden trazar rectas tangentes perpendiculares entre sí forman una circunferencia.
+    
+    \textit{Indicación:} Considerar una transformación entre los haces de rectas que pasan por dos focos reales. Recordar que sobre el haz de rectas que pasa por un foco, las involuciones definidas por conjugación por $C \cap H_\infty$ y por $\Omega_2$ coinciden. Utilizar Steiner.
+\end{enumerate}
