@@ -5502,3 +5502,77 @@ $$P(x_o, \ldots, x_m) = (g)_B \big((x_o, \ldots, x_m),(x_o, \ldots, x_m)\big) = 
 y entonces para un punto $Q$
 \begin{align*} D_Q P & = D_Q(x_o, \ldots, x_m) g_B [Q]_{\mc R} + [Q]_{\mc R} g_B D_Q(x_o, \ldots, x_m) = 2D_Q(x_o, \ldots, x_m) g_B [Q]_{\mc R} \\ & = 2 D_Q[u] (x_o, \ldots, x_m) g_B [Q]_{\mc R} = 2(x_o(u), \ldots, x_m(u)) g_B [Q]_{\mc R} = 2(u)_B g_B (v)_B  \end{align*}
 $ D_Q P = 2g(u,v) = 0$ si es tangente.
+
+
+% 01-12-2026
+
+
+%Prop 5.8.4. pág 123
+
+\begin{prop}[5.8.4.]
+    $$T_P \mc L (\mc C) = \begin{cases}
+        \bb P(V) & \text{ si } P \in \mc L_{sing} (\mc C) = \mc V(\mc C) \\ P^{\perp_{\mc C}} & \text{ si } P \in \mc L_{reg} (\mc C) 
+    \end{cases}$$
+    y adem\'as si $P\in \mc L_{reg} (\mc C) \Rightarrow \dim T_P \mc L (\mc C) = \dim P^{\perp_{\mc C}} = \dim \bb P(V)-1;$ es decir, $T_P \mc L (\mc C)$ es un hiperplano. 
+\end{prop}
+\begin{dem}
+    Dada $r\in R_P$ se tendr\'a $r=P+Q$. Si $P = [v_o], \, Q=[v_1]$ como $P \in \mc L(\mc C)$, 
+    $$g|_{\langle v_o,v_1\rangle} = \begin{pmatrix}
+        0 & g(v_o,v_1) \\ g(v_1,v_o) & g(v_1,v_1)   
+    \end{pmatrix} \Rightarrow \det g|_{\langle v_o,v_1\rangle} = g(v_o,v_1)^2$$
+    y $P \in \mc V(\mc C) \iff v_o \in \rad g$. 
+    $$r\in T_P \mc L(\mc C) \iff r \cap r^{\perp_\mc C} \neq \emptyset \Rightarrow \exists \, P \in r\cap  r^{\perp_\mc C} $$
+    de forma que $\det g|_{\langle v_o,v_1\rangle} = g(v_o,v_1)^2 = 0$ porque $r \cap r^{\perp_\mc C} = \bb P(\rad g|_{\langle v_o,v_1\rangle})$.
+
+    Si $P \in \mc V(\mc C)\iff v_o\in \rad g \iff g(v_o,v_1) = 0$ y por tanto cualquier $Q \in \bb P(V)$ pertenece a $T_P \mc L(\mc C)$. 
+
+    Por otra parte, si $P \in \mc L_{reg}(\mc C)$, $g(v_o,-) \in V^*$ es una forma no nula y la condici\'on de tangencia de $r=P+Q$ es exactamente
+    $$g(v_o,v_1) = 0 \iff Q \in P^{\perp_\mc C}$$
+\end{dem}
+\begin{obs}
+    Si $(V,g)$ es una geoetr\'ia y $W\subset V$ es un subespacio tal que $g|_W$ es no degenerada, entonces
+    \begin{align*}
+        \dim W^{\perp_g} & = \dim V - \dim W = \codim W
+    \end{align*}
+    y en general
+    \begin{align*}
+        \dim W^{\perp_g} & = \dim V - \dim W  + \dim W \cap V^{\perp}= \codim W + \dim W \cap \rad g
+    \end{align*}
+    de forma que
+    \begin{align*}
+        \dim \langle v_o \rangle^{\perp_g} & = \dim V - 1 +\dim \langle v_o \rangle\cap \rad g =\dim V-1
+    \end{align*}
+    luego $T_P \mc L (\mc C) $ es un hiperplano. 
+\end{obs}
+Sea $\mc C\in \mc C(\bb P(V))$ una hipercu\'adrica 
+\begin{defi}
+    Se dice que una subvariedad $X \in Sub(\bb P(V))$ es \textbf{tangente al locus racional}  $ \mc L (\mc C) $ en un punto $P\in  \mc L (\mc C) $ si toda recta $r\in R_P(X)$ (recta de $R_P$ contenica en $X$) es tangente a $ \mc L (\mc C) $ en $P$.
+\end{defi}
+\begin{prop}
+    Dada $X\in Sub(\bb P(V))$, entonces se verifica que 
+    $$X\cap X^{\perp_\mc C} \subset X\cap \mc L (\mc C)  $$
+    mientras que $X \subset \mc L (\mc C)  \iff X$ es autoconjugada $\iff X\subset X^{\perp_\mc C}$. Adem\'as, $X$ es tangente al locus racional si y solo si $X\cap X^{\perp_\mc C} \neq \emptyset$, siendo el lugar de tangencia $X\cap X^{\perp_\mc C}$. 
+\end{prop}
+\begin{dem}
+    Sea $\mc C = [g]$, $X = \bb P(W)$. Dado $[v]\in X\cap X^{\perp_\mc C}$ se verifica que $g(v,v)=0$, es autoconjugado. Por tanto, $[v] \in  \mc L (\mc C) $ y $X\cap X^{\perp_\mc C}$. Por otra parte, si $X\subset  \mc L (\mc C)$, por la f\'ormula de polarizaci\'on $g(v_1,v_2) = \frac{1}{2} \Big(Q_g(v_1+v_2) - Q_g(v_1) - Q_g(v_2)\Big)$, $W$ verifica que todo vector es is\'otropo, por lo que $g|_W = 0 \iff W = \rad (g|_W)= W \cap W ^{\perp_\mc C} \Rightarrow W \subset W^{\perp_\mc C} \iff X \subset X^{\perp_\mc C}$. 
+
+    $X\in sub(\bb P(V))$ es tangente a $\mc L (\mc C) \iff \exists \, P \in \mc L (\mc C) $ tal que $R_P(X) \subset T_P\mc L (\mc C)$. Es decir, $X$ es tangente a $\mc L (\mc C) $ en $P$ si para todo $Q\in X-\{P\}$ la recta $r=P+Q$ es tangente a $\mc L (\mc C)$ en $P$. 
+
+    Si $P=[v_o], Q=[v_1] \in X = \bb P(W)$, procediendo como en la demostraci\'on anterior, se tiene que en $P$
+    $$g(v_o,v_1) = 0$$
+    y como $v_1 \in W - \{v_o\}$ es arbitratrio y adem\'as, $g(v_o,v_o) = 0$, concluimos que $X$ es tangente a $\mc L (\mc C) \iff \langle v_o \rangle \in W^{\perp} \iff P\in X^{\perp_\mc C}$. 
+\end{dem}
+\begin{obs}
+    $X\cap\mc V(\mc C) \subset X\cap X^{\perp_\mc C} $ pues
+    $$W \cap \rad g \subset W\cap W^{\perp} = \rad g|_W$$
+    y $W_1 \subset W_2 \Rightarrow W_1^{\perp} \supset W_2^{\perp}$, Luego
+    $$W\subset V \Rightarrow W^{\perp} \supset V^{\perp} = \rad g $$
+    $$W\cap V^{\perp} \subset W\cap W^{\perp}$$
+    De forma que si $X$ es tangente a $\mc L (\mc C) $ entonces el lugar de tangencia $X\cap X^{\perp_\mc C} $ descompone como 
+    $$X\cap X^{\perp_\mc C}  = (X\cap X^{\perp_\mc C} ) \cap \mc L_{reg} (\mc C) \perp (X\cap X^{\perp_\mc C} ) \cap \mc L_{sing} (\mc C)  = (X\cap X^{\perp_\mc C} ) \cap \mc L_{reg} (\mc C) \perp X \cap \mc V(\mc C) $$
+\end{obs}
+\begin{defi}
+    Se dice que una subvariedad lineal $X \in Sub(\bb P(V))$ es \textbf{tangente al locus regular} de $\mc C$ si $X$ es tangente a $ \mc L (\mc C)$ y su lugar de tangencia $X\cap X^{\perp_\mc C}$ contiene al menos un punto regular, es decir, si $X \cap \mc V(\mc C) \subsetneqq X\cap X^{\perp_\mc C}$. 
+\end{defi}
+
+%          T_P \mc L (\mc C)                    ^{\perp_\mc C} 
