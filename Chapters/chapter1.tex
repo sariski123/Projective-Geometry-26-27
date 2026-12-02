@@ -1,6 +1,4 @@
-
-
-\chapter{Introducción al Espacio Proyectivo y Acciones de Grupos}
+\chapter{Introducción al Espacio Proyectivo y Acciones de Grupos} \justifying
 
 \begin{defi}[Espacio Proyectivo]
 Dado un $\KK$-espacio vectorial $V$, el \emph{espacio proyectivo} asociado o la \emph{proyectivización} de $V$ es el conjunto cociente:
@@ -5575,4 +5573,375 @@ Sea $\mc C\in \mc C(\bb P(V))$ una hipercu\'adrica
     Se dice que una subvariedad lineal $X \in Sub(\bb P(V))$ es \textbf{tangente al locus regular} de $\mc C$ si $X$ es tangente a $ \mc L (\mc C)$ y su lugar de tangencia $X\cap X^{\perp_\mc C}$ contiene al menos un punto regular, es decir, si $X \cap \mc V(\mc C) \subsetneqq X\cap X^{\perp_\mc C}$. 
 \end{defi}
 
-%          T_P \mc L (\mc C)                    ^{\perp_\mc C} 
+
+% 02/12/2026
+\begin{obs}
+    Para cualquier subvariedad lineal $X \subseteq \mathbb{P}(V)$ se verifica $\mathcal{V}(\mathcal{C}) \subseteq X^{\perp_{\mathcal{C}}}$ y, por tanto, $X \cap \mathcal{V}(\mathcal{C}) \subseteq X \cap X^{\perp_{\mathcal{C}}}$.
+    \begin{itemize}
+        \item Con la definici\'on de tangencia al locus $\mathcal{L}(\mathcal{C})$ ($X \cap X^{\perp_{\mathcal{C}}} \neq \emptyset$), toda recta $r$ que pase por $\mathcal{V}(\mathcal{C})$ resulta tangente a $\mathcal{L}(\mathcal{C})$, aunque no sea tangente a la hipercu\'adrica en ning\'un punto regular y solo la corte en el v\'ertice (por ejemplo, una recta que atraviese la punta de un cono sin estar contenida en \'el).
+        \item Con la nueva definici\'on de tangencia al locus regular $\mathcal{L}_{\mathrm{reg}}(\mathcal{C})$, que exige la inclusi\'on estricta
+        \[
+            X \cap \mathcal{V}(\mathcal{C}) \subsetneqq X \cap X^{\perp_{\mathcal{C}}},
+        \]
+        una recta $r$ que pasa por un v\'ertice puntual $\mathcal{V}(\mathcal{C}) = \{V_{\mathcal{C}}\}$ solo puede cumplir $\{V_{\mathcal{C}}\} \subsetneqq r \cap r^{\perp_{\mathcal{C}}} \subseteq r$ si $r \cap r^{\perp_{\mathcal{C}}} = r$, esto es, si $r \subseteq \mathcal{L}(\mathcal{C})$. En consecuencia, las \'unicas rectas por el v\'ertice tangentes al locus regular son las generatrices contenidas en el cono completo.
+    \end{itemize}
+    \begin{center}
+\begin{tikzpicture}[scale=0.92]
+
+    % =========================================================
+    % IZQUIERDA: TANGENCIA AL LOCUS L(C)
+    % =========================================================
+    \begin{scope}[shift={(0,0)}]
+        \node[align=center, font=\bfseries\small] at (0, 3.65)
+            {Tangencia al locus $\mathcal{L}(\mathcal{C})$\\
+             \normalfont\footnotesize $r \cap r^{\perp_{\mathcal{C}}} \neq \emptyset$};
+
+        \coordinate (V) at (0,0);
+
+        % Relleno suave del cono completo (dos hojas)
+        \fill[gray!12] (V) -- (-1.571,2.120)
+            arc[start angle=191, end angle=349, x radius=1.6, y radius=0.42] -- cycle;
+        \fill[gray!22] (0,2.2) ellipse[x radius=1.6, y radius=0.42];
+        \fill[gray!12] (V) -- (-1.571,-2.120)
+            arc[start angle=169, end angle=371, x radius=1.6, y radius=0.42] -- cycle;
+
+        % Contorno del cono completo
+        \draw[thick] (-1.571,-2.120) -- (1.571,2.120);
+        \draw[thick] (1.571,-2.120) -- (-1.571,2.120);
+        \draw[thick] (0,2.2) ellipse[x radius=1.6, y radius=0.42];
+        \draw[thick] (-1.571,-2.120)
+            arc[start angle=169, end angle=371, x radius=1.6, y radius=0.42];
+        \draw[dashed, gray!70!black] (-1.571,-2.120)
+            arc[start angle=169, end angle=11, x radius=1.6, y radius=0.42];
+
+        % r1: tangente en un punto regular P
+        \coordinate (P) at (1.028,-2.522);
+        \draw[thick, blue!75!black] (0.05,-2.74) -- (2.07,-2.29)
+            node[right] {$r_1$};
+        \fill[blue!75!black] (P) circle (1.6pt) node[below] {$P$};
+
+        % r2: generatriz contenida en el cono completo
+        \draw[thick, green!55!black] (V) -- (-0.78,-2.97)
+            node[left] {$r_2$};
+        \draw[thick, dashed, green!55!black] (V) -- (0.676,2.581);
+        \draw[thick, green!55!black] (0.676,2.581) -- (0.78,2.97);
+
+        % r3: recta exterior que solo pasa por V_C (SÍ es tangente a L(C))
+        \draw[thick, red!80!black] (-2.15,-0.42) -- (2.15,0.42)
+            node[right] {$r_3$};
+
+        % r4: recta interior que solo corta en V_C (SÍ es tangente a L(C))
+        \draw[thick, red!80!black] (0,-2.98) -- (0,-2.62);
+        \draw[thick, dashed, red!80!black] (0,-2.62) -- (0,1.78);
+        \draw[thick, red!80!black] (0,1.78) -- (0,2.98)
+            node[right] {$r_4$};
+
+        % Vértice V_C
+        \fill (V) circle (1.8pt);
+        \node[fill=white, inner sep=1pt, font=\small] at (-0.52,0.24) {$V_{\mathcal{C}}$};
+    \end{scope}
+
+    % Separador central
+    \draw[gray!40, dashed] (3.35,-3.1) -- (3.35,3.9);
+
+    % =========================================================
+    % DERECHA: TANGENCIA AL LOCUS REGULAR L_reg(C)
+    % =========================================================
+    \begin{scope}[shift={(6.7,0)}]
+        \node[align=center, font=\bfseries\small] at (0, 3.65)
+            {Tangencia al locus regular $\mathcal{L}_{\mathrm{reg}}(\mathcal{C})$\\
+             \normalfont\footnotesize $r \cap \mathcal{V}(\mathcal{C}) \subsetneqq r \cap r^{\perp_{\mathcal{C}}}$};
+
+        \coordinate (V2) at (0,0);
+
+        % Relleno suave del cono completo
+        \fill[gray!12] (V2) -- (-1.571,2.120)
+            arc[start angle=191, end angle=349, x radius=1.6, y radius=0.42] -- cycle;
+        \fill[gray!22] (0,2.2) ellipse[x radius=1.6, y radius=0.42];
+        \fill[gray!12] (V2) -- (-1.571,-2.120)
+            arc[start angle=169, end angle=371, x radius=1.6, y radius=0.42] -- cycle;
+
+        % Contorno del cono completo
+        \draw[thick] (-1.571,-2.120) -- (1.571,2.120);
+        \draw[thick] (1.571,-2.120) -- (-1.571,2.120);
+        \draw[thick] (0,2.2) ellipse[x radius=1.6, y radius=0.42];
+        \draw[thick] (-1.571,-2.120)
+            arc[start angle=169, end angle=371, x radius=1.6, y radius=0.42];
+        \draw[dashed, gray!70!black] (-1.571,-2.120)
+            arc[start angle=169, end angle=11, x radius=1.6, y radius=0.42];
+
+        % r3 y r4: YA NO son tangentes (punteadas en gris con aspa)
+        \draw[densely dotted, gray!75] (-2.15,-0.42) -- (2.15,0.42)
+            node[right, red!75!black] {\scriptsize $\times\; r_3$};
+        \draw[densely dotted, gray!75] (0,-2.98) -- (0,2.98)
+            node[right, red!75!black] {\scriptsize $\times\; r_4$};
+
+        % r1: tangente en un punto regular P (SÍ)
+        \coordinate (P2) at (1.028,-2.522);
+        \draw[thick, blue!75!black] (0.05,-2.74) -- (2.07,-2.29)
+            node[right] {$r_1$};
+        \fill[blue!75!black] (P2) circle (1.6pt) node[below] {$P$};
+
+        % r2: generatriz contenida en el cono completo (SÍ)
+        \coordinate (Q2) at (-0.44,-1.68);
+        \draw[thick, green!55!black] (V2) -- (-0.78,-2.97)
+            node[left] {$r_2$};
+        \draw[thick, dashed, green!55!black] (V2) -- (0.676,2.581);
+        \draw[thick, green!55!black] (0.676,2.581) -- (0.78,2.97);
+        \fill[green!55!black] (Q2) circle (1.6pt) node[left] {$Q$};
+
+        % Vértice V_C
+        \fill (V2) circle (1.8pt);
+        \node[fill=white, inner sep=1pt, font=\small] at (-0.52,0.24) {$V_{\mathcal{C}}$};
+    \end{scope}
+
+    % =========================================================
+    % LEYENDA COMÚN INFERIOR
+    % =========================================================
+    \node[draw=gray!50, rounded corners=3pt, inner sep=6pt, anchor=north, font=\footnotesize]
+        at (3.35, -3.35) {%
+        \begin{tabular}{@{}l@{\quad}l@{}}
+            \textcolor{blue!75!black}{\rule[2.5pt]{14pt}{1.2pt}}\; $r_1$: tangente en punto regular $P \notin \mathcal{V}(\mathcal{C})$ &
+            \textcolor{green!55!black}{\rule[2.5pt]{14pt}{1.2pt}}\; $r_2$: generatriz por $V_{\mathcal{C}}$ ($r_2 \subseteq \mathcal{L}(\mathcal{C})$) \\[2pt]
+            \multicolumn{2}{@{}l@{}}{%
+                \textcolor{red!80!black}{\rule[2.5pt]{14pt}{1.2pt}}\; $r_3, r_4$: solo cortan al cono en $V_{\mathcal{C}}$ \;(tangentes a $\mathcal{L}(\mathcal{C})$, pero \textbf{no} a $\mathcal{L}_{\mathrm{reg}}(\mathcal{C})$)
+            }
+        \end{tabular}%
+    };
+\end{tikzpicture}
+\end{center}
+\end{obs}
+\begin{prop}
+    \color{red} Falta, pedir. El espacio tangente de subvariedades tangentes al locus regular no es una subvariedad.
+\end{prop}
+\section{Hipercu\'adrica dual}
+
+\begin{defi}[M\'etrica dual y caso general]
+    Sea $(V, g)$ una $\Bbbk$-geometr\'ia finito dimensional y sea $p_g \colon V \to V^*$, $p_g(v) = g(v, -)$, su polaridad.
+    \begin{itemize}
+        \item Si $g$ es \emph{no degenerada}, $p_g$ es un isomorfismo y la \textbf{m\'etrica dual} $g^\vee$ sobre $V^*$ viene dada por
+        \[
+            g^\vee(\omega_1, \omega_2) \coloneqq g\big(p_g^{-1}(\omega_1),\, p_g^{-1}(\omega_2)\big), \qquad \omega_1, \omega_2 \in V^*.
+        \]
+        En t\'erminos matriciales, si $B$ es una base de $V$ y $B^*$ su base dual en $V^*$, se verifica $(g^\vee)_{B^*} = (g_B)^{-1}$.
+        \item En general (si $g$ puede ser degenerada), sea $\bar{g}$ la proyecci\'on irreducible de $g$ en $V/\operatorname{rad} g$. A trav\'es de la inclusi\'on natural $p^* \colon (V/\operatorname{rad} g)^* \hookrightarrow V^*$ asociada a la proyecci\'on $p \colon V \to V/\operatorname{rad} g$, la m\'etrica dual $\bar{g}^\vee$ define una m\'etrica no degenerada sobre el subespacio $(\operatorname{rad} g)^\circ = \operatorname{Im} p_g \subset V^*$.
+    \end{itemize}
+\end{defi}
+
+\begin{defi}[Hipercu\'adrica dual]
+    Sea $\mathcal{C} = [g] \in \mathcal{C}(\mathbb{P}(V))$ una hipercu\'adrica con v\'ertice $\mathcal{V}_{\mathcal{C}} = \mathbb{P}(\operatorname{rad} g) \subset \mathbb{P}(V)$.
+    \begin{enumerate}
+        \item Si $\mathcal{C}$ es \emph{no degenerada} ($\mathcal{V}_{\mathcal{C}} = \emptyset$), se llama \textbf{hipercu\'adrica dual} (o \emph{envolvente}) de $\mathcal{C}$ a la hipercu\'adrica no degenerada $\mathcal{C}^\vee \coloneqq [g^\vee]$ del espacio proyectivo dual $\mathbb{P}(V^*)$.
+        \item En general, se denomina \textbf{hipercu\'adrica dual} de $\mathcal{C}$ a la hipercu\'adrica irreducible $\mathcal{C}^\vee \coloneqq [\bar{g}^\vee]$ definida en la subvariedad incidente $\mathcal{V}_{\mathcal{C}}^\circ = \mathbb{P}\big((\operatorname{rad} g)^\circ\big) \subset \mathbb{P}(V^*)$ del v\'ertice $\mathcal{V}_{\mathcal{C}} \subset \mathbb{P}(V)$ de $\mathcal{C}$.
+        \item Rec\'iprocamente, se denomina \textbf{hipercu\'adrica dual de una hipercu\'adrica irreducible} $\mathcal{C}'$ definida en una subvariedad lineal $X \subset \mathbb{P}(V)$ a la hipercu\'adrica $\mathcal{C}'^\vee$ del espacio proyectivo dual $\mathbb{P}(V^*)$ cuyo v\'ertice es el incidente $X^\circ$ a $X$ y cuya proyecci\'on irreducible en la radiaci\'on $R_{X^\circ}$ de v\'ertice $X^\circ$ es la hipercu\'adrica dual de $\mathcal{C}'$.
+    \end{enumerate}
+\end{defi}
+
+\begin{obs}
+    Se establece as\'i una dualidad biun\'ivoca entre las hipercu\'adricas de $\mathbb{P}(V)$ y las hipercu\'adricas irreducibles definidas en subvariedades lineales del espacio proyectivo dual $\mathbb{P}(V^*)$, verific\'andose $(\mathcal{C}^\vee)^\vee = \mathcal{C}$.
+\end{obs}
+
+\begin{teo}[Caracterizaci\'on geom\'etrica]
+    Dada una hipercu\'adrica $\mathcal{C}$ en $\mathbb{P}(V)$, los puntos de su hipercu\'adrica dual $\mathcal{C}^\vee \subset \mathbb{P}(V^*)$ son los hiperplanos $H \subset \mathbb{P}(V)$ que pasan por el v\'ertice $\mathcal{V}_{\mathcal{C}}$ y son autoconjugados; es decir, el lugar de los hiperplanos $H$ cuya subvariedad lineal polar $H^{\perp_{\mathcal{C}}}$ est\'a contenida en $H$. En particular, si $\mathcal{C}$ es no degenerada, $\mathcal{C}^\vee$ es el conjunto de los hiperplanos tangentes a $\mathcal{C}$.
+\end{teo}
+\section{C\'onicas}
+\begin{teo}
+    Toda c\'onica ($\bb P^2$) no singular $\mc C$ tal que $\mc L(\mc C) \neq \emptyset$ puede ponerse en correspondencia biun\'ivoca con una recta proyectiva. 
+\end{teo}
+    Dado $P\in \mc L(\mc C)$, 
+    $$\bt R_P \rar{\varphi_P} & \mc L(\mc C) \\[-5mm] r \rarmaps & r \cap  \mc L(\mc C) - \{P\} \\[-5mm] r=P ^{\perp_\mc C} \rarmaps & P  \et $$
+    si $r$ no es tangente en el primer caso, y en el segundo al no ser degenerada $ r=P ^{\perp_\mc C}$. Rec\'iprocamente,    
+    $$\bt  \mc L(\mc C) \rar{\psi_P} & R_P \\[-5mm] Q \rarmaps & P+Q \\[-5mm] P \rarmaps & P ^{\perp_\mc C}  \et $$
+
+    En forma de dibujo, tenemos que 
+    %(elipse con un punto $P$ por el que pasa $P r=P ^{\perp_\mc C}$ y otra recta que pasa por $P$ y corta a la elipse en otro punto, y si cortamos este haz de rectas con otra cada una corta en un punto distinto, dando la identificaci\'on). 
+    
+    \begin{center}\begin{tikzpicture}[scale=1.05]
+    % === CÓNICA NO SINGULAR L(C) (elipse) ===
+    \draw[very thick, blue!75!black] (0,0) ellipse [x radius=2.0, y radius=1.3];
+    \node[blue!75!black] at (28:2.35 and 1.80) {$\mathcal{L}(\mathcal{C})$};
+
+    % Punto base P en el vértice superior de la cónica (ángulo 90°)
+    \coordinate (P)  at (90:2.0 and 1.3);
+
+    % Otros puntos sobre la cónica
+    \coordinate (Q)  at (-35:2.0 and 1.3);
+    \coordinate (Q2) at (-130:2.0 and 1.3);
+    \coordinate (Q3) at (195:2.0 and 1.3);
+    \coordinate (Q4) at (-65:2.0 and 1.3);
+
+    % === RECTA PROYECTIVA L (horizontal, por abajo) ===
+    \coordinate (L1) at (-4.5, -2.0);
+    \coordinate (L2) at (4.5, -2.0);
+    \draw[thick] (L1) -- (L2) node[right] {$L \cong \mathbb{P}^1$};
+
+    % Intersecciones exactas de las rectas secantes del haz R_P con L (y = -2.0)
+    \coordinate (QL)  at (2.643, -2.0);  % Corte de r = P + Q con L
+    \coordinate (Q2L) at (-1.848, -2.0); % Corte de r' = P + Q' con L
+    \coordinate (Q3L) at (-3.896, -2.0); % Otras rectas del haz
+    \coordinate (Q4L) at (1.126, -2.0);
+
+    % === RECTAS AUXILIARES DEL HAZ R_P ===
+    \draw[thin, gray!65] ($(P)!-0.20!(Q3L)$) -- ($(P)!1.10!(Q3L)$);
+    \draw[thin, gray!65] ($(P)!-0.29!(Q4L)$) -- ($(P)!1.12!(Q4L)$);
+
+    % === RECTA POLAR / TANGENTE P^{\perp_C} (horizontal por arriba, paralela a L) ===
+    \draw[thick, red!80!black] (-4.5, 1.3) -- (4.5, 1.3)
+        node[right] {$P^{\perp_{\mathcal{C}}}$};
+
+    % === RECTA SECANTE PRINCIPAL r = P + Q ===
+    \draw[thick, green!55!black] ($(P)!-0.24!(QL)$) -- ($(P)!1.12!(QL)$);
+    \path (P) -- (Q) node[pos=0.55, above, sloped, green!55!black] {\small $r = P + Q$};
+
+    % === SEGUNDA RECTA SECANTE r' = P + Q' ===
+    \draw[thick, orange!85!black] ($(P)!-0.27!(Q2L)$) -- ($(P)!1.12!(Q2L)$);
+    \path (Q2) -- (Q2L) node[pos=0.55, left=2pt, orange!85!black] {\small $r'$};
+
+    % === ARCO INDICANDO EL HAZ DE RECTAS R_P ===
+    \draw[dashed, gray!80!black] ($(P) + (15:0.78)$) arc [start angle=15, end angle=165, radius=0.78];
+    \node[gray!60!black] at ($(P) + (85:1.06)$) {$R_P$};
+
+    % === PUNTOS Y ETIQUETAS ===
+    % Puntos auxiliares (en gris)
+    \fill[gray!75] (Q3)  circle (1.3pt);
+    \fill[gray!75] (Q3L) circle (1.3pt);
+    \fill[gray!75] (Q4)  circle (1.3pt);
+    \fill[gray!75] (Q4L) circle (1.3pt);
+
+    % Punto base P
+    \fill[black] (P) circle (2.0pt) node[above left=2pt and 6pt] {$P$};
+
+    % Puntos sobre la cónica
+    \fill[green!55!black]  (Q)  circle (1.8pt) node[right=1pt] {$Q$};
+    \fill[orange!85!black] (Q2) circle (1.8pt) node[below=1pt] {$Q'$};
+
+    % Puntos correspondientes sobre L
+    \fill[orange!85!black] (Q2L) circle (1.8pt) node[below right=2pt] {$Q'_L$};
+    \fill[green!55!black]  (QL)  circle (1.8pt) node[below=2pt] {$Q_L$};
+\end{tikzpicture}
+\end{center}
+    Esto es similar a la proyecci\'on estereográfica.
+    
+\begin{dem}
+    \begin{align*}
+        (\psi_P \circ \varphi_P)(P ^{\perp_\mc C}) & = \psi_P(P) = P ^{\perp_\mc C} \\   (\psi_P \circ \varphi_P)(r) & = \psi_P(r \cap  \mc L (\mc C)  -\{P\}) = P + (r \cap  \mc L (\mc C)  -\{P\}) = P+Q \\[3mm]
+        (\varphi_P \circ \psi_P) (P ^{\perp_\mc C}) & = \varphi((P ^{\perp_\mc C})) = P\\
+         (\varphi_P \circ \psi_P) (Q) & =\varphi_P(P+Q) = (P+Q) \cap  \mc L (\mc C) - \{P\} = Q  
+    \end{align*}
+    \begin{ejer}
+        Comprobar que no depende del $P$ elegido. Al final solo difieren en una proyectividad. Aqu\'i se usa que es no singular.
+    \end{ejer}
+\end{dem}
+\begin{cor}
+Las c\'onicas no degeneradas son conceptos proyectivos, es decir, podemos trabajar sobre c\'onicas no degeneradas como en la recta, con razones dobles, etc. 
+\end{cor}
+\begin{custom}
+[Recordatorio] $\mc C_1$ es equivalente a $\mc C_2 \iff \exists \, \varphi \in \PGL(\bb P(V))$ tal que $\varphi\circ \mc C_1 = \mc C_2$. Esto es, si $\mc C_1= [g_1], \, \mc C_2= [g_2]$, entonces $\exists \, T\in Aut_{\Bbbk}(V)$ y $\lambda\in \Bbbk^*$ tal que 
+$$T^* g_2 = \lambda g_1 $$
+$(V,\lambda g_1) \sim (V,\lambda g_2)$. 
+
+Si $\KK = \bb R$ \'o $\bb C$, y suponiendo $\dim \bb P(V)=m$, $1\leq r_g\leq m+1$.
+\end{custom}
+usando el criterio de Descartes para el polinomio caracter\'istico de la m\'etrica 
+$$m+1 = r_o + 2i + |r_+ - r_-|$$
+y as\'i la signatura no clasifica pues por la $\varphi$ anterior podemos variarla. 
+\begin{teo} Sea $\bb P(V)$ un $\kk$-espacio proyectivo con $\kk = \bb R \text{ \'o } \bb C$. Las hipercu\'adricas de $\bb P(V)$ est\'an clasificadas proyectivamente por 
+    $$\{rg(\mc C) , i(\mc C)\}$$
+Para c\'onicas, se tiene que 
+$$1\leq r_g \leq 3 \qquad V = \rad g \perp H_{2i} \perp W \qquad 3 = r_o +2\min\{r_+, r_-\} + |r_+-r_-|$$
+Por la \textbf{ley de inercia de Sylvester}, toda m\'etrica sim\'etrica real $g$ sobre $\mathbb{R}^3$ admite una base en la que su matriz es diagonal con entradas en $\{1, -1, 0\}$. Como en $\mathbb{P}^2(\mathbb{R})$ una c\'onica est\'a definida salvo escalar no nulo ($\mathcal{C} = [g] = [-g]$), cambiar el signo de toda la matriz produce la misma c\'onica (por lo que podemos suponer siempre $p \geq q$).
+
+En funci\'on del rango $r = \operatorname{rang}(g) \in \{1,2,3\}$ y del \'indice de Witt $i = \min(p,q)$, existen exactamente \textbf{cinco clases proyectivas} de c\'onicas reales:
+
+\begin{table}[htbp]
+\centering
+\renewcommand{\arraystretch}{1.9}
+\begin{tabular}{@{}c c c c l@{}}
+\toprule
+$r$ & $i$ & \textbf{Matriz reducida} & \textbf{Ecuaci\'on reducida} & \textbf{Descripci\'on geom\'etrica en $\mathbb{P}^2(\mathbb{R})$} \\
+\midrule
+$3$ & $0$ &
+$\begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}$ &
+$x_0^2 + x_1^2 + x_2^2 = 0$ &
+\begin{tabular}{@{}l@{}} No degenerada sin puntos reales \\ ($\mathcal{L}(\mathcal{C}) = \emptyset$, c\'onica imaginaria). \end{tabular} \\
+
+$3$ & $1$ &
+$\begin{pmatrix} -1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}$ &
+$-x_0^2 + x_1^2 + x_2^2 = 0$ &
+\begin{tabular}{@{}l@{}} No degenerada con puntos reales \\ ($\mathcal{L}(\mathcal{C}) \cong \mathbb{P}^1(\mathbb{R})$). \end{tabular} \\
+
+$2$ & $0$ &
+$\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}$ &
+$x_1^2 + x_2^2 = 0$ &
+\begin{tabular}{@{}l@{}} Par de rectas complejas conjugadas \\ ($\mathcal{L}(\mathcal{C}) = \mathcal{V}(\mathcal{C}) = \{[1,0,0]\}$, sin ptos.\ reg.). \end{tabular} \\
+
+$2$ & $1$ &
+$\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & -1 \end{pmatrix}$ &
+$x_1^2 - x_2^2 = 0$ &
+\begin{tabular}{@{}l@{}} Par de rectas reales distintas \\ ($x_1 = \pm x_2$, se cortan en $\mathcal{V}(\mathcal{C}) = \{[1,0,0]\}$). \end{tabular} \\
+
+$1$ & $0$ &
+$\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix}$ &
+$x_2^2 = 0$ &
+\begin{tabular}{@{}l@{}} Recta real doble \\ ($\mathcal{L}(\mathcal{C}) = \mathcal{V}(\mathcal{C}) \equiv (x_2 = 0)$). \end{tabular} \\
+\bottomrule
+\end{tabular}
+\caption{Clasificaci\'on proyectiva de las c\'onicas en $\mathbb{P}^2(\mathbb{R})$.}
+\end{table}
+
+\begin{obs}
+    Por la equivalencia proyectiva $[g] = [-g]$, las matrices con signos opuestos pertenecen a la misma clase:
+    \[
+        \operatorname{diag}(1,1,1) \sim \operatorname{diag}(-1,-1,-1), \quad
+        \operatorname{diag}(-1,1,1) \sim \operatorname{diag}(1,-1,-1),
+    \]
+    \[
+        \operatorname{diag}(0,1,1) \sim \operatorname{diag}(0,-1,-1), \quad
+        \operatorname{diag}(0,0,1) \sim \operatorname{diag}(0,0,-1).
+    \]
+\end{obs}
+\end{teo}
+
+
+%          T_P \mc L (\mc C)            \mc V(\mc C)        ^{\perp_\mc C} 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\newpage
+\section{Invariantes de una hipercu\'adrica}
+\begin{table}[htbp]
+\centering
+\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Invariante} & $\mathbb{R}$ & $\mathbb{C}$ \\
+\midrule
+Rango ($r_g = \operatorname{rang} g$) & $1 \leq r_g \leq m+1$ & $1 \leq r_g \leq m+1$ \\
+Dimensión del vértice ($\dim \mathcal{V}(\mathcal{C})$) & $m - r_g$ \quad ($\dim \emptyset = -1$) & $m - r_g$ \quad ($\dim \emptyset = -1$) \\
+Signatura de la métrica $g$ & $(p, q)$ con $p + q = r_g$, \; $p, q \geq 0$ & No aplica (solo $r_g$) \\
+Signatura proyectiva de $\mathcal{C} = [g]$ & $\{p, q\}$ (o $p \geq q \geq 0$) \; / \; $s_{\mathcal{C}} = |p - q|$ & No aplica \\
+Rango de $s_{\mathcal{C}} = |p - q|$ & $0 \leq s_{\mathcal{C}} \leq r_g$ \; ($s_{\mathcal{C}} \equiv r_g \pmod 2$) & --- \\
+Índice de Witt ($i(\mathcal{C})$) & $i(\mathcal{C}) = \min(p, q)$, \; $0 \leq i(\mathcal{C}) \leq \left\lfloor \dfrac{r_g}{2} \right\rfloor$ & $i(\mathcal{C}) = \left\lfloor \dfrac{r_g}{2} \right\rfloor$ \\
+Dimensión anisotrópica ($\dim W_{\mathrm{an}}$) & $|p - q| = r_g - 2i(\mathcal{C})$ & $r_g \bmod 2 \in \{0, 1\}$ \\
+Ecuación reducida proyectiva & $x_0^2 + \dots + x_{p-1}^2 - x_p^2 - \dots - x_{r_g-1}^2 = 0$ \; ($p \geq q$) & $x_0^2 + x_1^2 + \dots + x_{r_g-1}^2 = 0$ \\
+Invariantes completos & $(r_g,\, i(\mathcal{C}))$ \quad (equiv.\ $\{p, q\}$ o $(r_g, s_{\mathcal{C}})$) & $r_g$ \\
+Número de clases proyectivas & $\displaystyle\sum_{r=1}^{m+1}\left(\left\lfloor \frac{r}{2} \right\rfloor + 1\right) = \left\lfloor \frac{(m+1)(m+5)}{4} \right\rfloor$ & $m + 1$ \\
+\bottomrule
+\end{tabular}
+\caption{Invariantes proyectivos de una hipercuádrica $\mathcal{C} = [g]$ en $\mathbb{P}^m(\Bbbk)$ sobre $\mathbb{R}$ y $\mathbb{C}$.}
+\end{table}
