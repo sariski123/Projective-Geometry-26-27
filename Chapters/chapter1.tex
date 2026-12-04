@@ -5949,10 +5949,13 @@ por tanto la cu\'adrica dual va a ser una cu\'adrica definida en $\mc V(\mc C)^{
 \begin{defi}
     Si $\mc C=[g]$ es una cu\'adrica con \underline{v\'ertice no vac\'io} $\mc V(\mc C)$, entonces su \textbf{cu\'adrica dual} es $\mc C^{\vee} = [(\overline{g})^{\vee}]$ de $\mc V(\mc C)^{\circ} \subset \bb P(V^*)$.
 \end{defi}
-\begin{ejer}
+\begin{obs}
     Dada una c\'onica no degenerada $\mc C \equiv a^2 x_o^2- b^2 x_1^2-c^2 x_2^2=0$ en $\bb P^2_{\kk}$. Se tiene el sistema de referencia est\'andar $\mc R_S = \{P_o, P_1, P_2;U\}$ con $B_s = \{v_o,v_1,v_2\}$ que determina un sistema de referencia dual por la base dual $B^* = \{\omega_o, \omega_1, \omega_2\}$, entonces $\mc R_S^* = \{ \xi_o = [\omega_o], \xi_1 = [\omega_1], \xi_2 = [\omega_2]; U^* = [\omega_o + \omega_1 + \omega_2]\}$. Como la matriz inversa de $g$ es $\operatorname{diag}(1/a^2, -1/b^2, -1/c^2)$,  $\mc C^{\vee} \equiv \frac{1}{a^2} y_o^2- \frac{1}{b^2} y_1^2- \frac{1}{c^2} y_2^2=0$.
+\end{obs}
+\begin{ejer}
+    Determinar todas las rectas de $R_P$ que son tangentes a $\mc L(\mc C)$ si $P\nin \mc L(\mc C)$. Esto es lo que se suele llamar el cono tangente. 
     \begin{center}
-    \begin{tikzpicture}[scale=1.05]
+    \begin{tikzpicture}[scale=0.6]
         % Coordenadas exactas: elipse (x/2.2)^2 + (y/1.3)^2 = 1 y P = (-4.4, 0)
         \coordinate (P)  at (-4.4, 0);
         \coordinate (T1) at (-1.1, 1.1258);
@@ -5975,10 +5978,6 @@ por tanto la cu\'adrica dual va a ser una cu\'adrica definida en $\mc V(\mc C)^{
         \fill (T2) circle (1.7pt) node[below left] {$T_2$};
     \end{tikzpicture}
     \end{center}
-
-    El problema a resolver es el siguiente. 
-
-    Determinar todas las rectas de $R_P$ que son tangentes a $\mc L(\mc C)$ si $P\nin \mc L(\mc C)$.
 \end{ejer}
 \begin{dem}[Resolución]
 Sea $P = [v_o] \in \bb P^2_{\kk}$ un punto exterior a la cónica, es decir, $P \nin \mc L(\mc C)$, lo que equivale a $g(v_o, v_o) \neq 0$.
