@@ -5042,7 +5042,7 @@ $\mathcal{C}_1 \sim \mathcal{C}_2 $ (por la acción $\mathcal{C}_2 = \varphi \cd
 
 \section{Posici\'on relativa de una recta y una cu\'adrica}
 
-A lo largo de esta secci\'on supondremos que el cuerpo base $\Bbbk$ tiene caracter\'istica distinta de $2$ ($\operatorname{car}(\Bbbk) \neq 2$).
+A lo largo de esta secci\'on supondremos que el cuerpo base $\Bbbk$ tiene caracter\'istica distinta de $2$ ($\operatorname{ch}(\Bbbk) \neq 2$).
 
 \begin{prop}[Posici\'on relativa de una recta y una hipercu\'adrica]
     Sea $\mathbb{P}(V)$ un espacio proyectivo, $r \subset \mathbb{P}(V)$ una recta proyectiva y $\mathcal{C} = [g] \in \mathcal{C}(\mathbb{P}(V))$ una hipercu\'adrica. Denotemos por $r^{\perp_{\mathcal{C}}}$ la variedad polar de $r$ respecto de $\mathcal{C}$. Entonces se verifica exactamente uno de los tres casos siguientes:
@@ -5071,7 +5071,7 @@ A lo largo de esta secci\'on supondremos que el cuerpo base $\Bbbk$ tiene caract
         \[
             g(x_0 v_0 + x_1 v_1,\, x_0 v_0 + x_1 v_1) = a x_0^2 + 2b x_0 x_1 + c x_1^2 = 0.
         \]
-        Como $\operatorname{car}(\Bbbk) \neq 2$, su discriminante es $\Delta = 4(b^2 - ac) = -4\det(g|_W)_B \neq 0$. Por tanto, la ecuaci\'on posee exactamente dos ra\'ices proyectivas distintas en una extensi\'on cuadr\'atica de $\Bbbk$ (en $\Bbbk$ si $-\det(g|_W)_B \in (\Bbbk^*)^2$, o conjugadas en una extensi\'on cuadr\'atica si no es un cuadrado en $\Bbbk$).
+        Como $\operatorname{ch}(\Bbbk) \neq 2$, su discriminante es $\Delta = 4(b^2 - ac) = -4\det(g|_W)_B \neq 0$. Por tanto, la ecuaci\'on posee exactamente dos ra\'ices proyectivas distintas en una extensi\'on cuadr\'atica de $\Bbbk$ (en $\Bbbk$ si $-\det(g|_W)_B \in (\Bbbk^*)^2$, o conjugadas en una extensi\'on cuadr\'atica si no es un cuadrado en $\Bbbk$).
 
         \item \textbf{Caso $\dim \operatorname{rad}(g|_W) = 1$ ($r \cap r^{\perp_{\mathcal{C}}} = \{P\}$):}
         Si $P = [v_0]$, entonces $\operatorname{rad}(g|_W) = \langle v_0 \rangle$ y $\operatorname{rang}(g|_W) = 1$. Completamos $v_0$ a una base $B = \{v_0, v_1\}$ de $W$. Como $v_0 \in \operatorname{rad}(g|_W)$, se tiene $g(v_0, v_0) = g(v_0, v_1) = 0$, mientras que $c \coloneqq g(v_1, v_1) \neq 0$ (en caso contrario $v_1 \in \operatorname{rad}(g|_W)$, absurdo). As\'i, la matriz de $g|_W$ es
@@ -5141,7 +5141,7 @@ A lo largo de esta secci\'on supondremos que el cuerpo base $\Bbbk$ tiene caract
 \end{prop}
 
 \begin{dem}
-    Una subvariedad lineal $X = \mathbb{P}(U)$ est\'a contenida en $\mathcal{L}(\mathcal{C})$ si y solo si $g(u,u) = 0$ para todo $u \in U$. Como $\operatorname{car}(\Bbbk) \neq 2$, por la identidad de polarizaci\'on $g(u,u') = \frac{1}{2}\big(g(u+u', u+u') - g(u,u) - g(u',u')\big)$, esto equivale a que $U \subseteq V$ sea un subespacio \emph{totalmente is\'otropo} ($g|_U \equiv 0$).
+    Una subvariedad lineal $X = \mathbb{P}(U)$ est\'a contenida en $\mathcal{L}(\mathcal{C})$ si y solo si $g(u,u) = 0$ para todo $u \in U$. Como $\operatorname{ch}(\Bbbk) \neq 2$, por la identidad de polarizaci\'on $g(u,u') = \frac{1}{2}\big(g(u+u', u+u') - g(u,u) - g(u',u')\big)$, esto equivale a que $U \subseteq V$ sea un subespacio \emph{totalmente is\'otropo} ($g|_U \equiv 0$).
 
     Por el Teorema de Witt, todos los subespacios totalmente is\'otropos maximales de $(V,g)$ tienen la misma dimensi\'on vectorial, igual a $\dim \operatorname{rad}(g) + i$ (se construye uno tomando $\operatorname{rad}(g)$ junto con un vector is\'otropo no nulo de cada uno de los $i$ planos hiperb\'olicos $H_2^{(1)}, \dots, H_2^{(i)}$). Por tanto, la dimensi\'on proyectiva m\'axima de una subvariedad lineal $X = \mathbb{P}(U) \subseteq \mathcal{L}(\mathcal{C})$ es
     \[
@@ -5293,7 +5293,7 @@ que es el hiperplano de hipercu\'adricas que \emph{pasan por $P$}.
                 \begin{pmatrix} 0 & g_{01} \\ g_{01} & 0 \end{pmatrix}
                 \begin{pmatrix} x_0 \\ x_1 \end{pmatrix} = 0 \iff 2 g_{01} x_0 x_1 = 0 \iff g_{01} = 0
             \]
-            (pues $\operatorname{car}(\Bbbk) \neq 2$ y $x_0 x_1 \neq 0$). La matriz queda
+            (pues $\operatorname{ch}(\Bbbk) \neq 2$ y $x_0 x_1 \neq 0$). La matriz queda
             \[
                 g_B = \begin{pmatrix}
                     0 & 0 & g_{02} \\
@@ -5714,36 +5714,6 @@ Sea $\mc C\in \mc C(\bb P(V))$ una hipercu\'adrica
 \begin{prop}
     \color{red} Falta, pedir. El espacio tangente de subvariedades tangentes al locus regular no es una subvariedad.
 \end{prop}
-\section{Hipercu\'adrica dual}
-
-\begin{defi}[M\'etrica dual y caso general]
-    Sea $(V, g)$ una $\Bbbk$-geometr\'ia finito dimensional y sea $p_g \colon V \to V^*$, $p_g(v) = g(v, -)$, su polaridad.
-    \begin{itemize}
-        \item Si $g$ es \emph{no degenerada}, $p_g$ es un isomorfismo y la \textbf{m\'etrica dual} $g^\vee$ sobre $V^*$ viene dada por
-        \[
-            g^\vee(\omega_1, \omega_2) \coloneqq g\big(p_g^{-1}(\omega_1),\, p_g^{-1}(\omega_2)\big), \qquad \omega_1, \omega_2 \in V^*.
-        \]
-        En t\'erminos matriciales, si $B$ es una base de $V$ y $B^*$ su base dual en $V^*$, se verifica $(g^\vee)_{B^*} = (g_B)^{-1}$.
-        \item En general (si $g$ puede ser degenerada), sea $\bar{g}$ la proyecci\'on irreducible de $g$ en $V/\operatorname{rad} g$. A trav\'es de la inclusi\'on natural $p^* \colon (V/\operatorname{rad} g)^* \hookrightarrow V^*$ asociada a la proyecci\'on $p \colon V \to V/\operatorname{rad} g$, la m\'etrica dual $\bar{g}^\vee$ define una m\'etrica no degenerada sobre el subespacio $(\operatorname{rad} g)^\circ = \operatorname{Im} p_g \subset V^*$.
-    \end{itemize}
-\end{defi}
-
-\begin{defi}[Hipercu\'adrica dual]
-    Sea $\mathcal{C} = [g] \in \mathcal{C}(\mathbb{P}(V))$ una hipercu\'adrica con v\'ertice $\mathcal{V}_{\mathcal{C}} = \mathbb{P}(\operatorname{rad} g) \subset \mathbb{P}(V)$.
-    \begin{enumerate}
-        \item Si $\mathcal{C}$ es \emph{no degenerada} ($\mathcal{V}_{\mathcal{C}} = \emptyset$), se llama \textbf{hipercu\'adrica dual} (o \emph{envolvente}) de $\mathcal{C}$ a la hipercu\'adrica no degenerada $\mathcal{C}^\vee \coloneqq [g^\vee]$ del espacio proyectivo dual $\mathbb{P}(V^*)$.
-        \item En general, se denomina \textbf{hipercu\'adrica dual} de $\mathcal{C}$ a la hipercu\'adrica irreducible $\mathcal{C}^\vee \coloneqq [\bar{g}^\vee]$ definida en la subvariedad incidente $\mathcal{V}_{\mathcal{C}}^\circ = \mathbb{P}\big((\operatorname{rad} g)^\circ\big) \subset \mathbb{P}(V^*)$ del v\'ertice $\mathcal{V}_{\mathcal{C}} \subset \mathbb{P}(V)$ de $\mathcal{C}$.
-        \item Rec\'iprocamente, se denomina \textbf{hipercu\'adrica dual de una hipercu\'adrica irreducible} $\mathcal{C}'$ definida en una subvariedad lineal $X \subset \mathbb{P}(V)$ a la hipercu\'adrica $\mathcal{C}'^\vee$ del espacio proyectivo dual $\mathbb{P}(V^*)$ cuyo v\'ertice es el incidente $X^\circ$ a $X$ y cuya proyecci\'on irreducible en la radiaci\'on $R_{X^\circ}$ de v\'ertice $X^\circ$ es la hipercu\'adrica dual de $\mathcal{C}'$.
-    \end{enumerate}
-\end{defi}
-
-\begin{obs}
-    Se establece as\'i una dualidad biun\'ivoca entre las hipercu\'adricas de $\mathbb{P}(V)$ y las hipercu\'adricas irreducibles definidas en subvariedades lineales del espacio proyectivo dual $\mathbb{P}(V^*)$, verific\'andose $(\mathcal{C}^\vee)^\vee = \mathcal{C}$.
-\end{obs}
-
-\begin{teo}[Caracterizaci\'on geom\'etrica]
-    Dada una hipercu\'adrica $\mathcal{C}$ en $\mathbb{P}(V)$, los puntos de su hipercu\'adrica dual $\mathcal{C}^\vee \subset \mathbb{P}(V^*)$ son los hiperplanos $H \subset \mathbb{P}(V)$ que pasan por el v\'ertice $\mathcal{V}_{\mathcal{C}}$ y son autoconjugados; es decir, el lugar de los hiperplanos $H$ cuya subvariedad lineal polar $H^{\perp_{\mathcal{C}}}$ est\'a contenida en $H$. En particular, si $\mathcal{C}$ es no degenerada, $\mathcal{C}^\vee$ es el conjunto de los hiperplanos tangentes a $\mathcal{C}$.
-\end{teo}
 \section{C\'onicas}
 \begin{teo}
     Toda c\'onica ($\bb P^2$) no singular $\mc C$ tal que $\mc L(\mc C) \neq \emptyset$ puede ponerse en correspondencia biun\'ivoca con una recta proyectiva. 
@@ -5902,8 +5872,215 @@ $x_2^2 = 0$ &
 \end{obs}
 \end{teo}
 
+\newpage
 
-%          T_P \mc L (\mc C)            \mc V(\mc C)        ^{\perp_\mc C} 
+\section{Hipercu\'adrica dual}
+    \subsection{Caso no degenerado}
+    Sea $(V, g)$ una $\Bbbk$-geometr\'ia finito dimensional y sea $p_g \colon V \to V^*$, $p_g(v) = g(v, -)$, su polaridad.
+    Si $g$ es \emph{no degenerada}, $p_g$ es un isomorfismo y la \textbf{m\'etrica dual} $g^\vee$ sobre $V^*$ viene dada por
+    $$\bt g^{\vee}: V^* \times V^* \rar & \kk \\[-5mm] (\omega_1, \omega_2) \rarmaps & g^{\vee}(\omega_1, \omega_2) &[-11mm] \coloneqq g\big(p_g^{-1}(\omega_1),\, p_g^{-1}(\omega_2)\big)\et$$  
+    y entonces $p_g: (V,g) \longrightarrow (V^* , g^{\vee})$ es la \'unica isometr\'ia definida 
+    \begin{align*}
+        (p^*_g g^{\vee}) (v_1,v_2) = g^{\vee}(p_g(v_1), p_g(v_2)) = g(p_g^{-1}(v_1),p_g^{-1}(v_2)) = g(v_1,v_2) 
+    \end{align*}   
+    Como es no degenerada, $P=[v]\in \mc L(\mc C)$, $H_P = T_P \mc L (\mc C)$ entonces $(P^{\perp_{\mc C}})^{\circ} = [p_g(v)]$.
+
+    \begin{defi}
+        Si $\mc C \in \mc C(\bb P(V))$ es una cu\'adrica no degenerada entonces su \textbf{cu\'adrica dual} (o envolvente) $\mc C^{\vee} = [g^{\vee}] \in \mc C(\bb P(V^*))$. 
+    \end{defi}
+    Por tanto, la polaridad establece 
+    $$\bt p_g: \text{Is\'otropos}(V,g) \rar{\sim} & \text{Is\'otropos}(V^*,g^{\vee}) \\[-5mm] (Q_g)_0 \rar{\sim} \arrow[equal]{u} & (Q_{g^{\vee}})_0 \arrow[equal]{u} \et$$
+    y as\'i se tiene el isomorfismo
+    $$\bt \mc L(\mc C) \rar{\sim} &  \mc L(\mc C^{\vee}) \\[-5mm] 
+    P\rarmaps & (H_P)^{\circ} = (P^{\perp_{\mc C}})^{\circ}
+    \et$$
+    por tanto el locus racional de $\mc C^{\vee}$ representa los (incidentes a los) hiperplanos tangentes a la cu\'adrica $\mc C$.
+
+    \noindent\textbf{Interpretación geométrica de la cónica dual (envolvente).}
+    Dada una cónica no degenerada $\mathcal{C} = [g]$ en $\mathbb{P}^2_{\Bbbk}$, la polaridad asocia a cada punto $P \in \mathcal{L}(\mathcal{C})$ su recta polar $P^{\perp_{\mathcal{C}}}$, que es precisamente la recta tangente a $\mathcal{L}(\mathcal{C})$ en $P$. En el plano proyectivo dual $(\mathbb{P}^2_{\Bbbk})^* = \mathbb{P}(V^*)$, el conjunto de todas estas rectas tangentes coincide exactamente con el lugar geométrico $\mathcal{L}(\mathcal{C}^\vee)$ de la \emph{cónica dual} $\mathcal{C}^\vee = [g^\vee]$. Así, la cónica puntual $\mathcal{L}(\mathcal{C})$ queda completamente determinada como la \textbf{envolvente} de la familia de rectas que forman $\mathcal{L}(\mathcal{C}^\vee)$ (por lo que a $\mathcal{C}^\vee$ se la denomina también \emph{cónica envolvente}).
+
+    \begin{center}
+    \begin{tikzpicture}[scale=1.05]
+        % Semiejes de la elipse
+        \def\a{2.2}
+        \def\b{1.3}
+
+        % Familia de rectas tangentes (puntos de L(C^v)) recortadas a un marco limpio
+        \begin{scope}
+            \clip (-3.5, -2.3) rectangle (3.5, 2.3);
+            \foreach \t in {0, 15, 30, ..., 345} {
+                \draw[thin, blue!45!gray!70]
+                    ({\a*cos(\t) - 3*\a*sin(\t)}, {\b*sin(\t) + 3*\b*cos(\t)}) --
+                    ({\a*cos(\t) + 3*\a*sin(\t)}, {\b*sin(\t) - 3*\b*cos(\t)});
+            }
+            % Recta tangente destacada en t = 45 grados
+            \def\td{45}
+            \draw[thick, red!80!black]
+                ({\a*cos(\td) - 3*\a*sin(\td)}, {\b*sin(\td) + 3*\b*cos(\td)}) --
+                ({\a*cos(\td) + 3*\a*sin(\td)}, {\b*sin(\td) - 3*\b*cos(\td)});
+        \end{scope}
+
+        % Elipse (cónica puntual L(C))
+        \draw[very thick, black] (0,0) ellipse [x radius=\a, y radius=\b];
+
+        % Punto de tangencia destacado P y etiqueta de su polar (tangente)
+        \coordinate (P) at ({\a*cos(45)}, {\b*sin(45)});
+        \fill[red!80!black] (P) circle (2pt) node[below left, black] {$P$};
+        \node[red!80!black, right] at (2.15, 0.72) {$r = P^{\perp_{\mathcal{C}}} \in \mathcal{L}(\mathcal{C}^\vee)$};
+
+        % Etiquetas generales
+        \node at (0, 0) {$\mathcal{L}(\mathcal{C})$};
+        \node[blue!40!gray!90!black, below] at (0, -2.35)
+            {Familia de tangentes $\mathcal{L}(\mathcal{C}^\vee)$ cuya envolvente es $\mathcal{L}(\mathcal{C})$};
+    \end{tikzpicture}
+    \end{center}
+    \subsection{Caso degenerado}
+    Qu\'e pasa si $\rad g\neq \emptyset$, es decir, que $\mc C=[g]$ tiene v\'ertice $\mc V(\mc C)$ no vac\'io. Sabemos que 
+    $$\bt 0 \rar & \rad g \rar & V \rar{p} & V/\rad g \rar & 0 \et$$
+con $p: (V,g) \overset{\sim}{\longrightarrow} (V/\rad g, \overline{g})$ y $\exists ! \overline{g} \in Met(V/\rad g )$ no degenerada tal que $p^* \overline{g} = g$ con $\overline{g}(p(v_1), p(v_2)) = g(v_1,v_2)$. 
+
+Dualizando la sucesi\'on exacta, por el Teorema de Frobenius, la sucesi\'on
+$$\bt 0 \rar & (V/\rad g)^* \rar{i^*} & V^* \rar{p^*} & (\rad g)^* \rar & 0 \et$$
+es tambi\'en exacta, y por tanto $\Im p^* = \ker p^* = (\rad g)^{\circ}$, es decir, que 
+$$\bt 0 \rar & (V/\rad g)^* \arrow{rd}\rar{i^*} & V^* \rar{p^*} & (\rad g)^* \rar & 0 \\ 
+& & \Im p^* = (\rad g)^{\circ} \arrow[hook]{u} \arrow[squiggly]{r} & \mc V(\mc C)^{\circ}  \subset \bb P(V^*) 
+\et$$
+por tanto la cu\'adrica dual va a ser una cu\'adrica definida en $\mc V(\mc C)^{\circ}$, por ser $W\subset V \Rightarrow W^{\perp}\supset V^{\perp} = \rad g$, proyectivizando, $\bb P(\langle v \rangle^{\perp}) = H_{[v]} \supset \bb P(V^{\perp})$
+\begin{defi}
+    Si $\mc C=[g]$ es una cu\'adrica con \underline{v\'ertice no vac\'io} $\mc V(\mc C)$, entonces su \textbf{cu\'adrica dual} es $\mc C^{\vee} = [(\overline{g})^{\vee}]$ de $\mc V(\mc C)^{\circ} \subset \bb P(V^*)$.
+\end{defi}
+\begin{ejer}
+    Dada una c\'onica no degenerada $\mc C \equiv a^2 x_o^2- b^2 x_1^2-c^2 x_2^2=0$ en $\bb P^2_{\kk}$. Se tiene el sistema de referencia est\'andar $\mc R_S = \{P_o, P_1, P_2;U\}$ con $B_s = \{v_o,v_1,v_2\}$ que determina un sistema de referencia dual por la base dual $B^* = \{\omega_o, \omega_1, \omega_2\}$, entonces $\mc R_S^* = \{ \xi_o = [\omega_o], \xi_1 = [\omega_1], \xi_2 = [\omega_2]; U^* = [\omega_o + \omega_1 + \omega_2]\}$. Como la matriz inversa de $g$ es $\operatorname{diag}(1/a^2, -1/b^2, -1/c^2)$,  $\mc C^{\vee} \equiv \frac{1}{a^2} y_o^2- \frac{1}{b^2} y_1^2- \frac{1}{c^2} y_2^2=0$.
+    \begin{center}
+    \begin{tikzpicture}[scale=1.05]
+        % Coordenadas exactas: elipse (x/2.2)^2 + (y/1.3)^2 = 1 y P = (-4.4, 0)
+        \coordinate (P)  at (-4.4, 0);
+        \coordinate (T1) at (-1.1, 1.1258);
+        \coordinate (T2) at (-1.1, -1.1258);
+
+        % Recta polar de P (pasa por los puntos de tangencia T1 y T2)
+        \draw[dashed, gray!80] (-1.1, -1.9) -- (-1.1, 1.9) node[above, black] {$P^{\perp_{\mathcal{C}}}$};
+
+        % Elipse (lugar geométrico de la cónica)
+        \draw[thick] (0,0) ellipse [x radius=2.2, y radius=1.3];
+        \node at (2.35, -0.95) {$\mathcal{L}(\mathcal{C})$};
+
+        % Cono tangente desde P (las dos rectas tangentes r1 y r2)
+        \draw[thick] (-4.994, -0.203) -- (1.21, 1.914) node[right] {$r_1$};
+        \draw[thick] (-4.994,  0.203) -- (1.21, -1.914) node[right] {$r_2$};
+
+        % Puntos y etiquetas
+        \fill (P)  circle (1.7pt) node[below=4pt] {$P$};
+        \fill (T1) circle (1.7pt) node[above left] {$T_1$};
+        \fill (T2) circle (1.7pt) node[below left] {$T_2$};
+    \end{tikzpicture}
+    \end{center}
+
+    El problema a resolver es el siguiente. 
+
+    Determinar todas las rectas de $R_P$ que son tangentes a $\mc L(\mc C)$ si $P\nin \mc L(\mc C)$.
+\end{ejer}
+\begin{dem}[Resolución]
+Sea $P = [v_o] \in \bb P^2_{\kk}$ un punto exterior a la cónica, es decir, $P \nin \mc L(\mc C)$, lo que equivale a $g(v_o, v_o) \neq 0$.
+
+\medskip
+\noindent\textbf{1. Parametrización de una recta genérica del haz $R_P$.}
+Tomamos un punto variable $Q = [v] \in \bb P^2_{\kk}$ con $Q \neq P$ (luego $v_o$ y $v$ son linealmente independientes). La recta del haz $R_P$ que une $P$ y $Q$ es $r = P + Q = \bb P(\langle v_o, v \rangle)$. Cualquier punto de $r$ distinto de $Q$ se expresa en función de un parámetro $t \in \kk$ como:
+\[
+    X(t) = [v_o + t v].
+\]
+(En forma homogénea, cualquier punto de $r$ es $[\lambda v_o + \mu v]$, correspondiendo $Q = [v]$ al caso $\lambda = 0$, es decir, $t = \infty$).
+
+\medskip
+\noindent\textbf{2. Intersección de $r = P + Q$ con $\mc L(\mc C)$.}
+Un punto $X(t) = [v_o + t v] \in r$ pertenece a $\mc L(\mc C)$ si y solo si
+\[
+    g(v_o + t v,\, v_o + t v) = 0.
+\]
+Desarrollando por la bilinealidad y simetría de $g$, obtenemos la ecuación de segundo grado en $t$:
+\[
+    g(v, v)\, t^2 + 2\, g(v_o, v)\, t + g(v_o, v_o) = 0.
+\]
+Como $P \nin \mc L(\mc C)$, el término independiente $g(v_o, v_o)$ es no nulo, por lo que esta ecuación no es idénticamente nula.
+
+\medskip
+\noindent\textbf{3. Condición de tangencia.}
+La recta $r = P + Q$ es tangente a $\mc L(\mc C)$ si y solo si corta a $\mc L(\mc C)$ en un único punto (intersección doble), lo que ocurre exactamente cuando se anula el discriminante:
+\[
+    \Delta = \big(2\, g(v_o, v)\big)^2 - 4\, g(v_o, v_o)\, g(v, v) = 0.
+\]
+Dividiendo por $4$ (con $\operatorname{ch}(\kk) \neq 2$), obtenemos la condición de tangencia:
+\[
+    g(v_o, v)^2 - g(v_o, v_o)\, g(v, v) = 0.
+\]
+(Si $Q \in \mc L(\mc C)$, entonces $g(v, v) = 0$ y $t = \infty$ es raíz; que sea doble equivale a que también se anule $2\,g(v_o, v) = 0$, coincidiendo con la misma expresión).
+
+\medskip
+\noindent\textbf{4. Ecuación explícita en $\mc R_S$.}
+Para la cónica $\mc C \equiv a^2 x_o^2 - b^2 x_1^2 - c^2 x_2^2 = 0$, sean $P = [v_o] = [p_o, p_1, p_2]$ y $Q = [v] = [x_o, x_1, x_2]$ en la referencia estándar $\mc R_S$. Entonces:
+\begin{align*}
+    g(v_o, v_o) &= a^2 p_o^2 - b^2 p_1^2 - c^2 p_2^2 \neq 0, \\
+    g(v, v)     &= a^2 x_o^2 - b^2 x_1^2 - c^2 x_2^2, \\
+    g(v_o, v)   &= a^2 p_o x_o - b^2 p_1 x_1 - c^2 p_2 x_2.
+\end{align*}
+Sustituyendo en la condición de tangencia, el lugar geométrico de los puntos $Q = [x_o, x_1, x_2]$ pertenecientes a las rectas tangentes a $\mc L(\mc C)$ desde $P$ viene dado por:
+\[
+    (a^2 p_o x_o - b^2 p_1 x_1 - c^2 p_2 x_2)^2 - (a^2 p_o^2 - b^2 p_1^2 - c^2 p_2^2)(a^2 x_o^2 - b^2 x_1^2 - c^2 x_2^2) = 0.
+\]
+Esta ecuación define una cónica degenerada de rango $2$ y vértice $P$, que factoriza en el producto de las dos rectas tangentes a $\mc L(\mc C)$ que pasan por $P$.
+
+\medskip
+\noindent\textbf{5. Caracterización geométrica de los puntos de tangencia.}
+Si $r = P + Q$ es una de estas rectas tangentes (con $g(v, v) \neq 0$), la raíz doble es
+\[
+    t_o = -\frac{g(v_o, v)}{g(v, v)}.
+\]
+El punto de tangencia $T = [v_o + t_o v]$ satisface:
+\[
+    g(v_o,\, v_o + t_o v) = g(v_o, v_o) - \frac{g(v_o, v)^2}{g(v, v)} = \frac{g(v_o, v_o)\, g(v, v) - g(v_o, v)^2}{g(v, v)} = 0.
+\]
+Por tanto, $T \in P^{\perp_{\mc C}} \cap \mc L(\mc C)$. En conclusión, las rectas tangentes de $R_P$ son exactamente $r_1 = P + T_1$ y $r_2 = P + T_2$, donde $\{T_1, T_2\} = P^{\perp_{\mc C}} \cap \mc L(\mc C)$ son los puntos de intersección de la polar de $P$ con la cónica.
+\end{dem}
+\begin{obs}
+    La m\'etrica inducida en el dual por $g$ tiene por matriz la inversa de la matriz de $g$, i.e. $(g^\vee)_{B^*} = (g_B)^{-1}$
+\end{obs}
+
+
+
+
+
+
+
+
+
+
+
+
+\begin{comment}
+\begin{defi}[Hipercu\'adrica dual]
+    Sea $\mathcal{C} = [g] \in \mathcal{C}(\mathbb{P}(V))$ una hipercu\'adrica con v\'ertice $\mathcal{V}_{\mathcal{C}} = \mathbb{P}(\operatorname{rad} g) \subset \mathbb{P}(V)$.
+    \begin{enumerate}
+        \item Si $\mathcal{C}$ es \emph{no degenerada} ($\mathcal{V}_{\mathcal{C}} = \emptyset$), se llama \textbf{hipercu\'adrica dual} (o \emph{envolvente}) de $\mathcal{C}$ a la hipercu\'adrica no degenerada $\mathcal{C}^\vee \coloneqq [g^\vee]$ del espacio proyectivo dual $\mathbb{P}(V^*)$.
+        \item En general, se denomina \textbf{hipercu\'adrica dual} de $\mathcal{C}$ a la hipercu\'adrica irreducible $\mathcal{C}^\vee \coloneqq [\bar{g}^\vee]$ definida en la subvariedad incidente $\mathcal{V}_{\mathcal{C}}^\circ = \mathbb{P}\big((\operatorname{rad} g)^\circ\big) \subset \mathbb{P}(V^*)$ del v\'ertice $\mathcal{V}_{\mathcal{C}} \subset \mathbb{P}(V)$ de $\mathcal{C}$.
+        \item Rec\'iprocamente, se denomina \textbf{hipercu\'adrica dual de una hipercu\'adrica irreducible} $\mathcal{C}'$ definida en una subvariedad lineal $X \subset \mathbb{P}(V)$ a la hipercu\'adrica $\mathcal{C}'^\vee$ del espacio proyectivo dual $\mathbb{P}(V^*)$ cuyo v\'ertice es el incidente $X^\circ$ a $X$ y cuya proyecci\'on irreducible en la radiaci\'on $R_{X^\circ}$ de v\'ertice $X^\circ$ es la hipercu\'adrica dual de $\mathcal{C}'$.
+    \end{enumerate}
+\end{defi}
+
+\begin{obs}
+    Se establece as\'i una dualidad biun\'ivoca entre las hipercu\'adricas de $\mathbb{P}(V)$ y las hipercu\'adricas irreducibles definidas en subvariedades lineales del espacio proyectivo dual $\mathbb{P}(V^*)$, verific\'andose $(\mathcal{C}^\vee)^\vee = \mathcal{C}$.
+\end{obs}
+
+\begin{teo}[Caracterizaci\'on geom\'etrica]
+    Dada una hipercu\'adrica $\mathcal{C}$ en $\mathbb{P}(V)$, los puntos de su hipercu\'adrica dual $\mathcal{C}^\vee \subset \mathbb{P}(V^*)$ son los hiperplanos $H \subset \mathbb{P}(V)$ que pasan por el v\'ertice $\mathcal{V}_{\mathcal{C}}$ y son autoconjugados; es decir, el lugar de los hiperplanos $H$ cuya subvariedad lineal polar $H^{\perp_{\mathcal{C}}}$ est\'a contenida en $H$. En particular, si $\mathcal{C}$ es no degenerada, $\mathcal{C}^\vee$ es el conjunto de los hiperplanos tangentes a $\mathcal{C}$.
+\end{teo}
+\end{comment}
+
+
+
+
+
+
+%      T_P \mc L (\mc C)        \mc V(\mc C)        ^{\perp_\mc C} 
 
 
 
