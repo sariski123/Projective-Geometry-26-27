@@ -6040,16 +6040,204 @@ El punto de tangencia $T = [v_o + t_o v]$ satisface:
 \]
 Por tanto, $T \in P^{\perp_{\mc C}} \cap \mc L(\mc C)$. En conclusión, las rectas tangentes de $R_P$ son exactamente $r_1 = P + T_1$ y $r_2 = P + T_2$, donde $\{T_1, T_2\} = P^{\perp_{\mc C}} \cap \mc L(\mc C)$ son los puntos de intersección de la polar de $P$ con la cónica.
 \end{dem}
+
 \begin{obs}
     La m\'etrica inducida en el dual por $g$ tiene por matriz la inversa de la matriz de $g$, i.e. $(g^\vee)_{B^*} = (g_B)^{-1}$
 \end{obs}
 
 
+% 09/12/2026 Arreglar {red}
+\begin{obs}[Construcci\'on del cono tangente desde $P \nin \mc L(\mc C)$]
+    Sea $\mc C = [g] \in \mc C(\bb P(V))$ una hipercu\'adrica y $P = [v_0] \nin \mc L(\mc C)$ (luego $g(v_0,v_0) \neq 0$). Para otro punto $Q = [v] \in \bb P(V) \setminus \{P\}$, la recta $r = P+Q = \bb P(\langle v_0,v \rangle)$ es tangente a $\mc L(\mc C)$ si y solo si $r \cap r^{\perp_{\mc C}} = \bb P(\rad(g|_{\langle v_0,v \rangle})) \neq \emptyset$. Ahora bien,
+    \[
+        \bb P\big(\rad(g|_{\langle v_0,v \rangle})\big) \neq \emptyset
+        \iff \rad(g|_{\langle v_0,v \rangle}) \neq \{0\}
+        \iff \det\big(g|_{\langle v_0,v \rangle}\big) = 0.
+    \]
+    Como la matriz de la m\'etrica restringida al plano $\langle v_0,v \rangle$ es
+    \[
+        g|_{\langle v_0,v \rangle} = \begin{pmatrix}
+            g(v_0,v_0) & g(v_0,v) \\
+            g(v_0,v)   & g(v,v)
+        \end{pmatrix},
+    \]
+    la condici\'on de tangencia equivale a
+    \[
+        Q_{v_0}(v) \coloneqq g(v_0,v_0)g(v,v) - g(v_0,v)^2 = 0.
+    \]
+    Esta forma cuadr\'atica procede de la m\'etrica sim\'etrica $g_{v_0} \in \operatorname{Met}(V)$ definida por
+    \[
+        g_{v_0} \coloneqq g(v_0,v_0)\, g - p_g(v_0) \otimes p_g(v_0),
+    \]
+    es decir, $g_{v_0}(u,w) = g(v_0,v_0)g(u,w) - g(v_0,u)g(v_0,w)$.
+
+    Como $g(v_0,v_0) \neq 0$, el subespacio $\langle v_0 \rangle$ es no degenerado, por lo que $V = \langle v_0 \rangle \perp \langle v_0 \rangle^{\perp}$ y est\'a bien definido el \textbf{proyector ortogonal} sobre $\langle v_0 \rangle^{\perp}$:
+    \[
+        \bt p_{\langle v_0 \rangle^{\perp}} : V \rar & \langle v_0 \rangle^{\perp} \\[-5mm]
+        v \rarmaps & v - \dfrac{g(v,v_0)}{g(v_0,v_0)}\, v_0 \et
+    \]
+    cuyo n\'ucleo es $\ker p_{\langle v_0 \rangle^{\perp}} = \langle v_0 \rangle$. Entonces $g_{v_0}$ coincide, salvo el escalar no nulo $g(v_0,v_0)$, con la imagen inversa de $g$ por dicho proyector:
+    \[
+        g_{v_0} = g(v_0,v_0)\left( g - \frac{p_g(v_0)\otimes p_g(v_0)}{g(v_0,v_0)} \right) = g(v_0,v_0)\, \big(p_{\langle v_0 \rangle^{\perp}}\big)^* g.
+    \]
+    Calculando la polaridad $p_{g_{v_0}} \colon V \to V^*$ de $g_{v_0}$, para todo $v \in V$ se obtiene:
+    \begin{align*}
+        p_{g_{v_0}}(v)
+        &= g(v_0,v_0)\, g(v,-) - g(v,v_0)\, g(v_0,-) \\
+        &= g(v_0,v_0)\left( g(v,-) - \frac{g(v,v_0)}{g(v_0,v_0)}\, g(v_0,-) \right) \\
+        &= g(v_0,v_0)\, g\!\left( v - \frac{g(v,v_0)}{g(v_0,v_0)}\, v_0,\, - \right) \\
+        &= g(v_0,v_0)\, p_g\!\big(p_{\langle v_0 \rangle^{\perp}}(v)\big).
+    \end{align*}
+    Dado que $g(v_0,v_0) \neq 0$, se deduce que
+    \[
+        v \in \rad g_{v_0}
+        \iff p_{g_{v_0}}(v) = 0
+        \iff p_g\!\big(p_{\langle v_0 \rangle^{\perp}}(v)\big) = 0
+        \iff p_{\langle v_0 \rangle^{\perp}}(v) \in \rad g,
+    \]
+    y por tanto
+    \[
+        \rad g_{v_0} = \big(p_{\langle v_0 \rangle^{\perp}}\big)^{-1}(\rad g) = \langle v_0 \rangle \oplus \rad g,
+    \]
+    donde la \'ultima igualdad se debe a que $\rad g \subseteq \langle v_0 \rangle^{\perp}$ y $\ker p_{\langle v_0 \rangle^{\perp}} = \langle v_0 \rangle$. (Adem\'as, al cambiar los representantes $v_0 \mapsto \alpha v_0$ y $g \mapsto \lambda g$, la m\'etrica $g_{v_0}$ queda multiplicada por $\lambda^2 \alpha^2$, luego la clase $[g_{v_0}]$ est\'a bien definida).
+\end{obs}
+
+\begin{prop}[Cono tangente a una hipercu\'adrica]
+    Sea $\mc C = [g] \in \mc C(\bb P(V))$ una hipercu\'adrica de rango $\operatorname{rg}(\mc C) \ge 2$ y sea $P = [v_0] \nin \mc L(\mc C)$. Entonces $\mc C_P \coloneqq [g_{v_0}] \in \mc C(\bb P(V))$ es una hipercu\'adrica singular (llamada \textbf{cono tangente} a $\mc C$ desde $P$) cuyo locus racional es la uni\'on de todas las rectas de la radiaci\'on $R_P$ tangentes a $\mc L(\mc C)$. Adem\'as, $P \in \mc V(\mc C_P)$ y su v\'ertice es
+    \[
+        \mc V(\mc C_P) = \bb P\!\left(\big(p_{\langle v_0 \rangle^{\perp}}\big)^{-1}(\rad g)\right) = \bb P(\langle v_0 \rangle \oplus \rad g) = P + \mc V(\mc C).
+    \]
+    En particular, si $\mc C$ es no singular ($\mc V(\mc C) = \emptyset$), entonces $\mc V(\mc C_P) = \{P\}$ y $\mc C_P$ es el cono de v\'ertice $P$ y base $\mc L(\mc C) \cap P^{\perp_{\mc C}}$.
+\end{prop}
+
+\begin{obs}
+    La hip\'otesis $\operatorname{rg}(\mc C) \ge 2$ garantiza que $g_{v_0} \neq 0$: si $\operatorname{rg}(\mc C) = 1$, entonces $\rad g$ es un hiperplano que no contiene a $v_0$, luego $\rad g_{v_0} = \langle v_0 \rangle \oplus \rad g = V$ y $g_{v_0} \equiv 0$ (geom\'etricamente, toda recta por $P$ corta al hiperplano doble $\mc V(\mc C)$ y es tangente a $\mc L(\mc C)$).
+\end{obs}
 
 
+\section{Clasificaci\'on proyectiva de hipercu\'adricas}
+
+\begin{defi}
+    Dos hipercu\'adricas $\mc C, \mc C' \in \mc C(\bb P(V))$ son \textbf{proyectivamente equivalentes} si existe una proyectividad $\varphi \in P\operatorname{Aut}_{\kk}(V)$ tal que $\varphi \cdot \mc C = \mc C'$. Lo denotamos por $\mc C \sim \mc C'$.
+
+    Si $\mc C = [g]$, $\mc C' = [g']$ y $\varphi = [T]$ con $T \in \operatorname{Aut}_{\kk}(V)$, entonces
+    \[
+        \mc C \sim \mc C' \iff \exists\,\lambda \in \kk^*,\; T \in \operatorname{Aut}_{\kk}(V) \text{ tales que } T^* g' = \lambda \cdot g
+        \iff T \colon (V, \lambda g) \xrightarrow{\;\sim\;} (V, g')
+    \]
+    es una isometr\'ia (es decir, $(V,g)$ y $(V,g')$ son \textbf{cuasi-isom\'etricas}).
+\end{defi}
+
+Recordando los resultados de clasificaci\'on de m\'etricas (geometr\'ias cuadr\'aticas):
+
+\begin{prop}[Descomposici\'on de Witt]
+    Toda geometr\'ia finito dimensional $(V,g)$ (con $\operatorname{car}(\kk) \neq 2$) admite una descomposici\'on en suma directa ortogonal
+    \[
+        (V,g) = \rad g \perp H \perp W,
+    \]
+    donde:
+    \begin{itemize}
+        \item $H = H_1 \perp \cdots \perp H_i$, siendo cada $H_k$ un \textbf{plano hiperb\'olico}, es decir, $\dim H_k = 2$, $g|_{H_k}$ es no degenerada y $H_k$ contiene un vector is\'otropo no nulo (equivalentemente, existe una base $B_k$ de $H_k$ en la que $(g|_{H_k})_{B_k} = \left(\begin{smallmatrix} 0 & 1 \\ 1 & 0 \end{smallmatrix}\right)$).
+        \item $W$ es un subespacio \textbf{el\'iptico} (o anisotr\'opico), i.e., no contiene vectores is\'otropos no nulos.
+    \end{itemize}
+    Al entero $i(V,g) \coloneqq \frac{1}{2}\dim H = i$ se le llama \textbf{\'indice} (de Witt) de $(V,g)$, y es un invariante de la hipercu\'adrica $\mc C = [g]$, denotado $i(\mc C)$.
+\end{prop}
+
+\begin{custom}[Conclusi\'on]
+    Como $W$ no posee vectores is\'otropos no nulos, la existencia de subespacios totalmente is\'otropos solo depende de $\rad g$ y $H$. Por el teorema de Witt, todos los subespacios totalmente is\'otropos maximales de $(V,g)$ tienen la misma dimensi\'on vectorial, igual a $r_0 + i$, siendo $r_0 = \dim \rad g$.
+
+    En consecuencia, la dimensi\'on proyectiva m\'axima de una subvariedad lineal $X \in \operatorname{Sub}(\bb P(V))$ contenida en $\mc L(\mc C)$ es
+    \[
+        (r_0 + i) - 1 = i(\mc C) + \dim \mc V(\mc C)
+    \]
+    (con el convenio habitual $\dim \emptyset = -1$ si $\mc V(\mc C) = \emptyset$).
+\end{custom}
+
+\begin{defi}[Hipercu\'adrica reglada]
+    Se dice que una hipercu\'adrica $\mc C$ es \textbf{reglada} si su locus racional $\mc L(\mc C)$ contiene al menos una recta proyectiva.
+\end{defi}
+
+\begin{obs}[Criterio para ser reglada]
+    Por la conclusi\'on anterior, $\mc C$ es reglada si y solo si
+    \[
+        i(\mc C) + \dim \mc V(\mc C) \ge 1 \iff i(\mc C) \ge 1 - \dim \mc V(\mc C).
+    \]
+    Esto da lugar a tres casos:
+    \begin{itemize}
+        \item \textbf{Si $\mc C$ es no degenerada} ($\mc V(\mc C) = \emptyset$, $\dim \mc V(\mc C) = -1$): es reglada si y solo si $i(\mc C) \ge 2$ (con $i = 1$ no hay rectas).
+        \item \textbf{Si $\dim \mc V(\mc C) = 0$} (cono con v\'ertice puntual): es reglada si y solo si $i(\mc C) \ge 1$. \emph{No toda cu\'adrica degenerada es reglada sobre $\bb R$}: por ejemplo, $x_1^2 + x_2^2 = 0$ en $\bb P^2(\bb R)$ es degenerada con $i = 0$ y $\dim \mc V = 0$, y no contiene ninguna recta.
+        \item \textbf{Si $\dim \mc V(\mc C) \ge 1$:} es siempre reglada (incluso si $i(\mc C) = 0$), pues el propio v\'ertice $\mc V(\mc C) \subseteq \mc L(\mc C)$ ya contiene alguna recta.
+    \end{itemize}
+    \emph{(Sobre $\bb C$, en $\bb P^m$ con $m \ge 2$, s\'i es cierto que toda hipercu\'adrica degenerada es reglada, pues $i(\mc C) = \lfloor \operatorname{rg}(\mc C)/2 \rfloor$ y se cumple $i(\mc C) + \dim \mc V(\mc C) = m - \lceil \operatorname{rg}(\mc C)/2 \rceil \ge 1$ siempre que $\operatorname{rg}(\mc C) \le m$).}
+\end{obs}
+
+\begin{obs}
+    Si $\mc C$ es reglada (i.e., $r_0 + i \ge 2$), entonces \textbf{por todo punto} $P = [v] \in \mc L(\mc C)$ pasa al menos una recta contenida en $\mc L(\mc C)$. En efecto, $\langle v \rangle$ es un subespacio totalmente is\'otropo de dimensi\'on $1$, por lo que puede extenderse a un subespacio totalmente is\'otropo maximal $U \subset V$; por el teorema de Witt, $\dim U = r_0 + i \ge 2$, luego $\bb P(U) \subseteq \mc L(\mc C)$ tiene dimensi\'on $\ge 1$ y contiene al menos una recta que pasa por $P$.
+\end{obs}
 
 
+\section{Clasificaci\'on proyectiva sobre $\bb R$ y $\bb C$}
 
+Por la descomposici\'on de Witt, $\dim V = r_0 + 2i + \dim W$, siendo el rango $\operatorname{rg}(\mc C) = \dim V - r_0 = 2i + \dim W$.
+
+\begin{itemize}
+    \item \textbf{Sobre $\bb R$:} la parte el\'iptica $(W, g|_W)$ es definida positiva o definida negativa. Como en el espacio proyectivo $\mc C = [g] = [-g]$, cambiar $g$ por $-g$ intercambia ambos signos, de modo que la clase de cuasi-isometr\'ia de $(W, g|_W)$ queda determinada \'unicamente por $\dim W = \operatorname{rg}(\mc C) - 2i(\mc C)$. Por tanto, las hipercu\'adricas reales quedan clasificadas proyectivamente por la pareja de invariantes
+    \[
+        \big(\operatorname{rg}(\mc C),\, i(\mc C)\big) \qquad \text{(equivalentemente, el par no ordenado } \{p,q\}\text{)}.
+    \]
+    \item \textbf{Sobre $\bb C$:} toda m\'etrica no degenerada de dimensi\'on $\ge 2$ posee vectores is\'otropos no nulos, luego $\dim W \in \{0, 1\}$. As\'i, $i(\mc C) = \lfloor \operatorname{rg}(\mc C)/2 \rfloor$ y $\dim W = \operatorname{rg}(\mc C) \bmod 2$ quedan un\'ivocamente determinados por el rango, de modo que el \textbf{\'unico invariante proyectivo completo} es $\operatorname{rg}(\mc C)$.
+\end{itemize}
+
+
+\section{Cu\'adricas afines}
+
+Consideremos una configuraci\'on proyectivo-af\'in $\bb P\bb A = (\bb P(V), H)$, con $\bb A = \bb P(V) \setminus H$. Una \textbf{cu\'adrica af\'in} es una hipercu\'adrica $\mc C = [g] \in \mc C(\bb P(V))$ que \emph{no contiene al hiperplano del infinito $H$}, es decir, $H \not\subseteq \mc L(\mc C)$, lo que equivale a
+\[
+    H \cap H^{\perp_{\mc C}} \neq H \qquad \text{(equivalentemente, } g|_{\mc H} \neq 0 \text{ si } H = \bb P(\mc H)\text{)}.
+\]
+Bajo esta condici\'on est\'a bien definida la \textbf{cu\'adrica del infinito} $\mc C_{\infty} \coloneqq \mc C|_H = [g|_{\mc H}] \in \mc C(H)$.
+
+Sea $\mc R = \{P_0, P_1, \ldots, P_m ; U\}$ un sistema de referencia af\'in en $\bb P\bb A$ y $B = \{v_0, v_1, \ldots, v_m\}$ una base $\mc R$-normalizada de $V$, de modo que $H = \bb P(\langle v_1, \ldots, v_m \rangle) \equiv (x_0 = 0)$. La matriz de $g$ en la base $B$ tiene la forma por bloques
+\[
+    g_B = \begin{pmatrix}
+        g_{00} & g_{01} & \cdots & g_{0m} \\
+        g_{10} & g_{11} & \cdots & g_{1m} \\
+        \vdots & \vdots & \ddots & \vdots \\
+        g_{m0} & g_{m1} & \cdots & g_{mm}
+    \end{pmatrix}
+    = \begin{pmatrix}
+        g_{00} & b^t \\
+        b      & G_{\infty}
+    \end{pmatrix},
+\]
+donde $G_{\infty} = (g_{ij})_{1 \le i,j \le m}$ es la matriz de $g|_{\mc H}$ (la m\'etrica de $\mc C|_H$). As\'i,
+\[
+    \mc L(\mc C) = \left\{ P \in \bb P(V),\; [P]_{\mc R} = [x_0, \ldots, x_m] : \sum_{i=0}^{m} g_{ii} x_i^2 + 2\sum_{0 \le i < j \le m} g_{ij} x_i x_j = 0 \right\}.
+\]
+La condici\'on $H \not\subseteq \mc L(\mc C)$ equivale exactamente a exigir que la subm\'etrica del infinito sea no nula:
+\[
+    G_{\infty} = \begin{pmatrix}
+        g_{11} & \cdots & g_{1m} \\
+        \vdots & \ddots & \vdots \\
+        g_{m1} & \cdots & g_{mm}
+    \end{pmatrix} \neq 0.
+\]
+\emph{¿Por qu\'e se excluye el caso $G_{\infty} = 0$?} Porque si $G_{\infty} = 0$, la ecuaci\'on homog\'enea se reduce a
+\[
+    g_{00}x_0^2 + 2\sum_{i=1}^{m} g_{0i}x_0 x_i = x_0\left(g_{00}x_0 + 2g_{01}x_1 + \cdots + 2g_{0m}x_m\right) = 0,
+\]
+que en coordenadas afines ($x_0 = 1$, $y_i = x_i/x_0$) pasa a ser $g_{00} + 2\sum_{i=1}^m g_{0i} y_i = 0$, de grado $\le 1$ (un hiperplano af\'in o el conjunto vac\'io, no una cu\'adrica de grado $2$). Cuando $G_{\infty} \neq 0$, la ecuaci\'on en coordenadas afines es propiamente cuadr\'atica:
+\[
+    g_{00} + 2\sum_{i=1}^{m} g_{0i} y_i + \sum_{i=1}^{m} g_{ii} y_i^2 + 2\sum_{1 \le i < j \le m} g_{ij} y_i y_j = 0.
+\]
+
+\begin{defi}[Equivalencia af\'in de cu\'adricas]
+    Dos cu\'adricas afines $\mc C, \mc C'$ en $\bb P\bb A = (\bb P(V), H)$ son \textbf{af\'inmente equivalentes} ($\mc C \sim_A \mc C'$) si existe una afinidad $\varphi \in \operatorname{GA}(\bb P\bb A)$ (i.e., $\varphi \in P\operatorname{Aut}_{\kk}(V)$ con $\varphi(H) = H$) tal que $\varphi \cdot \mc C = \mc C'$.
+\end{defi}
+
+\begin{obs}
+    Si $\mc C \sim_A \mc C'$, entonces necesariamente se cumplen dos condiciones invariantes simult\'aneas: $\mc C \sim \mc C'$ (equivalencia proyectiva en $\bb P(V)$) y $\mc C|_H \sim \mc C'|_H$ (equivalencia proyectiva de sus cu\'adricas del infinito en $H$).
+\end{obs}
 
 
 
