@@ -5871,9 +5871,6 @@ $x_2^2 = 0$ &
     \]
 \end{obs}
 \end{teo}
-
-\newpage
-
 \section{Hipercu\'adrica dual}
     \subsection{Caso no degenerado}
     Sea $(V, g)$ una $\Bbbk$-geometr\'ia finito dimensional y sea $p_g \colon V \to V^*$, $p_g(v) = g(v, -)$, su polaridad.
@@ -6238,9 +6235,81 @@ que en coordenadas afines ($x_0 = 1$, $y_i = x_i/x_0$) pasa a ser $g_{00} + 2\su
 \begin{obs}
     Si $\mc C \sim_A \mc C'$, entonces necesariamente se cumplen dos condiciones invariantes simult\'aneas: $\mc C \sim \mc C'$ (equivalencia proyectiva en $\bb P(V)$) y $\mc C|_H \sim \mc C'|_H$ (equivalencia proyectiva de sus cu\'adricas del infinito en $H$).
 \end{obs}
+\begin{teo}
+    Dos geometr\'ias son equivalentes (i.e. existe $T: (V,g) \xrightarrow{\sim} (V'g')$ isometr\'ia) si y solo si $\rg(V,g) = \rg (V',g')$, $i(V,g) = i(V',g')$ y $A(V,g) \simeq A(V',g')$, es decir, $(W,g|_W) \simeq (W', g|_{W'})$. 
+\end{teo}
+\begin{obs}
+    Si $\kk$ es algebraicamente cerrado, $v_1,v_2\in V$ l.i., 
+    $$g(v_1 + tv_2, v_1 + t v_2) = g(v_1,v_1) + 2 g(v_1,v_2) t + g(v_2,v_2) t^2 = 0$$
+    tiene soluci\'on en $\kk$, y los \'unicos subespacios hiperb\'olicos son de $\dim=1$. Entonces
+    $$\dim (V,g) = r_0 + 2i+a$$
+    $$rg(V,g) = m- r_0 = \begin{cases}
+        2k \Rightarrow i=k & a=0\\
+        2k+1 \Rightarrow i=k & a=1
+    \end{cases}$$
+    Concluyendo que sobre cuerpo alg. cerr. las geometr\'ias est\'an clasificadas por el rango. Pero $T$ es una cuasi-isometr\'ia, 
+    $$T: (V,\lambda g) \xrightarrow{\sim} (V',g')$$
+    hace que $T^* g' = \lambda g$, pero como es alg. cerr., existe ra\'iz de todo $\lambda \in \kk$, 
+    $$g'\left( \frac{T}{\sqrt{\lambda}}(v_1), \frac{T}{\sqrt{\lambda}}(v_2) \right) = g(v_1,v_2)$$ 
+    $$\left( \frac{T}{\sqrt{\lambda}} \right)^* g' = g$$
+    Conluyendo as\'i que las cu\'adricas proyectivas sobre $\kk$ alg. cerr. est\'an clasificadas por el rango.  
 
+    Sobre $\bb R$ tenemos $(r,i,\sigma)$ y clasificadas salvo cuasi-isometr\'ias $(r,i)$. 
+\end{obs}
+\section{Clasificaci\'on de cu\'adricas afines}
+$\bb P \bb A= (\bb P(V), H)$, $\mc C \in \mc C(\bb P(V))$ tal que $\mc C|_H$ existe. 
 
+$\mc C_1, \mc C_2$ son af\'inmente equivalentes si $\exists \, \varphi \in GA(\bb P\bb A) = \{\varphi \in PAut_{\kk}(V) : \varphi(H)=H\}$ y si $H = \bb P (\mathscr H)$
+$$\mc C_1 = [g_1], \mc C_2=[g_2], \mc C_2 = \varphi \cdot \mc C_1$$
+$$\mc C_1\sim \mc C_2 \iff \exists\, T \in Aut_{\kk} (V; \mathscr{H}), T(\mathscr{H}) = \mathscr{H}$$
+$$T^* g_2 = \lambda \cdot g_1 \quad T: (V, \lambda g_1) \xrightarrow{\sim} (V,g_2)$$
+\begin{teo}
+$\mc C_1\sim_A \mc C_2 \iff \mc C_1 \sim \mc C_2 \& \mc C_1|_H \sim \mc C_2|_H$
+\end{teo}
+\begin{dem}
+    \begin{enumerate}
+        \item[$\Rightarrow)$]  
+    $T:(V, \lambda g_1) \xrightarrow{\sim} (V,g_2) \Rightarrow T|_\mathscr{H}: (\mathscr{H}, \lambda g_1|_\mathscr{H}) \xrightarrow{\sim} (\mathscr{H}, g_2|_\mathscr{H})$
+    
+    \item[$\Leftarrow)$] En este caso, 
+    $$\mc C_1\sim \mc C_2 \iff \exists\, S: (V, \nu g_1) \xrightarrow{\sim} (V,g_2) $$ 
+    $$\mc C_1|_H\sim \mc C_2|_H \iff \exists\, \sigma: (V, \\rho g_1) \xrightarrow{\sim} (V,g_2) $$
+    es un problema de coherencia, tenemos que construir uno que globalmente verifique que $T(\mathscr{H}) = \mathscr{H}$.
 
+    Asuimiendo la siguiente proposición, veamos que $T: (V,\rho g_1) \xrightarrow{\sim} (V,g_2)$ y $T(\mathscr{H}) = \mathscr{H}$. 
+
+    Nos construimos 
+    $$\tau = S^{-1} \circ \sigma:(\mathscr{H}, \frac{\rho}{\nu} g|_\mathscr{H}) \xrightarrow{\sim} (\mathscr{H}, \frac{1}{\nu} g'|_\mathscr{H}) $$
+    y restrigiendo $S^{-1}|_\mathscr{H}: (\mathscr{H}, \frac{1}{\nu } g' )\xrightarrow{\sim} (S^{-1}(\mathscr{H}), g|_{\mathscr{H}})$, entonces
+    $$\tau = S^{-1} \circ \sigma:(\mathscr{H}, \frac{\rho}{\nu} g|_\mathscr{H}) \xrightarrow{\sim} (\mathscr{H}, \frac{1}{\nu} g'|_\mathscr{H}) \xrightarrow{S^{-1}|_\mathscr{H}} (\mathscr{H}'=S^{-1}(\mathscr{H}), g|_{\mathscr{H}'})$$
+    entonces por la propisici\'on, existe $\mu \in \kk^*$ y una isometr\'ia $f:(V, \mu g) \xrightarrow{\sim} (V,g)$ tal que $f(\mathscr{H}) = \mathscr{H}' \Rightarrow T \coloneqq S \circ f:(V, \mu \nu g) \xrightarrow{\sim} (V, \nu g)$, 
+    $$T = S \circ f : (V, \mu \nu g) \xrightarrow{f} (V,\u g) \xrightarrow{S} (V,g')$$
+    y $T(\mathscr{H}) = S(f(\mathscr{H})) =S(\mathscr{H}') = \mathscr{H}'$, entonces la proposici\'on asegura que $S(\mathscr{H}) = \mathscr{H}$. 
+    \end{enumerate}
+\end{dem}
+\begin{prop}
+    Sea $(V,g)$ una geometr\'ia y $\mathscr{H}, \mathscr{H}'$ dos hiperplanos de $V$, $\lambda \in \kk^*$ y una cuasi-isometr\'ia $\tau: (\mathscr{H},\lambda g|_\mathscr{H}) \xrightarrow{\sim}(\mathscr{H}'m g|_{\mathscr{H}'})$. Entonces existe un $\mu\in \kk^*$ y 
+        $$f: (V, \mu g) \xrightarrow{\sim} (V,g)$$
+        tal que $f(\mathscr{H}) = \mathscr{H}'$. 
+
+\end{prop}
+\begin{dem}
+    Se consideran tres casos. 
+    \begin{itemize}
+        \item $g$ no degenerada y $|_\mathscr{H}$ no degeneradas.
+        \item $g$ no degenerada y $|_\mathscr{H}$ degeneradas.
+        \item $g$ degenerada.
+    \end{itemize}
+    En el tercer caso se hace la proyecci\'on no degenerada y se procede por 1. y 2.
+
+    En el caso 1. existe una base $\{v_1, \ldots, v_m\}$ base de $\mathscr{H}$ $g$-ortogonal y $\{v_0, v_1, \ldots, v_m\}$  base de $V$ $g$-ortogonal donde $\{\tau(v_i)\}$ base de $\mathscr{H}'$ de forma que 
+    $$g|_B = \begin{pmatrix}
+        a_0 \\ & a_1 \\ & & \ddots \\ & & & a_m 
+    \end{pmatrix}$$
+    $$g'|_B = \begin{pmatrix}
+        a_0 \\ & a_1 \\ & & \ddots \\ & & & a_m 
+    \end{pmatrix}$$
+\end{dem}
 
 
 \begin{comment}
