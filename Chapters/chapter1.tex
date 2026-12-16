@@ -6378,3 +6378,564 @@ Número de clases proyectivas & $\displaystyle\sum_{r=1}^{m+1}\left(\left\lfloor
 \end{tabular}
 \caption{Invariantes proyectivos de una hipercuádrica $\mathcal{C} = [g]$ en $\mathbb{P}^m(\Bbbk)$ sobre $\mathbb{R}$ y $\mathbb{C}$.}
 \end{table}
+\section{Ejercicios: Haces de c\'onicas, polares y tangentes}
+
+%======================================================================
+\subsection*{Ejercicio 7 (Haz de c\'onicas por una referencia y c\'onicas degeneradas)}
+%======================================================================
+
+\begin{ejer}[Hoja 6, Ej.\ 7]
+    Demu\'estrese que por cuatro puntos del plano proyectivo $\mathbb{P}^2$ que forman un sistema de referencia pasa un \'unico haz de c\'onicas. Pru\'ebese que dicho haz posee tres c\'onicas degeneradas e interpr\'etense \'estas en t\'erminos del cuadriv\'ertice completo definido por la referencia.
+\end{ejer}
+
+\begin{dem}
+    Sea $\mathcal{R} = \{P_0, P_1, P_2; U\}$ el sistema de referencia proyectivo de $\mathbb{P}^2$ y sea $B = \{v_0, v_1, v_2\}$ una base $\mathcal{R}$-normalizada de $V$, de modo que
+    \[
+        P_0 = [v_0], \quad P_1 = [v_1], \quad P_2 = [v_2], \quad U = [v_0 + v_1 + v_2].
+    \]
+    Buscamos todas las c\'onicas $\mathcal{C} = [g] \in \mathcal{C}(\mathbb{P}^2)$ tales que $P_0, P_1, P_2, U \in \mathcal{L}(\mathcal{C})$.
+
+    \medskip
+    \noindent\textbf{Paso 1. Ecuaci\'on del haz.}
+    La condici\'on $P_i \in \mathcal{L}(\mathcal{C})$ equivale a que $v_i$ sea is\'otropo ($g(v_i, v_i) = 0$) para $i = 0, 1, 2$, por lo que los elementos diagonales de $g_B$ son nulos:
+    \[
+        g_B = \begin{pmatrix}
+            0 & a & b \\
+            a & 0 & c \\
+            b & c & 0
+        \end{pmatrix}.
+    \]
+    Imponemos ahora que el punto unidad $U = [1, 1, 1]_{\mathcal{R}}$ pertenezca a $\mathcal{L}(\mathcal{C})$:
+    \[
+        \begin{pmatrix} 1 & 1 & 1 \end{pmatrix}
+        \begin{pmatrix} 0 & a & b \\ a & 0 & c \\ b & c & 0 \end{pmatrix}
+        \begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}
+        = \begin{pmatrix} a+b & a+c & b+c \end{pmatrix}
+        \begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}
+        = 2(a + b + c) = 0.
+    \]
+    Suponiendo $\operatorname{car}(\Bbbk) \neq 2$, se obtiene $c = -a - b$. Luego toda c\'onica que pasa por $\mathcal{R}$ tiene matriz
+    \[
+        g_{[a,b]} = \begin{pmatrix}
+            0 & a & b \\
+            a & 0 & -a-b \\
+            b & -a-b & 0
+        \end{pmatrix}
+        = a \begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & -1 \\ 0 & -1 & 0 \end{pmatrix}
+        + b \begin{pmatrix} 0 & 0 & 1 \\ 0 & 0 & -1 \\ 1 & -1 & 0 \end{pmatrix},
+        \qquad [a,b] \in \mathbb{P}^1.
+    \]
+    Como queda un espacio vectorial de m\'etricas de dimensi\'on $2$ (dos par\'ametros homog\'eneos $a, b$, es decir, $1$ par\'ametro proyectivo libre), al proyectivizar se obtiene una \'unica recta en $\mathcal{C}(\mathbb{P}^2)$: un \textbf{\'unico haz de c\'onicas}. Su ecuaci\'on en coordenadas homog\'eneas $[x_0, x_1, x_2]$ respecto de $\mathcal{R}$ es
+    \[
+        a x_0 x_1 + b x_0 x_2 - (a + b) x_1 x_2 = 0.
+    \]
+
+    \medskip
+    \noindent\textbf{Paso 2. C\'onicas degeneradas del haz.}
+    Una c\'onica $\mathcal{C}_{[a,b]} = [g_{[a,b]}]$ del haz es degenerada si y solo si $\det(g_{[a,b]}) = 0$:
+    \[
+        \det(g_{[a,b]}) = \begin{vmatrix}
+            0 & a & b \\
+            a & 0 & -a-b \\
+            b & -a-b & 0
+        \end{vmatrix}
+        = -2ab(a + b) = 0 \iff a = 0, \quad b = 0 \quad \text{\'o} \quad a + b = 0.
+    \]
+    Por tanto, el haz posee exactamente \textbf{tres c\'onicas degeneradas}, correspondientes a $[a,b] \in \{[1,0],\, [0,1],\, [1,-1]\}$:
+    \begin{itemize}
+        \item Para $[a,b] = [1,0]$ ($c = -1$):
+        \[
+            x_0 x_1 - x_1 x_2 = 0 \iff x_1(x_0 - x_2) = 0.
+        \]
+        Como $x_1 = 0$ es la recta $P_0 + P_2$ y $x_0 - x_2 = 0$ es la recta $P_1 + U$, resulta
+        \[
+            \mathcal{L}(\mathcal{C}_{[1,0]}) = (P_0 + P_2) \cup (P_1 + U).
+        \]
+
+        \item Para $[a,b] = [0,1]$ ($c = -1$):
+        \[
+            x_0 x_2 - x_1 x_2 = 0 \iff x_2(x_0 - x_1) = 0.
+        \]
+        Como $x_2 = 0$ es la recta $P_0 + P_1$ y $x_0 - x_1 = 0$ es la recta $P_2 + U$, resulta
+        \[
+            \mathcal{L}(\mathcal{C}_{[0,1]}) = (P_0 + P_1) \cup (P_2 + U).
+        \]
+
+        \item Para $[a,b] = [1,-1]$ ($c = 0$):
+        \[
+            x_0 x_1 - x_0 x_2 = 0 \iff x_0(x_1 - x_2) = 0.
+        \]
+        Como $x_0 = 0$ es la recta $P_1 + P_2$ y $x_1 - x_2 = 0$ es la recta $P_0 + U$, resulta
+        \[
+            \mathcal{L}(\mathcal{C}_{[1,-1]}) = (P_1 + P_2) \cup (P_0 + U).
+        \]
+    \end{itemize}
+
+    \medskip
+    \noindent\textbf{Paso 3. Interpretaci\'on geom\'etrica.}
+    Recordemos que en un cuadriv\'ertice completo $\{P_0, P_1, P_2, P_3\}$ (con $P_3 = U$), sus $6$ lados se agrupan en $3$ pares de \emph{lados opuestos} (sin v\'ertices comunes), cuyas intersecciones son los tres \emph{puntos diagonales}:
+    \begin{align*}
+        D_1 &= (P_0 + P_2) \cap (P_1 + U) = [1, 0, 1], \\
+        D_2 &= (P_0 + P_1) \cap (P_2 + U) = [1, 1, 0], \\
+        D_3 &= (P_1 + P_2) \cap (P_0 + U) = [0, 1, 1].
+    \end{align*}
+    En consecuencia, las tres c\'onicas degeneradas del haz son exactamente los \textbf{tres pares (uniones) de lados opuestos del cuadriv\'ertice completo} formado por la referencia $\mathcal{R}$, y sus respectivos v\'ertices (puntos singulares) son los tres puntos diagonales $D_1, D_2, D_3$.
+\end{dem}
+
+
+%======================================================================
+\subsection*{Tri\'angulo autopolar y Ejercicio 17}
+%======================================================================
+
+\begin{defi}[Tri\'angulo autopolar]
+    Sea $\mathcal{C}$ una c\'onica no degenerada en $\mathbb{P}^2$. Se dice que un tri\'angulo $\{Q_0, Q_1, Q_2\}$ es \textbf{autopolar} respecto de $\mathcal{C}$ si la polar de cada v\'ertice coincide con el lado opuesto:
+    \[
+        Q_0^{\perp_{\mathcal{C}}} = Q_1 + Q_2, \qquad
+        Q_1^{\perp_{\mathcal{C}}} = Q_0 + Q_2, \qquad
+        Q_2^{\perp_{\mathcal{C}}} = Q_0 + Q_1.
+    \]
+    \emph{(Equivalentemente, los v\'ertices son conjugados dos a dos, $Q_i \perp_{\mathcal{C}} Q_j$ para $i \neq j$, lo que significa que la matriz de $\mathcal{C}$ en cualquier base adaptada al tri\'angulo es diagonal).}
+\end{defi}
+
+\begin{ejer}[Hoja 6, Ej.\ 17]
+    Probar que el tri\'angulo diagonal $\{D_1, D_2, D_3\}$ del cuadriv\'ertice completo $\mathcal{R} = \{P_0, P_1, P_2, P_3 = U\}$ es autopolar respecto de cualquier c\'onica no degenerada $\mathcal{C}$ que pase por $\mathcal{R}$.
+\end{ejer}
+
+\begin{dem}
+    (Suponemos $\operatorname{car}(\Bbbk) \neq 2$, de modo que los tres puntos diagonales $D_1 = [1,0,1]$, $D_2 = [1,1,0]$ y $D_3 = [0,1,1]$ no est\'an alineados, pues $\det\left(\begin{smallmatrix}1&1&0\\0&1&1\\1&0&1\end{smallmatrix}\right) = 2 \neq 0$, y forman un tri\'angulo propio).
+
+    Por el Ejercicio 7, toda c\'onica no degenerada $\mathcal{C} = [g_{[a,b]}]$ del haz que pasa por $\mathcal{R}$ cumple $a \neq 0$, $b \neq 0$ y $a + b \neq 0$. Calculamos la recta polar de cada punto diagonal:
+    \begin{itemize}
+        \item \textbf{Polar de $D_1 = [1,0,1]$:}
+        \[
+            \begin{pmatrix} 1 & 0 & 1 \end{pmatrix}
+            \begin{pmatrix} 0 & a & b \\ a & 0 & -a-b \\ b & -a-b & 0 \end{pmatrix}
+            \begin{pmatrix} x_0 \\ x_1 \\ x_2 \end{pmatrix}
+            = \begin{pmatrix} b & -b & b \end{pmatrix}
+            \begin{pmatrix} x_0 \\ x_1 \\ x_2 \end{pmatrix}
+            = b(x_0 - x_1 + x_2) = 0.
+        \]
+        Como $b \neq 0$, se tiene $D_1^{\perp_{\mathcal{C}}} \equiv x_0 - x_1 + x_2 = 0$. Comprobamos que pasa por $D_2$ y $D_3$:
+        \[
+            D_2 = [1,1,0] : \; 1 - 1 + 0 = 0, \qquad
+            D_3 = [0,1,1] : \; 0 - 1 + 1 = 0.
+        \]
+        Luego $D_1^{\perp_{\mathcal{C}}} = D_2 + D_3$.
+
+        \item \textbf{Polar de $D_2 = [1,1,0]$:}
+        \[
+            \begin{pmatrix} 1 & 1 & 0 \end{pmatrix} g_{[a,b]} \begin{pmatrix} x_0 \\ x_1 \\ x_2 \end{pmatrix}
+            = \begin{pmatrix} a & a & -a \end{pmatrix} \begin{pmatrix} x_0 \\ x_1 \\ x_2 \end{pmatrix}
+            = a(x_0 + x_1 - x_2) = 0.
+        \]
+        Como $a \neq 0$, $D_2^{\perp_{\mathcal{C}}} \equiv x_0 + x_1 - x_2 = 0$, que contiene a $D_1 = [1,0,1]$ ($1+0-1=0$) y a $D_3 = [0,1,1]$ ($0+1-1=0$). Luego $D_2^{\perp_{\mathcal{C}}} = D_1 + D_3$.
+
+        \item \textbf{Polar de $D_3 = [0,1,1]$:}
+        \[
+            \begin{pmatrix} 0 & 1 & 1 \end{pmatrix} g_{[a,b]} \begin{pmatrix} x_0 \\ x_1 \\ x_2 \end{pmatrix}
+            = (a+b)(x_0 - x_1 - x_2) = 0.
+        \]
+        Como $a + b \neq 0$, $D_3^{\perp_{\mathcal{C}}} \equiv x_0 - x_1 - x_2 = 0$, que contiene a $D_1$ ($1-0-1=0$) y a $D_2$ ($1-1-0=0$). Luego $D_3^{\perp_{\mathcal{C}}} = D_1 + D_2$.
+    \end{itemize}
+    Por tanto, $\{D_1, D_2, D_3\}$ es un tri\'angulo autopolar com\'un a todas las c\'onicas no degeneradas del haz.
+\end{dem}
+
+
+%======================================================================
+\subsection*{Ejercicio 8 y Ejercicio 9(a) (C\'onica por cinco puntos)}
+%======================================================================
+
+\begin{ejer}[Hoja 6, Ej.\ 8]
+    Demu\'estrese que por cinco puntos distintos de $\mathbb{P}^2$, cuatro de los cuales forman un sistema de referencia, pasa una \'unica c\'onica. Adem\'as, la c\'onica es no degenerada si y solo si el quinto punto no est\'a alineado con dos cualesquiera de los cuatro que forman la referencia.
+\end{ejer}
+
+\begin{dem}
+    Tomemos los cuatro puntos de la referencia como $\mathcal{R} = \{P_0, P_1, P_2; U\}$ y sean $[\alpha_0, \alpha_1, \alpha_2]$ las coordenadas homog\'eneas del quinto punto $P_4$ respecto de $\mathcal{R}$. Por el Ejercicio 7, toda c\'onica que pasa por $\mathcal{R}$ pertenece al haz
+    \[
+        a x_0 x_1 + b x_0 x_2 - (a + b) x_1 x_2 = 0, \qquad [a,b] \in \mathbb{P}^1.
+    \]
+    Imponiendo que $P_4$ sea is\'otropo ($P_4 \in \mathcal{L}(\mathcal{C}_{[a,b]})$) obtenemos la ecuaci\'on lineal homog\'enea en $(a,b)$:
+    \[
+        a \alpha_0 \alpha_1 + b \alpha_0 \alpha_2 - (a + b)\alpha_1 \alpha_2 = 0
+        \iff \alpha_1(\alpha_0 - \alpha_2)\, a + \alpha_2(\alpha_0 - \alpha_1)\, b = 0.
+    \]
+    Los dos coeficientes $\alpha_1(\alpha_0 - \alpha_2)$ y $\alpha_2(\alpha_0 - \alpha_1)$ no pueden anularse simult\'aneamente, pues eso forzar\'ia a que $P_4$ coincidiera con uno de los cuatro puntos $\{P_0, P_1, P_2, U\}$, contra la hip\'otesis de que los cinco puntos son distintos. Por tanto, la ecuaci\'on determina un \'unico punto $[a, b] \in \mathbb{P}^1$:
+    \[
+        [a, b] = \big[\alpha_2(\alpha_0 - \alpha_1),\; -\alpha_1(\alpha_0 - \alpha_2)\big],
+    \]
+    y en consecuencia pasa una \textbf{\'unica c\'onica} por los cinco puntos.
+
+    Adem\'as, sumando ambas coordenadas resulta $a + b = \alpha_0(\alpha_2 - \alpha_1)$. Por el Ejercicio 7, la c\'onica es degenerada si y solo si $ab(a+b) = 0$, es decir:
+    \begin{align*}
+        a = 0 &\iff \alpha_2 = 0 \;(P_4 \in P_0 + P_1) \quad \text{\'o} \quad \alpha_0 = \alpha_1 \;(P_4 \in P_2 + U), \\
+        b = 0 &\iff \alpha_1 = 0 \;(P_4 \in P_0 + P_2) \quad \text{\'o} \quad \alpha_0 = \alpha_2 \;(P_4 \in P_1 + U), \\
+        a+b = 0 &\iff \alpha_0 = 0 \;(P_4 \in P_1 + P_2) \quad \text{\'o} \quad \alpha_1 = \alpha_2 \;(P_4 \in P_0 + U).
+    \end{align*}
+    Estas seis condiciones corresponden exactamente a los seis lados del cuadriv\'ertice $\mathcal{R}$. Luego la c\'onica es no degenerada si y solo si $P_4$ no est\'a alineado con ning\'un par de puntos de la referencia.
+\end{dem}
+
+\begin{obs}[M\'etodo pr\'actico de examen para hallar la c\'onica por $5$ puntos]
+    Para evitar hacer un cambio de sistema de referencia en problemas num\'ericos (como el Ejercicio 9), aprovechamos que el haz por los cuatro primeros puntos $\{P_0, P_1, P_2, P_3\}$ es una recta proyectiva en $\mathcal{C}(\mathbb{P}^2)$ y queda determinado por \textbf{dos puntos distintos} cualesquiera suyos. Los m\'as f\'aciles de calcular son dos de sus \textbf{c\'onicas degeneradas}, obtenidas multiplicando las ecuaciones de dos pares de rectas opuestas:
+    \[
+        \mathcal{C}_{\lambda,\mu} \equiv \lambda\, (P_0+P_1)(P_2+P_3) + \mu\, (P_0+P_2)(P_1+P_3) = 0.
+    \]
+    Finalmente, sustituimos las coordenadas del quinto punto $P_4$ para despejar $[\lambda, \mu]$.
+\end{obs}
+
+\begin{ejer}[Hoja 6, Ej.\ 9(a)]
+    H\'allese la ecuaci\'on de la c\'onica que pasa por los cinco puntos
+    \[
+        P_0 = [0,1,1], \quad P_1 = [1,0,1], \quad P_2 = [1,1,0], \quad P_3 = [1,1,1], \quad P_4 = [0,2,1].
+    \]
+\end{ejer}
+
+\begin{dem}[Resoluci\'on]
+    Formamos dos pares de rectas opuestas con los cuatro primeros puntos $\{P_0, P_1, P_2, P_3\}$:
+    \begin{itemize}
+        \item \textbf{Primera c\'onica degenerada $(P_0+P_1) \cup (P_2+P_3)$:}
+        \[
+            P_0 + P_1 \equiv \begin{vmatrix} x_0 & x_1 & x_2 \\ 0 & 1 & 1 \\ 1 & 0 & 1 \end{vmatrix} = x_0 + x_1 - x_2 = 0, \qquad
+            P_2 + P_3 \equiv \begin{vmatrix} x_0 & x_1 & x_2 \\ 1 & 1 & 0 \\ 1 & 1 & 1 \end{vmatrix} = x_0 - x_1 = 0.
+        \]
+        Su ecuaci\'on es $(x_0 - x_1)(x_0 + x_1 - x_2) = 0$.
+
+        \item \textbf{Segunda c\'onica degenerada $(P_1+P_3) \cup (P_0+P_2)$:}
+        \[
+            P_1 + P_3 \equiv \begin{vmatrix} x_0 & x_1 & x_2 \\ 1 & 0 & 1 \\ 1 & 1 & 1 \end{vmatrix} = x_0 - x_2 = 0, \qquad
+            P_0 + P_2 \equiv \begin{vmatrix} x_0 & x_1 & x_2 \\ 0 & 1 & 1 \\ 1 & 1 & 0 \end{vmatrix} = -(x_0 - x_1 + x_2) = 0.
+        \]
+        Su ecuaci\'on es $(x_0 - x_2)(x_0 - x_1 + x_2) = 0$.
+    \end{itemize}
+    El haz de c\'onicas que pasa por $P_0, P_1, P_2, P_3$ viene dado por
+    \[
+        \lambda(x_0 - x_1)(x_0 + x_1 - x_2) + \mu(x_0 - x_2)(x_0 - x_1 + x_2) = 0.
+    \]
+    Imponemos que pase por $P_4 = [0, 2, 1]$:
+    \[
+        \lambda(0 - 2)(0 + 2 - 1) + \mu(0 - 1)(0 - 2 + 1) = 0
+        \iff -2\lambda + \mu = 0 \iff \mu = 2\lambda.
+    \]
+    Tomando $\lambda = 1$ y $\mu = 2$, desarrollamos la ecuaci\'on final:
+    \begin{align*}
+        (x_0 - x_1)(x_0 + x_1 - x_2) + 2(x_0 - x_2)(x_0 - x_1 + x_2) &= 0 \\
+        (x_0^2 - x_1^2 - x_0 x_2 + x_1 x_2) + 2(x_0^2 - x_2^2 - x_0 x_1 + x_1 x_2) &= 0 \\
+        3x_0^2 - x_1^2 - 2x_2^2 - 2x_0 x_1 - x_0 x_2 + 3x_1 x_2 &= 0.
+    \end{align*}
+    \emph{(Comprobaci\'on r\'apida: los cinco puntos anulan esta ecuaci\'on).}
+\end{dem}
+
+
+%======================================================================
+\subsection*{Ejercicios 10 y 11 (Condiciones de tangencia)}
+%======================================================================
+
+\begin{ejer}[Hoja 6, Ej.\ 10]
+    Sean $r_1, r_2$ dos rectas distintas de $\mathbb{P}^2$, y sean dos puntos distintos $P_1 \in r_1$, $P_2 \in r_2$. Demu\'estrese que el conjunto de las c\'onicas tangentes en $P_1$ a $r_1$ y en $P_2$ a $r_2$ tiene estructura de recta proyectiva (forman un haz).
+\end{ejer}
+
+\begin{dem}
+    Sea $P_3 \coloneqq r_1 \cap r_2$ el \'unico punto de corte de las rectas distintas $r_1$ y $r_2$. Distinguimos dos casos seg\'un si alguno de los puntos coincide con $P_3$ (como $P_1 \neq P_2$, a lo sumo uno de ellos puede ser $P_3$):
+
+    \medskip
+    \noindent\textbf{Caso 1 (caso general): $P_1, P_2 \neq P_3$.}
+    Entonces $P_1, P_2, P_3$ no est\'an alineados y forman un tri\'angulo propio. Los completamos a un sistema de referencia (eligiendo un punto unidad cualquiera) con base normalizada $B = \{v_0, v_1, v_2\}$ tal que $P_1 = [v_0]$, $P_2 = [v_1]$ y $P_3 = [v_2]$. As\'i,
+    \[
+        r_1 = P_1 + P_3 = \mathbb{P}(\langle v_0, v_2 \rangle), \qquad
+        r_2 = P_2 + P_3 = \mathbb{P}(\langle v_1, v_2 \rangle).
+    \]
+    Como $P_1, P_2 \in \mathcal{L}(\mathcal{C})$, los vectores $v_0, v_1$ son is\'otropos ($g_{00} = g_{11} = 0$), luego
+    \[
+        g_B = \begin{pmatrix}
+            0 & a & b \\
+            a & 0 & c \\
+            b & c & d
+        \end{pmatrix}.
+    \]
+    Imponemos las condiciones de tangencia (una recta $r = \mathbb{P}(W)$ es tangente a $\mathcal{L}(\mathcal{C})$ si y solo si $g|_W$ es singular, i.e., $\det(g|_W) = 0$):
+    \begin{itemize}
+        \item $r_1$ tangente a $\mathcal{C}$ en $P_1$:
+        \[
+            g|_{\langle v_0, v_2 \rangle} = \begin{pmatrix} 0 & b \\ b & d \end{pmatrix} \text{ singular}
+            \iff \det\begin{pmatrix} 0 & b \\ b & d \end{pmatrix} = -b^2 = 0 \iff b = 0.
+        \]
+        \item $r_2$ tangente a $\mathcal{C}$ en $P_2$:
+        \[
+            g|_{\langle v_1, v_2 \rangle} = \begin{pmatrix} 0 & c \\ c & d \end{pmatrix} \text{ singular}
+            \iff \det\begin{pmatrix} 0 & c \\ c & d \end{pmatrix} = -c^2 = 0 \iff c = 0.
+        \]
+    \end{itemize}
+    Por tanto, la matriz de la c\'onica es necesariamente de la forma
+    \[
+        g_B = \begin{pmatrix}
+            0 & a & 0 \\
+            a & 0 & 0 \\
+            0 & 0 & d
+        \end{pmatrix}, \qquad (a, d) \neq (0,0),
+    \]
+    es decir, $2a x_0 x_1 + d x_2^2 = 0$. Al depender de $2$ par\'ametros homog\'eneos ($1$ libre proyectivamente), estas c\'onicas forman una recta proyectiva (haz de c\'onicas, llamado \emph{haz bitangente}, generado por las dos degeneradas $r_1 \cup r_2 \equiv x_0 x_1 = 0$ y la recta doble $(P_1 + P_2)^2 \equiv x_2^2 = 0$).
+
+    \medskip
+    \noindent\textbf{Caso 2 (caso especial): uno de los puntos es $r_1 \cap r_2$, digamos $P_1 = r_1 \cap r_2$ y $P_2 \in r_2 \setminus \{P_1\}$.}
+    Elegimos un punto $Q \in r_1 \setminus \{P_1\}$ y una base $B = \{v_0, v_1, v_2\}$ con $P_1 = [v_0]$, $P_2 = [v_1]$ y $Q = [v_2]$, de modo que $r_1 = \mathbb{P}(\langle v_0, v_2 \rangle)$ y $r_2 = \mathbb{P}(\langle v_0, v_1 \rangle)$. De $P_1, P_2 \in \mathcal{L}(\mathcal{C})$ se sigue $g_{00} = g_{11} = 0$. Imponiendo $\det(g|_{\langle v_0, v_2 \rangle}) = -b^2 = 0$ y $\det(g|_{\langle v_0, v_1 \rangle}) = -a^2 = 0$ resulta $a = b = 0$, luego
+    \[
+        g_B = \begin{pmatrix}
+            0 & 0 & 0 \\
+            0 & 0 & c \\
+            0 & c & d
+        \end{pmatrix}, \qquad (c, d) \neq (0,0),
+    \]
+    que vuelve a tener $2$ par\'ametros homog\'eneos libres y define un haz (en este caso formado \'integramente por c\'onicas degeneradas de ecuaci\'on $x_2(2c x_1 + d x_2) = 0$: la recta fija $r_2$ unida al haz de rectas de v\'ertice $P_1$).
+\end{dem}
+
+\begin{ejer}[Hoja 6, Ej.\ 11]
+    Sea $\mathcal{R} = \{P_1, P_2, P_3; U\}$ un sistema de referencia de $\mathbb{P}^2$. Pru\'ebese que existe una \'unica c\'onica no degenerada que pasa por $P_1, P_2, P_3$ y cuyas tangentes en $P_1$ y $P_2$ son las rectas $P_1 + U$ y $P_2 + U$.
+\end{ejer}
+
+\begin{dem}
+    Sea $B = \{v_1, v_2, v_3\}$ una base $\mathcal{R}$-normalizada de $V$, de modo que $P_i = [v_i]$ ($i=1,2,3$) y $U = [v_1 + v_2 + v_3] = [1,1,1]_{\mathcal{R}}$.
+    Como $\mathcal{C} = [g]$ pasa por $P_1, P_2, P_3$, sus entradas diagonales son nulas:
+    \[
+        g_B = \begin{pmatrix}
+            0 & a & b \\
+            a & 0 & c \\
+            b & c & 0
+        \end{pmatrix}.
+    \]
+    Calculamos la forma polar del vector $u = v_1 + v_2 + v_3$:
+    \[
+        \begin{pmatrix} 1 & 1 & 1 \end{pmatrix}
+        \begin{pmatrix} 0 & a & b \\ a & 0 & c \\ b & c & 0 \end{pmatrix}
+        = \begin{pmatrix} a+b & a+c & b+c \end{pmatrix},
+    \]
+    de donde $g(v_1, u) = a + b$ y $g(v_2, u) = a + c$. Imponemos las dos condiciones de tangencia:
+    \begin{itemize}
+        \item La recta $P_1 + U = \mathbb{P}(\langle v_1, u \rangle)$ es tangente en $P_1$:
+        \[
+            g|_{\langle v_1, u \rangle} = \begin{pmatrix} 0 & a+b \\ a+b & * \end{pmatrix}
+            \implies \det(g|_{\langle v_1, u \rangle}) = -(a+b)^2 = 0 \implies b = -a.
+        \]
+        \item La recta $P_2 + U = \mathbb{P}(\langle v_2, u \rangle)$ es tangente en $P_2$:
+        \[
+            g|_{\langle v_2, u \rangle} = \begin{pmatrix} 0 & a+c \\ a+c & * \end{pmatrix}
+            \implies \det(g|_{\langle v_2, u \rangle}) = -(a+c)^2 = 0 \implies c = -a.
+        \]
+    \end{itemize}
+    \emph{(Atajo conceptual: como $P_1, P_2$ son puntos regulares de $\mathcal{L}(\mathcal{C})$, pedir que $P_i + U$ sea la tangente en $P_i$ equivale directamente a pedir $U \in P_i^{\perp_{\mathcal{C}}}$, es decir, $g(v_1, u) = 0$ y $g(v_2, u) = 0$).}
+
+    Sustituyendo $b = c = -a$, obtenemos
+    \[
+        g_B = \begin{pmatrix}
+            0 & a & -a \\
+            a & 0 & -a \\
+            -a & -a & 0
+        \end{pmatrix}
+        = a \begin{pmatrix}
+            0 & 1 & -1 \\
+            1 & 0 & -1 \\
+            -1 & -1 & 0
+        \end{pmatrix}.
+    \]
+    Como $g \neq 0$, debe ser $a \neq 0$, por lo que existe una \textbf{\'unica} c\'onica que verifica las condiciones:
+    \[
+        \mathcal{C} = \left[\begin{pmatrix} 0 & 1 & -1 \\ 1 & 0 & -1 \\ -1 & -1 & 0 \end{pmatrix}\right]
+        \equiv x_1 x_2 - x_1 x_3 - x_2 x_3 = 0.
+    \]
+    Por \'ultimo, comprobamos que es \textbf{no degenerada}:
+    \[
+        \det\begin{pmatrix} 0 & 1 & -1 \\ 1 & 0 & -1 \\ -1 & -1 & 0 \end{pmatrix} = 1 + 1 = 2 \neq 0 \qquad (\operatorname{car}(\Bbbk) \neq 2). \qedhere
+    \]
+\end{dem}
+
+
+%======================================================================
+\subsection*{Puntos base, puntos fundamentales y Ejercicio 12}
+%======================================================================
+
+\begin{defi}[Puntos base y puntos fundamentales de un haz de c\'onicas]
+    Dado un haz de c\'onicas $\mathcal{H} = \mathcal{C}_1 + \mathcal{C}_2 \subset \mathcal{C}(\mathbb{P}^2)$:
+    \begin{itemize}
+        \item Se llaman \textbf{puntos base} del haz a los puntos de la intersecci\'on de los lugares racionales de todas las c\'onicas del haz:
+        \[
+            \mathcal{B}(\mathcal{H}) = \bigcap_{\mathcal{C} \in \mathcal{H}} \mathcal{L}(\mathcal{C}) = \mathcal{L}(\mathcal{C}_1) \cap \mathcal{L}(\mathcal{C}_2)
+        \]
+        (basta intersecar dos c\'onicas distintas cualesquiera del haz).
+        \item Si los puntos base forman un cuadriv\'ertice completo (cuatro puntos en posici\'on general), se llaman \textbf{puntos fundamentales} del haz a los tres puntos diagonales de dicho cuadriv\'ertice.
+    \end{itemize}
+\end{defi}
+
+\begin{prop}[Propiedades de un haz con cuatro puntos base en posici\'on general]
+    Sea $\mathcal{H}$ el haz de c\'onicas que pasa por un cuadriv\'ertice completo $\mathcal{R} = \{P_0, P_1, P_2, U\}$ en $\mathbb{P}^2$. Entonces:
+    \begin{enumerate}
+        \item Los puntos base de $\mathcal{H}$ son exactamente los cuatro puntos del cuadriv\'ertice $\mathcal{R}$.
+        \item Los puntos fundamentales de $\mathcal{H}$ coinciden con los v\'ertices (puntos singulares) de las tres c\'onicas degeneradas del haz.
+    \end{enumerate}
+\end{prop}
+
+\begin{dem}
+    \begin{enumerate}
+        \item Basta intersecar dos c\'onicas degeneradas del haz (Ejercicio 7):
+        \begin{align*}
+            \mathcal{L}(\mathcal{C}_{[1,0]}) \cap \mathcal{L}(\mathcal{C}_{[0,1]})
+            &= \big((P_0 + P_2) \cup (P_1 + U)\big) \cap \big((P_0 + P_1) \cup (P_2 + U)\big) \\
+            &= \{P_0, P_2, P_1, U\} = \mathcal{R},
+        \end{align*}
+        puesto que dos rectas distintas de $\mathbb{P}^2$ se cortan en un \'unico punto.
+        \item Cada c\'onica degenerada es uni\'on de un par de lados opuestos distintos $r \cup s$, cuyo \'unico punto singular (v\'ertice) es precisamente su intersecci\'on $r \cap s$, es decir, un punto diagonal del cuadriv\'ertice $\mathcal{R}$.
+    \end{enumerate}
+\end{dem}
+
+\begin{ejer}[Hoja 6, Ej.\ 12]
+    H\'allense las c\'onicas degeneradas, los puntos base y los puntos fundamentales del haz de c\'onicas
+    \[
+        \mathcal{C}_{[a,b]} \equiv (a+b)(x^2 - y^2) + 8bz^2 - 2(a+3b)xz + 2(a+b)yz = 0.
+    \]
+\end{ejer}
+
+\begin{dem}[Resoluci\'on]
+    \textbf{1. Matriz del haz y c\'onicas degeneradas.}
+    La matriz sim\'etrica asociada a $\mathcal{C}_{[a,b]}$ en la referencia est\'andar es
+    \[
+        g_{[a,b]} = \begin{pmatrix}
+            a+b & 0 & -(a+3b) \\
+            0 & -(a+b) & a+b \\
+            -(a+3b) & a+b & 8b
+        \end{pmatrix}.
+    \]
+    Calculamos su determinante desarrollando por la primera fila:
+    \begin{align*}
+        \det(g_{[a,b]})
+        &= (a+b)\big(-8b(a+b) - (a+b)^2\big) - (a+3b)\big(-(a+b)(a+3b)\big) \\
+        &= (a+b)\big((a+3b)^2 - (a+b)(a+9b)\big) \\
+        &= (a+b)\big((a^2 + 6ab + 9b^2) - (a^2 + 10ab + 9b^2)\big) \\
+        &= -4ab(a+b).
+    \end{align*}
+    Las c\'onicas degeneradas corresponden a $\det(g_{[a,b]}) = 0$, luego $[a,b] \in \{[1,0],\, [0,1],\, [1,-1]\}$. Separando $a$ y $b$ en la ecuaci\'on del haz,
+    \[
+        \mathcal{C}_{[a,b]} \equiv a(x^2 - y^2 - 2xz + 2yz) + b(x^2 - y^2 + 8z^2 - 6xz + 2yz) = 0,
+    \]
+    obtenemos las tres c\'onicas degeneradas y las factorizamos como pares de rectas:
+    \begin{itemize}
+        \item \textbf{$[a,b] = [1,0]$:}
+        \[
+            \mathcal{C}_{[1,0]} \equiv x^2 - y^2 - 2xz + 2yz = (x-y)(x+y) - 2z(x-y) = (x - y)(x + y - 2z) = 0.
+        \]
+        \item \textbf{$[a,b] = [0,1]$:} completando cuadrados en $x$ e $y$,
+        \begin{align*}
+            \mathcal{C}_{[0,1]} &\equiv x^2 - 6xz - y^2 + 2yz + 8z^2 = (x - 3z)^2 - 9z^2 - (y - z)^2 + z^2 + 8z^2 \\
+            &= (x - 3z)^2 - (y - z)^2 = (x - y - 2z)(x + y - 4z) = 0.
+        \end{align*}
+        \item \textbf{$[a,b] = [1,-1]$:} restando las dos expresiones anteriores,
+        \[
+            \mathcal{C}_{[1,-1]} \equiv 4xz - 8z^2 = 0 \iff z(x - 2z) = 0.
+        \]
+    \end{itemize}
+
+    \medskip
+    \noindent\textbf{2. Puntos fundamentales (v\'ertices de las c\'onicas degeneradas).}
+    El v\'ertice de cada c\'onica degenerada es $\mathcal{V}(\mathcal{C}) = \mathbb{P}(\operatorname{rad} g)$ (equivalentemente, el punto de corte de las dos rectas que la componen):
+    \begin{itemize}
+        \item Para $\mathcal{C}_{[1,0]}$:
+        \[
+            g_{[1,0]}\begin{pmatrix} x \\ y \\ z \end{pmatrix} = \begin{pmatrix} 1 & 0 & -1 \\ 0 & -1 & 1 \\ -1 & 1 & 0 \end{pmatrix}\begin{pmatrix} x \\ y \\ z \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ 0 \end{pmatrix}
+            \iff \begin{cases} x - z = 0 \\ -y + z = 0 \end{cases}
+            \implies V_1 = [1, 1, 1].
+        \]
+        \item Para $\mathcal{C}_{[0,1]}$:
+        \[
+            \begin{cases} x - y - 2z = 0 \\ x + y - 4z = 0 \end{cases}
+            \iff x = 3z,\; y = z \implies V_2 = [3, 1, 1].
+        \]
+        \item Para $\mathcal{C}_{[1,-1]}$:
+        \[
+            \begin{cases} z = 0 \\ x - 2z = 0 \end{cases}
+            \iff x = 0,\; z = 0 \implies V_3 = [0, 1, 0].
+        \]
+    \end{itemize}
+    As\'i, los \textbf{puntos fundamentales} son $V_1 = [1,1,1]$, $V_2 = [3,1,1]$ y $V_3 = [0,1,0]$.
+
+    \medskip
+    \noindent\textbf{3. Puntos base del haz.}
+    Basta intersecar dos c\'onicas degeneradas cualesquiera; elegimos las m\'as sencillas, $\mathcal{C}_{[1,0]} \equiv (x-y)(x+y-2z) = 0$ y $\mathcal{C}_{[1,-1]} \equiv z(x-2z) = 0$, resolviendo los cuatro sistemas de dos rectas:
+    \begin{align*}
+        \begin{cases} x - y = 0 \\ z = 0 \end{cases} &\implies B_1 = [1, 1, 0], &
+        \begin{cases} x - y = 0 \\ x - 2z = 0 \end{cases} &\implies B_2 = [2, 2, 1], \\
+        \begin{cases} x + y - 2z = 0 \\ z = 0 \end{cases} &\implies B_3 = [1, -1, 0], &
+        \begin{cases} x + y - 2z = 0 \\ x - 2z = 0 \end{cases} &\implies B_4 = [2, 0, 1].
+    \end{align*}
+    (Se comprueba inmediatamente que los cuatro puntos tambi\'en anulan $\mathcal{C}_{[0,1]}$). Por tanto, los \textbf{puntos base} son $B_1 = [1,1,0]$, $B_2 = [2,2,1]$, $B_3 = [1,-1,0]$ y $B_4 = [2,0,1]$.
+\end{dem}
+
+\begin{obs}[C\'omo factorizar o hallar la descomposici\'on de Witt de una c\'onica degenerada]
+    Para escribir una c\'onica degenerada de rango $2$ e \'indice $1$ (como $\mathcal{C}_{[1,0]}$) como producto de dos rectas o hallar su base de Witt $\operatorname{rad} g \oplus^{\perp} H_2$, disponemos de dos m\'etodos:
+    \begin{enumerate}
+        \item \textbf{Diagonalizaci\'on por congruencia / completar cuadrados (recomendado en el examen):}
+        Permite factorizar sin introducir ra\'ices cuadradas. En $\mathcal{C}_{[1,0]}$:
+        \[
+            q(x,y,z) = x^2 - y^2 - 2xz + 2yz = (x - z)^2 - (y - z)^2 = (x - y)(x + y - 2z).
+        \]
+        De aqu\'i se leen directamente las dos rectas y la base de Witt: $w_0 = (1,1,1) \in \operatorname{rad} g$, y tomando los vectores is\'otropos $e_1 = (1,1,0)$ y $e_2 = (1,-1,0)$ (uno en cada recta, fuera del v\'ertice), se cumple $g_{[1,0]}(e_1, e_1) = g_{[1,0]}(e_2, e_2) = 0$ y $g_{[1,0]}(e_1, e_2) = 2 \neq 0$, de modo que $\langle e_1, e_2 \rangle$ es el plano hiperb\'olico $H_2$.
+
+        \item \textbf{Diagonalizaci\'on ortogonal eucl\'idea (teorema espectral):}
+        Como $g_B$ es real sim\'etrica, admite una base ortonormal (eucl\'idea) de autovectores $\{w_0, u, v\}$ con autovalores $0$, $\lambda_1 > 0$ y $\lambda_2 < 0$. Normalizando $\tilde{u} = \frac{1}{\sqrt{\lambda_1}}u$ y $\tilde{v} = \frac{1}{\sqrt{|\lambda_2|}}v$ se obtiene $g(\tilde{u},\tilde{u}) = 1$, $g(\tilde{v},\tilde{v}) = -1$ y $g(\tilde{u},\tilde{v}) = 0$, por lo que los vectores $\tilde{u} + \tilde{v}$ y $\tilde{u} - \tilde{v}$ son is\'otropos y generan el plano hiperb\'olico $H_2$.
+        \emph{Nota de c\'alculo:} para $g_{[1,0]} = \left(\begin{smallmatrix} 1 & 0 & -1 \\ 0 & -1 & 1 \\ -1 & 1 & 0 \end{smallmatrix}\right)$, el polinomio caracter\'istico es
+        \[
+            p_c(\lambda) = \begin{vmatrix} 1-\lambda & 0 & -1 \\ 0 & -1-\lambda & 1 \\ -1 & 1 & -\lambda \end{vmatrix}
+            = (1-\lambda)(\lambda^2 + \lambda - 1) + (1+\lambda) = -\lambda(\lambda^2 - 3),
+        \]
+        cuyas ra\'ices son $0, \sqrt{3}, -\sqrt{3}$. Al ser $\lambda_1 = -\lambda_2 = \sqrt{3}$, cualquier pareja de autovectores $u, v$ de igual norma eucl\'idea ya verifica que $u+v$ y $u-v$ son is\'otropos. No obstante, el m\'etodo 1 evita trabajar con irracionales.
+    \end{enumerate}
+\end{obs}
+
+
+%======================================================================
+\subsection*{Ejercicio 14 (primera parte) y aplicaci\'on al Ejercicio 15}
+%======================================================================
+
+\begin{ejer}[Hoja 6, Ej.\ 14 -- primera parte]
+    Dada una c\'onica no degenerada $\mathcal{C} = [g]$ en $\mathbb{P}^2$ y un punto exterior $A \notin \mathcal{L}(\mathcal{C})$, probar que $A^{\perp_{\mathcal{C}}} \cap \mathcal{L}(\mathcal{C})$ son exactamente los puntos de $\mathcal{L}(\mathcal{C})$ cuya recta tangente pasa por $A$.
+\end{ejer}
+
+\begin{dem}
+    Sea $A = [v_0]$ (con $g(v_0, v_0) \neq 0$ pues $A \notin \mathcal{L}(\mathcal{C})$) y sea $P = [u] \in \mathcal{L}(\mathcal{C})$ (luego $g(u,u) = 0$ y $P \neq A$).
+
+    \medskip
+    \noindent\textbf{Demostraci\'on 1 (mediante el cono tangente $\mathcal{C}_A$):}
+    Recordemos que el cono tangente a $\mathcal{C}$ desde $A$, formado por la uni\'on de las rectas de $R_A$ tangentes a $\mathcal{L}(\mathcal{C})$, tiene ecuaci\'on
+    \[
+        \mathcal{C}_A \equiv g(v_0, v_0)\, g(u, u) - g(v_0, u)^2 = 0,
+    \]
+    mientras que la recta polar de $A$ es $A^{\perp_{\mathcal{C}}} = \langle p_g(v_0) \rangle^{\circ} = \mathbb{P}(\langle v_0 \rangle^{\perp}) = \{[u] : g(v_0, u) = 0\}$.
+
+    Por tanto, un punto $P = [u] \in \mathcal{L}(\mathcal{C})$ (es decir, con $g(u,u) = 0$) pertenece a $A^{\perp_{\mathcal{C}}}$ si y solo si
+    \[
+        \begin{cases}
+            g(v_0, u) = 0, \\
+            g(u, u) = 0
+        \end{cases}
+        \iff
+        \begin{cases}
+            g(v_0, v_0)\, g(u, u) - g(v_0, u)^2 = 0, \\
+            g(u, u) = 0
+        \end{cases}
+        \iff P \in \mathcal{L}(\mathcal{C}_A) \cap \mathcal{L}(\mathcal{C}),
+    \]
+    lo cual equivale exactamente a que la recta $A + P$ sea tangente a $\mathcal{C}$ en $P$.
+
+    \medskip
+    \noindent\textbf{Demostraci\'on 2 (directa por simetr\'ia de la polaridad):}
+    Al ser $\mathcal{C}$ no degenerada, todo punto $P \in \mathcal{L}(\mathcal{C})$ es regular y su \'unica recta tangente es $T_P \mathcal{L}(\mathcal{C}) = P^{\perp_{\mathcal{C}}}$. Por simetr\'ia de $g$:
+    \[
+        A \in P^{\perp_{\mathcal{C}}} \iff g(u, v_0) = 0 \iff g(v_0, u) = 0 \iff P \in A^{\perp_{\mathcal{C}}}.
+    \]
+    Luego los puntos de tangencia de las tangentes trazadas desde $A$ son exactamente $A^{\perp_{\mathcal{C}}} \cap \mathcal{L}(\mathcal{C})$.
+\end{dem}
+
+\begin{obs}[Receta para el Ejercicio 15 de la Hoja 6]
+    A partir del resultado anterior, dada una c\'onica no degenerada $K = [g]$ y un punto $A = [v_0] \notin \mathcal{L}(K)$, los cuatro apartados del Ejercicio 15 se resuelven en cadena de forma inmediata:
+    \begin{enumerate}
+        \item \textbf{Polar de $A$:} se calcula directamente como $A^{\perp_K} \equiv v_0^t \, g \, x = 0$.
+        \item \textbf{Puntos de intersecci\'on $A^{\perp_K} \cap \mathcal{L}(K)$:} se resuelve el sistema formado por la recta $A^{\perp_K}$ y la c\'onica $K$, obteniendo los dos puntos de tangencia $\{P_1, P_2\}$.
+        \item \textbf{Rectas tangentes a $K$ desde $A$:} son las dos rectas $t_1 = A + P_1$ y $t_2 = A + P_2$.
+        \item \textbf{Cono tangente desde $A$:} es simplemente el par de rectas $t_1 \cdot t_2 = 0$ (que coincide salvo escalar con la ecuaci\'on $g(v_0, v_0)\, g(x,x) - g(v_0, x)^2 = 0$).
+    \end{enumerate}
+\end{obs}
