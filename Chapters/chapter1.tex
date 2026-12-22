@@ -15,7 +15,7 @@ Denotaremos por $[v] = \pi(v)$ a la clase de equivalencia de un vector $v \in \d
 \begin{nota}[Significado Geométrico]
 Esta es la definici\'on vectorial usual de espacio proyectivo, pero ¿qué significa geométricamente? Si consideramos $0 \in V$ como el origen de coordenadas, cada recta vectorial (subespacio vectorial de dimensión $1$) que pasa por $0$ determina un único punto del espacio proyectivo $\PP(V)$.
 
-Al conjunto de todas las rectas vectoriales que pasan por $0$ se le denomina la \emph{radiación de centro $0$}, denotada por $\mathcal{R}_0$. Podemos visualizar $\PP(V)$ cortando la radiación $\mathcal{R}_0$ por un subespacio afín $r$ (no vectorial, pues no pasa por $0$). Como vemos en la figura, cada punto de $\PP(V)$ corresponde a una recta de $\mathcal{R}_0$ que corta a $r$ en un único punto, excepto la recta paralela a $r$, que definicionne el llamado \emph{punto del infinito} $P_\infty$. Es decir, geométricamente una recta proyectiva es una recta afín completada con un punto exterior del infinito:
+Al conjunto de todas las rectas vectoriales que pasan por $0$ se le denomina la \emph{radiación de centro $0$}, denotada por $\mathcal{R}_0$. Podemos visualizar $\PP(V)$ cortando la radiación $\mathcal{R}_0$ por un subespacio afín $r$ (no vectorial, pues no pasa por $0$). Como vemos en la figura, cada punto de $\PP(V)$ corresponde a una recta de $\mathcal{R}_0$ que corta a $r$ en un único punto, excepto la recta paralela a $r$, que define el llamado \emph{punto del infinito} $P_\infty$. Es decir, geométricamente una recta proyectiva es una recta afín completada con un punto exterior del infinito:
 \[
 \PP(V) \cong r \sqcup \{P_\infty\}.
 \]
@@ -72,7 +72,7 @@ En efecto, cada $\Phi_g$ es biyectiva por tener inversa $\Phi_g^{-1} = \Phi_{g^{
 \end{defi}
 
 \begin{obs}
-Mediante el antimorfismo inverso $I \colon G \to G$ dado por $g \mapsto g^{-1}$, cada acción por la derecha $X \times G \to X$ definicionne de manera biyectiva una acción por la izquierda poniendo $g \cdot x := x \cdot g^{-1}$ (y recíprocamente).
+Mediante el antimorfismo inverso $I \colon G \to G$ dado por $g \mapsto g^{-1}$, cada acción por la derecha $X \times G \to X$ define de manera biyectiva una acción por la izquierda poniendo $g \cdot x := x \cdot g^{-1}$ (y recíprocamente).
 \end{obs}
 
 \begin{defi}[Tipos de Acciones]
@@ -103,7 +103,7 @@ Sea $\KK$ un cuerpo (posiblemente no conmutativo) y sea $V$ un $\KK$-espacio vec
 del grupo abeliano aditivo $(V, +)$ que es \textbf{libre} y \textbf{transitiva}.
 \end{defi}
 
-\begin{nota}[Vector definicionnido por dos puntos]
+\begin{nota}[Vector definido por dos puntos]
 Para cualesquiera dos puntos $x_1, x_2 \in X$, por transitividad existe un vector $v \in V$ tal que $x_2 = x_1 + v$. Además, dicho vector es único: si $x_2 = x_1 + v$ y $x_2 = x_1 + v'$, entonces:
 \[
 x_1 + v = x_1 + v' \iff (x_1 + v) + (-v') = (x_1 + v') + (-v') \iff x_1 + (v - v') = x_1 + 0 = x_1,
@@ -151,7 +151,7 @@ Nótese que $[v] \in \PP(V)$ es un elemento de $\PP(V)$ y a la vez un subconjunt
 \end{nota}
 
 \begin{defi}[Dimensión de $\PP(V)$]
-Dado un $\KK$-espacio vectorial $V$ de dimensión finita, se definicionne la \emph{dimensión} del espacio proyectivo $\PP(V)$ como:
+Dado un $\KK$-espacio vectorial $V$ de dimensión finita, se define la \emph{dimensión} del espacio proyectivo $\PP(V)$ como:
 \[
 \dim \PP(V) := \dim_{\KK} V - 1.
 \]
@@ -263,7 +263,7 @@ Un \emph{retículo} es un conjunto parcialmente ordenado $(A, \le)$ (donde $\le$
     \item $a \le s$ y $b \le s$ ($s$ es cota superior);
     \item para todo $c \in A$, si $a \le c$ y $b \le c$, entonces $s \le c$ ($s$ es la menor cota superior).
 \end{enumerate}
-De manera dual se definicionne $\inf(a, b)$ como la mayor cota inferior. Un retículo se dice \emph{completo} si todo subconjunto arbitrario posee supremo e ínfimo.
+De manera dual se define $\inf(a, b)$ como la mayor cota inferior. Un retículo se dice \emph{completo} si todo subconjunto arbitrario posee supremo e ínfimo.
 \end{obs}
 
 \begin{teo}[Intersección de Subvariedades Proyectivas]
@@ -540,11 +540,11 @@ Para la unicidad, cualquier recta $\ell'$ que corte a $r_1, r_2, r_3$ en puntos 
 \begin{defi}[Espacio Proyectivo Dual y Anulador]
 Sea $V$ un $\KK$-espacio vectorial de dimensión finita y $V^* = \operatorname{Hom}_{\KK}(V, \KK)$ su espacio vectorial dual. El \emph{espacio proyectivo dual} de $\PP(V)$ es $\PP(V^*)$, cuyos puntos son las clases $[\omega]$ de formas lineales no nulas $\omega \in V^* - \{0\}$.
 
-Para cada subespacio vectorial $V' \subset V$, su \emph{anulador} (o incidente) es el subespacio de $V^*$ definicionnido por:
+Para cada subespacio vectorial $V' \subset V$, su \emph{anulador} (o incidente) es el subespacio de $V^*$ definido por:
 \[
 (V')^\circ := \{ \omega \in V^* \mid \omega(v) = 0 \;\; \forall v \in V' \}.
 \]
-Dada una subvariedad proyectiva $X = \PP(V') \subset \PP(V)$, se definicionne su \emph{subvariedad dual} $X^\circ \subset \PP(V^*)$ como:
+Dada una subvariedad proyectiva $X = \PP(V') \subset \PP(V)$, se define su \emph{subvariedad dual} $X^\circ \subset \PP(V^*)$ como:
 \[
 X^\circ := \PP((V')^\circ).
 \]
@@ -1177,7 +1177,7 @@ y la ecuación del haz de planos es $\lambda_1(x - y + z + t) + \lambda_2(2x - y
 \end{sol}
 
 \begin{ejer}[Ejercicio 25]
-Pruebe que los tres planos de $\PP^3$ definicionnidos por
+Pruebe que los tres planos de $\PP^3$ definidos por
 \[
 \omega_1 \equiv 3x - 3y + z - 5t = 0, \qquad \omega_2 \equiv 5x + 3y - 5z + t = 0, \qquad \omega_3 \equiv 3x + 3y - 4z + 2t = 0
 \]
@@ -1256,7 +1256,7 @@ Recíprocamente, si $\dim \PP(V) \ge 2$, una aplicación biyectiva $\varphi \col
 \end{teo}
 
 \begin{obs}[Cartas Afines y Coordenadas Afines]
-Dado un hiperplano proyectivo $H = [\theta]^\circ = \{[v] \in \PP(V) \mid \theta(v) = 0\}$ definicionnido por una forma lineal no nula $\theta \in V^* - \{0\}$, su complemento $\PP(V) - [\theta]^\circ$ tiene estructura natural de espacio afín modelado sobre el hiperplano vectorial $\langle \theta \rangle^\circ = \ker \theta$. En efecto, las aplicaciones inversas
+Dado un hiperplano proyectivo $H = [\theta]^\circ = \{[v] \in \PP(V) \mid \theta(v) = 0\}$ definido por una forma lineal no nula $\theta \in V^* - \{0\}$, su complemento $\PP(V) - [\theta]^\circ$ tiene estructura natural de espacio afín modelado sobre el hiperplano vectorial $\langle \theta \rangle^\circ = \ker \theta$. En efecto, las aplicaciones inversas
 \[
 \begin{array}{rcl}
 \varphi_\theta \colon \PP(V) - [\theta]^\circ & \longrightarrow & H_{\theta=1} := \{v \in V \mid \theta(v) = 1\} \\
@@ -1364,7 +1364,7 @@ Dados dos sistemas de referencia proyectivos $\mathcal{R}$ en $\PP(V)$ y $\overl
 \end{cor}
 
 \begin{dem}
-\emph{Existencia:} Tomando bases normalizadas $B = \{v_0, \dots, v_m\}$ para $\mathcal{R}$ y $\overline{B} = \{w_0, \dots, w_m\}$ para $\overline{\mathcal{R}}$, el isomorfismo lineal $T \colon V \to W$ definicionnido por $T(v_i) = w_i$ ($0 \le i \le m$) induce una proyectividad $\varphi = [T]$ que cumple $\varphi(\mathcal{R}) = \overline{\mathcal{R}}$.
+\emph{Existencia:} Tomando bases normalizadas $B = \{v_0, \dots, v_m\}$ para $\mathcal{R}$ y $\overline{B} = \{w_0, \dots, w_m\}$ para $\overline{\mathcal{R}}$, el isomorfismo lineal $T \colon V \to W$ definido por $T(v_i) = w_i$ ($0 \le i \le m$) induce una proyectividad $\varphi = [T]$ que cumple $\varphi(\mathcal{R}) = \overline{\mathcal{R}}$.
 
 \emph{Unicidad:} Sean $\varphi_1, \varphi_2 \colon \PP(V) \to \PP(W)$ dos proyectividades tales que $\varphi_1(\mathcal{R}) = \overline{\mathcal{R}} = \varphi_2(\mathcal{R})$. Entonces $\psi := \varphi_2^{-1} \circ \varphi_1 \colon \PP(V) \to \PP(V)$ es una proyectividad que fija $\mathcal{R}$ ($\psi(\mathcal{R}) = \mathcal{R}$). Si $B = \{v_0, \dots, v_m\}$ es una base $\mathcal{R}$-normalizada y $\psi = [T]$, por el teorema anterior $T(B) = \{T(v_0), \dots, T(v_m)\}$ es también una base $\mathcal{R}$-normalizada; por la unicidad de base normalizada salvo escalares, existe $\lambda \in \KK^*$ tal que $T(v_i) = \lambda v_i$ para todo $i$, es decir, $T = \lambda \Id_V$. Por tanto, $\psi = [\lambda \Id_V] = [\Id_V] = \Id_{\PP(V)}$, de donde $\varphi_1 = \varphi_2$.
 \end{dem}
@@ -1573,11 +1573,11 @@ De este modo, $\theta_{\mathcal{R}} \colon \PP(V) \xrightarrow{\sim} \KK \sqcup 
 \end{defi}
 
 \begin{nota}
-Denotaremos por $\mathcal{X}_3(\PP(V)) \subset \PP(V)^3$ al conjunto de ternas de puntos distintos dos a dos de $\PP(V)$, y por $\mathcal{X}_4(\PP(V)) \subset \PP(V)^4$ al conjunto de cuaternas ordenadas de puntos distintos dos a dos. Toda terna $(P_1, P_2, P_3) \in \mathcal{X}_3(\PP(V))$ definicionne de forma única el sistema de referencia proyectivo $\mathcal{R} = \{P_1, P_2; P_3\}$ en $\PP(V)$.
+Denotaremos por $\mathcal{X}_3(\PP(V)) \subset \PP(V)^3$ al conjunto de ternas de puntos distintos dos a dos de $\PP(V)$, y por $\mathcal{X}_4(\PP(V)) \subset \PP(V)^4$ al conjunto de cuaternas ordenadas de puntos distintos dos a dos. Toda terna $(P_1, P_2, P_3) \in \mathcal{X}_3(\PP(V))$ define de forma única el sistema de referencia proyectivo $\mathcal{R} = \{P_1, P_2; P_3\}$ en $\PP(V)$.
 \end{nota}
 
 \begin{defi}[Razón Doble]
-Dada una cuaterna ordenada $\mathcal{C} = (P_1, P_2, P_3, P_4) \in \mathcal{X}_4(\PP(V))$ de puntos distintos dos a dos en una recta proyectiva $\PP(V)$, se definicionne la \emph{razón doble} de $\mathcal{C}$ como:
+Dada una cuaterna ordenada $\mathcal{C} = (P_1, P_2, P_3, P_4) \in \mathcal{X}_4(\PP(V))$ de puntos distintos dos a dos en una recta proyectiva $\PP(V)$, se define la \emph{razón doble} de $\mathcal{C}$ como:
 \[
 r(\mathcal{C}) = (P_1, P_2; P_3, P_4) := \theta_{\mathcal{R}}(P_4) \in \KK - \{0, 1\},
 \]
@@ -1598,7 +1598,7 @@ por lo que en términos de la coordenada ampliada $\theta = \theta_{\mathcal{R}}
 \begin{teo}[Propiedades Fundamentales de la Razón Doble]
 Sea $\PP^1 = \PP(V)$ una recta proyectiva sobre un cuerpo conmutativo $\KK$. Se verifican las siguientes propiedades:
 \begin{enumerate}[label=\arabic*)]
-    \item La razón doble definicionne una aplicación sobreyectiva $r \colon \mathcal{X}_4(\PP^1) \twoheadrightarrow \KK - \{0, 1\}$.
+    \item La razón doble define una aplicación sobreyectiva $r \colon \mathcal{X}_4(\PP^1) \twoheadrightarrow \KK - \{0, 1\}$.
     \item \textbf{Invariancia proyectiva:} Para toda proyectividad $\tau \colon \PP(V) \to \PP(W)$ y toda cuaterna $\mathcal{C} = (P_1, P_2, P_3, P_4) \in \mathcal{X}_4(\PP(V))$, se cumple:
     \[
     (\tau(P_1), \tau(P_2); \tau(P_3), \tau(P_4)) = (P_1, P_2; P_3, P_4).
@@ -1620,7 +1620,7 @@ Sea $\PP^1 = \PP(V)$ una recta proyectiva sobre un cuerpo conmutativo $\KK$. Se 
     \[
     \frac{x_1}{x_2} = (P_1, P_2; P_3, P_4) = (P_1', P_2'; P_3', P_4') = \frac{x_1'}{x_2'} \implies \frac{x_2}{x_1} = \frac{x_2'}{x_1'}.
     \]
-    El automorfismo lineal $T \colon V \to V$ definicionnido por $T(v_1) = v_1'$ y $T(v_2) = v_2'$ induce una proyectividad $\tau = [T]$ que cumple $\tau(P_i) = P_i'$ para $i = 1, 2, 3$ y además:
+    El automorfismo lineal $T \colon V \to V$ definido por $T(v_1) = v_1'$ y $T(v_2) = v_2'$ induce una proyectividad $\tau = [T]$ que cumple $\tau(P_i) = P_i'$ para $i = 1, 2, 3$ y además:
     \[
     \tau(P_4) = \left[T\left(v_1 + \frac{x_2}{x_1} v_2\right)\right] = \left[v_1' + \frac{x_2'}{x_1'} v_2'\right] = P_4'. \qedhere
     \]
@@ -1744,7 +1744,7 @@ Esta acción conmuta con la acción de $\PGL(1, \KK)$ ($\tau(\sigma \cdot \mathc
 \begin{teo}[Simetrías de la Razón Doble e Invariante $j$]
 Sea $\mathcal{C} = (P_1, P_2, P_3, P_4) \in \mathcal{X}_4(\PP^1)$ con razón doble $\lambda = (P_1, P_2; P_3, P_4) \in \KK - \{0, 1\}$. Se verifican las siguientes afirmaciones:
 \begin{enumerate}[label=\arabic*)]
-    \item \textbf{Invariancia bajo el grupo de Klein:} La razón doble es exactamente invariante bajo las permutaciones del subgrupo normal de Klein $K_4 \triangleleft S_4$, definicionnido por
+    \item \textbf{Invariancia bajo el grupo de Klein:} La razón doble es exactamente invariante bajo las permutaciones del subgrupo normal de Klein $K_4 \triangleleft S_4$, definido por
     \[
     K_4 = \{ \Id, \; (1\,2)(3\,4), \; (1\,3)(2\,4), \; (1\,4)(2\,3) \}.
     \]
@@ -1841,7 +1841,7 @@ Como $\sigma = (1\,2)$ y $\sigma' = (2\,3)$ generan todo el grupo simétrico $S_
 \end{sol}
 
 \begin{nota}
-La acción por la izquierda $S_4 \times \widetilde{\mathcal{M}}_4(\mathbb{P}_k^1) \to \widetilde{\mathcal{M}}_4(\mathbb{P}_k^1)$ definicionne un morfismo de grupos $\widehat{\Phi} : S_4 \to \operatorname{Biy}(\widetilde{\mathcal{M}}_4(\mathbb{P}_k^1))$ dado por $\widehat{\Phi}(\sigma)([\mathcal{C}]) = \sigma \cdot [\mathcal{C}]$. Su núcleo es el \textbf{subgrupo de inefectividad} $H(k)$:
+La acción por la izquierda $S_4 \times \widetilde{\mathcal{M}}_4(\mathbb{P}_k^1) \to \widetilde{\mathcal{M}}_4(\mathbb{P}_k^1)$ define un morfismo de grupos $\widehat{\Phi} : S_4 \to \operatorname{Biy}(\widetilde{\mathcal{M}}_4(\mathbb{P}_k^1))$ dado por $\widehat{\Phi}(\sigma)([\mathcal{C}]) = \sigma \cdot [\mathcal{C}]$. Su núcleo es el \textbf{subgrupo de inefectividad} $H(k)$:
 \begin{align*}
 H(k) := \ker \widehat{\Phi} &= \left\{ \sigma \in S_4 \;\middle|\; \widehat{\Phi}(\sigma) = \operatorname{Id}_{\widetilde{\mathcal{M}}_4(\mathbb{P}_k^1)} \right\} \\
 &= \left\{ \sigma \in S_4 \;\middle|\; \sigma \cdot [\mathcal{C}] = [\mathcal{C}], \;\forall \mathcal{C} \in X_4(\mathbb{P}_k^1) \right\} \\
@@ -1919,7 +1919,7 @@ Como todo elemento no trivial de $K_4$ mueve el $4$ y los de $S_3$ fijan el $4$,
 \]
 Explícitamente, dada $\sigma \in S_4$ con $\sigma(4) = j$: si $j = 4$, entonces $\sigma = \operatorname{Id} \cdot \sigma \in K_4 \cdot S_3$; si $j \neq 4$, por transitividad existe un único $\kappa \in K_4$ tal que $\kappa(j) = 4$. Como $\kappa^2 = \operatorname{Id}$, definimos $\varepsilon = \kappa \circ \sigma$, que cumple $\varepsilon(4) = \kappa(\sigma(4)) = \kappa(j) = 4$, luego $\varepsilon \in S_3$ y $\sigma = \kappa \cdot \varepsilon$.
 
-Finalmente, consideremos el producto semidirecto externo $K_4 \rtimes_c S_3$ definicionnido mediante el homomorfismo de conjugación $c : S_3 \to \operatorname{Aut}_{\mathrm{gr}}(K_4)$, $\varepsilon \mapsto c_\varepsilon$ con $c_\varepsilon(\kappa) = \varepsilon \kappa \varepsilon^{-1}$, y operación $(\kappa_1, \varepsilon_1) \cdot (\kappa_2, \varepsilon_2) = (\kappa_1 c_{\varepsilon_1}(\kappa_2), \varepsilon_1 \varepsilon_2)$. La aplicación de multiplicación $m : K_4 \rtimes_c S_3 \to S_4$, $m(\kappa, \varepsilon) = \kappa \cdot \varepsilon$, es biyectiva y es un homomorfismo de grupos:
+Finalmente, consideremos el producto semidirecto externo $K_4 \rtimes_c S_3$ definido mediante el homomorfismo de conjugación $c : S_3 \to \operatorname{Aut}_{\mathrm{gr}}(K_4)$, $\varepsilon \mapsto c_\varepsilon$ con $c_\varepsilon(\kappa) = \varepsilon \kappa \varepsilon^{-1}$, y operación $(\kappa_1, \varepsilon_1) \cdot (\kappa_2, \varepsilon_2) = (\kappa_1 c_{\varepsilon_1}(\kappa_2), \varepsilon_1 \varepsilon_2)$. La aplicación de multiplicación $m : K_4 \rtimes_c S_3 \to S_4$, $m(\kappa, \varepsilon) = \kappa \cdot \varepsilon$, es biyectiva y es un homomorfismo de grupos:
 \[
 m(\kappa_1, \varepsilon_1) \cdot m(\kappa_2, \varepsilon_2) = \kappa_1 \varepsilon_1 \kappa_2 \varepsilon_2 = \kappa_1 (\varepsilon_1 \kappa_2 \varepsilon_1^{-1}) \varepsilon_1 \varepsilon_2 = \kappa_1 c_{\varepsilon_1}(\kappa_2) \varepsilon_1 \varepsilon_2 = m\big((\kappa_1, \varepsilon_1) \cdot (\kappa_2, \varepsilon_2)\big)
 \]
@@ -1928,10 +1928,10 @@ Así, $m$ es un isomorfismo de grupos y la sucesión $1 \to K_4 \to S_4 \xrighta
 
 \section{Razón doble geométrica y fórmula de transferencia}
 
-Sea $\mathbb{P}^1 = \mathbb{P}(V)$ una $k$-recta proyectiva y $\mathbb{P}_k^1 = \mathbb{P}(k^2)$. Un sistema de referencia proyectivo $R = \{P_1, P_2; P_3\}$ en $\mathbb{P}^1$ definicionne una única proyectividad estándar $\varphi_R : \mathbb{P}^1 \to \mathbb{P}_k^1$ dada por $\varphi_R(P) = [P]_R = [x_1, x_2]_{R_s}$ (donde $R_s = \{Q_1 = [1, 0], Q_2 = [0, 1]; Q_3 = [1, 1]\} = \{\infty, 0; 1\}$ es el sistema de referencia estándar de $\mathbb{P}_k^1$). Componiendo con la carta $2$-afín $\mathbb{P}_k^1 \to k \sqcup \{\infty\}$, $[x_1, x_2] \mapsto x_1/x_2$, se recupera la aplicación coordenada $\theta_R$.
+Sea $\mathbb{P}^1 = \mathbb{P}(V)$ una $k$-recta proyectiva y $\mathbb{P}_k^1 = \mathbb{P}(k^2)$. Un sistema de referencia proyectivo $R = \{P_1, P_2; P_3\}$ en $\mathbb{P}^1$ define una única proyectividad estándar $\varphi_R : \mathbb{P}^1 \to \mathbb{P}_k^1$ dada por $\varphi_R(P) = [P]_R = [x_1, x_2]_{R_s}$ (donde $R_s = \{Q_1 = [1, 0], Q_2 = [0, 1]; Q_3 = [1, 1]\} = \{\infty, 0; 1\}$ es el sistema de referencia estándar de $\mathbb{P}_k^1$). Componiendo con la carta $2$-afín $\mathbb{P}_k^1 \to k \sqcup \{\infty\}$, $[x_1, x_2] \mapsto x_1/x_2$, se recupera la aplicación coordenada $\theta_R$.
 
 \begin{obs}
-En general, para cualquier sistema de referencia $R = \{B; U\}$ en $\mathbb{P}(V)$ con $\dim \mathbb{P}(V) = m$, las coordenadas homogéneas definicionnen una proyectividad $\varphi_R : \mathbb{P}(V) \to \mathbb{P}_k^m$, $P \mapsto [P]_R = [x_0, x_1, \dots, x_m]$, y los sistemas de \textbf{coordenadas $i$-afines} ($i \in \{0, 1, \dots, m\}$) vienen dados en el complementario del hiperplano $\{x_i = 0\}$ por:
+En general, para cualquier sistema de referencia $R = \{B; U\}$ en $\mathbb{P}(V)$ con $\dim \mathbb{P}(V) = m$, las coordenadas homogéneas definen una proyectividad $\varphi_R : \mathbb{P}(V) \to \mathbb{P}_k^m$, $P \mapsto [P]_R = [x_0, x_1, \dots, x_m]$, y los sistemas de \textbf{coordenadas $i$-afines} ($i \in \{0, 1, \dots, m\}$) vienen dados en el complementario del hiperplano $\{x_i = 0\}$ por:
 \[
 \begin{array}{rcl}
 \mathbb{P}(V) - \{x_i = 0\} & \longrightarrow & k^m \\
@@ -1941,7 +1941,7 @@ P & \longmapsto & (P)_{i, R} = \left(\dfrac{x_0}{x_i}, \dots, \widehat{\dfrac{x_
 En el caso $m = 1$, la coordenada $\theta_R$ sobre $\mathbb{P}^1 - \{P_2\} \to \mathbb{P}_k^1 - \{0\} \to k$ corresponde a las coordenadas $2$-afines $[x_1, x_2] \mapsto x_1/x_2$ (o inversamente $[x_0, x_1] \mapsto x_0/x_1$).
 \end{obs}
 
-Para toda permutación $\varepsilon \in S_3$, la terna $R_s \cdot \varepsilon = \{Q_{\varepsilon(1)}, Q_{\varepsilon(2)}; Q_{\varepsilon(3)}\}$ es un sistema de referencia en $\mathbb{P}_k^1$, por lo que existe una única proyectividad $\rho(\varepsilon) \in \operatorname{PGL}(2, k)$ que lleva $R_s$ en $R_s \cdot \varepsilon$, es decir, $\rho(\varepsilon)(Q_i) = Q_{\varepsilon(i)}$ para $i = 1, 2, 3$. Esto definicionne un homomorfismo inyectivo $\rho : S_3 \hookrightarrow \operatorname{PGL}(2, k)$ cuya imagen es el subgrupo $\Pi_3 \subset \operatorname{PGL}(2, k)$ de las proyectividades que permutan $\{\infty, 0, 1\}$. Extendiendo a $S_4$ vía $\pi : S_4 \to S_3$, obtenemos el homomorfismo $\psi = \rho \circ \pi : S_4 \to \operatorname{PGL}(2, k)$, $\psi(\sigma) = \psi(\kappa \cdot \varepsilon) = \rho(\varepsilon)$.
+Para toda permutación $\varepsilon \in S_3$, la terna $R_s \cdot \varepsilon = \{Q_{\varepsilon(1)}, Q_{\varepsilon(2)}; Q_{\varepsilon(3)}\}$ es un sistema de referencia en $\mathbb{P}_k^1$, por lo que existe una única proyectividad $\rho(\varepsilon) \in \operatorname{PGL}(2, k)$ que lleva $R_s$ en $R_s \cdot \varepsilon$, es decir, $\rho(\varepsilon)(Q_i) = Q_{\varepsilon(i)}$ para $i = 1, 2, 3$. Esto define un homomorfismo inyectivo $\rho : S_3 \hookrightarrow \operatorname{PGL}(2, k)$ cuya imagen es el subgrupo $\Pi_3 \subset \operatorname{PGL}(2, k)$ de las proyectividades que permutan $\{\infty, 0, 1\}$. Extendiendo a $S_4$ vía $\pi : S_4 \to S_3$, obtenemos el homomorfismo $\psi = \rho \circ \pi : S_4 \to \operatorname{PGL}(2, k)$, $\psi(\sigma) = \psi(\kappa \cdot \varepsilon) = \rho(\varepsilon)$.
 
 \begin{defi}[Versión geométrica de la razón doble]
 Sea $R_s = \{Q_1 = \infty, Q_2 = 0; Q_3 = 1\}$ el sistema de referencia estándar de $\mathbb{P}_k^1$. Dada una cuaterna $\mathcal{C} = (P_1, P_2, P_3, P_4) \in X_4(\mathbb{P}^1)$ de puntos distintos de $\mathbb{P}^1$, sea $\chi_{P_1, P_2, P_3} : \mathbb{P}^1 \to \mathbb{P}_k^1$ la única proyectividad que transforma el sistema de referencia $R = \{P_1, P_2; P_3\}$ en $R_s$ (es decir, $\chi_{P_1, P_2, P_3}(P_i) = Q_i$ para $i = 1, 2, 3$). Se llama \textbf{razón doble geométrica} de la cuaterna $\mathcal{C}$ al punto:
@@ -2038,7 +2038,7 @@ X_4(\mathbb{P}^1) \arrow[r, "\Psi_\sigma"] \arrow[d, "r"'] & X_4(\mathbb{P}^1) \
 \mathcal{D}(k) \arrow[r, dashed, "f_\sigma"'] & \mathcal{D}(k)
 \end{tikzcd}
 \]
-donde $\Psi_\sigma(\mathcal{C}) = \mathcal{C} \cdot \sigma$. Además, la correspondencia $\overline{\Psi} : \mathcal{D}(k) \times S_4 \to \mathcal{D}(k)$ dada por $\overline{\Psi}(\lambda, \sigma) = \lambda \cdot \sigma := f_\sigma(\lambda)$ definicionne una acción por la derecha de $S_4$ sobre $\mathcal{D}(k)$.
+donde $\Psi_\sigma(\mathcal{C}) = \mathcal{C} \cdot \sigma$. Además, la correspondencia $\overline{\Psi} : \mathcal{D}(k) \times S_4 \to \mathcal{D}(k)$ dada por $\overline{\Psi}(\lambda, \sigma) = \lambda \cdot \sigma := f_\sigma(\lambda)$ define una acción por la derecha de $S_4$ sobre $\mathcal{D}(k)$.
 \end{lem}
 
 \begin{dem}
@@ -2300,7 +2300,7 @@ Se dice que dos homografías $\tau_1, \tau_2 \in \operatorname{PGL}(\mathbb{P}^1
 \[
 \tau_2 = \varphi \circ \tau_1 \circ \varphi^{-1}
 \]
-Esto definicionne la acción por la izquierda de conjugación:
+Esto define la acción por la izquierda de conjugación:
 \[
 \begin{array}{rcl}
 c : \operatorname{PGL}(\mathbb{P}^1) \times \operatorname{PGL}(\mathbb{P}^1) & \longrightarrow & \operatorname{PGL}(\mathbb{P}^1) \\
@@ -2314,7 +2314,7 @@ Sea $\tau = [T] \in \operatorname{PGL}(\mathbb{P}^1)$ con $T \in \operatorname{A
 \[
 p_c^{\rho T}(x) = x^2 - \operatorname{Tr}(\rho T) x + \det(\rho T) = x^2 - \rho \operatorname{Tr}(T) x + \rho^2 \det(T)
 \]
-Por tanto, podemos definir un invariante bien definicionnido sobre $\operatorname{PGL}(\mathbb{P}^1)$:
+Por tanto, podemos definir un invariante bien definido sobre $\operatorname{PGL}(\mathbb{P}^1)$:
 \[
 \mathcal{I}(\tau) := \frac{(\operatorname{Tr}(T))^2}{\det(T)} \in k
 \]
@@ -2365,7 +2365,7 @@ Sea $\tau \in \operatorname{PGL}(\mathbb{P}^1)$ una homografía distinta de la i
 \end{teo}
 
 \begin{dem}
-Como $\tau \neq \operatorname{Id}_{\mathbb{P}^1}$, el endomorfismo $T$ no es un múltiplo escalar de la identidad, luego existe algún vector $v \in V - \{0\}$ que no es vector propio de $T$. Así, $B = \{v, T(v)\}$ es una base de $V$, que definicionne un sistema de referencia proyectivo $R = \{[v], [T(v)]; [v + T(v)]\}$ en $\mathbb{P}^1$.
+Como $\tau \neq \operatorname{Id}_{\mathbb{P}^1}$, el endomorfismo $T$ no es un múltiplo escalar de la identidad, luego existe algún vector $v \in V - \{0\}$ que no es vector propio de $T$. Así, $B = \{v, T(v)\}$ es una base de $V$, que define un sistema de referencia proyectivo $R = \{[v], [T(v)]; [v + T(v)]\}$ en $\mathbb{P}^1$.
 \begin{enumerate}
     \item Si $\mathcal{I}(\tau) \neq 0$, entonces $\operatorname{Tr}(T) \neq 0$. Escogemos el representante $T$ escalado de modo que $\operatorname{Tr}(T) = 1$ (basta sustituir $T$ por $(\operatorname{Tr}(T))^{-1} T$). Entonces $\mathcal{I} = \frac{1^2}{\det(T)} \implies \det(T) = \mathcal{I}^{-1}$, y el polinomio característico es $p_c^T(x) = x^2 - x + \mathcal{I}^{-1}$. Por Cayley-Hamilton:
     \[
@@ -2747,7 +2747,7 @@ R_Z := \left\{ S \in \operatorname{Sub}(\mathbb{P}) \;\middle|\; Z \subset S \;\
 \]
 \end{defi}
 
-Sea $X \in \operatorname{Sub}(\mathbb{P})$ una subvariedad suplementaria a $Z$ (es decir, $X + Z = \mathbb{P}$ y $X \cap Z = \emptyset$, luego $\dim \mathbb{P} = \dim X + \dim Z + 1$). Se definicionnen las operaciones geométricas de \textbf{cortar} ($c_{R_Z, X}$) y \textbf{unir} ($u_{X, Z}$):
+Sea $X \in \operatorname{Sub}(\mathbb{P})$ una subvariedad suplementaria a $Z$ (es decir, $X + Z = \mathbb{P}$ y $X \cap Z = \emptyset$, luego $\dim \mathbb{P} = \dim X + \dim Z + 1$). Se definen las operaciones geométricas de \textbf{cortar} ($c_{R_Z, X}$) y \textbf{unir} ($u_{X, Z}$):
 \[
 \begin{array}{rcl}
 c_{R_Z, X} : R_Z & \longrightarrow & X \\
@@ -3508,7 +3508,7 @@ Como $X, Y \not\subset H$, ambos hiperplanos $H \cap X$ (en $X$) y $H \cap Y$ (e
 \section{Razón simple, segmentos y punto medio}
 
 \begin{defi}[Razón simple]
-Sea $\mathbb{P}\mathbb{A} = (\mathbb{P}(V), H)$. La \textbf{razón simple} de tres puntos propios alineados distintos $A, B, C \in \mathbb{A}$ se definicionne mediante la razón doble con el punto del infinito de la recta $A + B$:
+Sea $\mathbb{P}\mathbb{A} = (\mathbb{P}(V), H)$. La \textbf{razón simple} de tres puntos propios alineados distintos $A, B, C \in \mathbb{A}$ se define mediante la razón doble con el punto del infinito de la recta $A + B$:
 \[
 (A, B, C) := \big(A, B;\; C,\; (A + B) \cap H\big)
 \]
@@ -3851,7 +3851,7 @@ donde $(\theta \otimes u)(v) := \theta(v) u$. En efecto, si $h \in \ker \theta$,
 \[
 (T - \operatorname{Id}_V)(v) = \frac{\theta(v)}{\theta(v_0)} (T - \operatorname{Id}_V)(v_0) = \theta(v) u
 \]
-Recíprocamente, para cualquier forma no nula $\theta \in V^*$ y cualquier vector $u \in V - \{0\}$, $T = \operatorname{Id}_V + \theta \otimes u$ definicionne una homología de eje $H = \mathbb{P}(\ker \theta)$ (siempre que $\det(T) \neq 0$, es decir, $1 + \theta(u) \neq 0$).
+Recíprocamente, para cualquier forma no nula $\theta \in V^*$ y cualquier vector $u \in V - \{0\}$, $T = \operatorname{Id}_V + \theta \otimes u$ define una homología de eje $H = \mathbb{P}(\ker \theta)$ (siempre que $\det(T) \neq 0$, es decir, $1 + \theta(u) \neq 0$).
 
 En una base $B = \{v_0, v_1, \dots, v_m\}$ adaptada a $H = \langle v_1, \dots, v_m \rangle$ con $\theta(v_0) = 1$ y $\theta(v_i) = 0$ ($i \geq 1$), escribiendo $u = a_0 v_0 + a_1 v_1 + \dots + a_m v_m$:
 \begin{itemize}
@@ -4086,7 +4086,7 @@ Hallar la homología $\varphi : \mathbb{P}_{\mathbb{R}}^2 \to \mathbb{P}_{\mathb
 \end{ejer}
 
 \begin{sol}
-La forma lineal que definicionne el eje es $\theta = \omega_0 + 2\omega_1 + 2\omega_2$, y el vector del vértice es $u = (2, 0, -1)$. Observamos que $\theta(u) = 1(2) + 2(0) + 2(-1) = 0$, por lo que se trata de una homología especial ($\mu(\varphi) = 1$). Su representante tensorial normalizado tiene la forma:
+La forma lineal que define el eje es $\theta = \omega_0 + 2\omega_1 + 2\omega_2$, y el vector del vértice es $u = (2, 0, -1)$. Observamos que $\theta(u) = 1(2) + 2(0) + 2(-1) = 0$, por lo que se trata de una homología especial ($\mu(\varphi) = 1$). Su representante tensorial normalizado tiene la forma:
 \[
 T = \operatorname{Id}_{\mathbb{R}^3} + \lambda \, \theta \otimes u \qquad (\lambda \in \mathbb{R}^*)
 \]
@@ -4575,14 +4575,14 @@ y como $\varphi_\theta(P_i) = \varphi_\theta(Q_i) + (1, 1)$, se concluye que es 
     \end{ejer}
 \begin{dem}
     Lo m\'as c\'omodo es trabajar en $(\mathbb{P}_{\mathbb{C}}^2)^*$, donde cada recta es un punto
-\[ r_1^* = (7, 3, 4), \quad r_2^* = (8, 5, 3), \quad r_3^* = (4, -3, -7) \quad r_4^* = (1, 1, 1)
+\[ r_1^* = (7, 3, 4), \quad r_2^* = (8, 5, 3), \quad r_3^* = (4, -3, 7) \quad r_4^* = (1, 1, 1)
 \]
 las ponemos en una matriz y comprobamos su rango. Por Gauss,
 \[
 \begin{pmatrix}
 7 & 3 & 4 \\
 8 & 5 & 3 \\
-4 & -3 & -7 \\
+4 & -3 & 7 \\
 1 & 1 & 1
 \end{pmatrix}
 \sim
@@ -4607,7 +4607,7 @@ las ponemos en una matriz y comprobamos su rango. Por Gauss,
 0 & 0 & 33
 \end{pmatrix}
 \]
-donde $3(4, 3) - 4(3, 5) = (0, -11)$ y $7(4, 3) - 4(7, -3) = (0, 21 + 12) = (0, 33)$). As\'i, el rango es 3. Como los tres primeros puntos est\'an alineados, sabemos as\'i que las tres primeras rectas son concurrentes.
+donde $3(4, 3) - 4(3, 5) = (0, -11)$ y $7(4, 3) - 4(7, -3) = (0, 21 + 12) = (0, 33)$. As\'i, el rango es 3. Como los tres primeros puntos est\'an alineados, sabemos as\'i que esas tres rectas son concurrentes.
 
 Se consideran los sistemas de referencia 
 $$\mathcal{R}^{\circ} = \{r_1^{\circ}, r_2^{\circ}, r_3^{\circ}; r_1^{\circ}+r_2^{\circ}\} \qquad \mathcal{R}^* = \{r_1^{\circ}, r_2^{\circ}, r_4^{\circ}; U^*\}$$
@@ -4818,12 +4818,16 @@ Se denomina \textbf{vértice de la hipércuadrica} $\mathcal{C}$ a $\mathcal V_{
 
 \begin{defi}
 $\mathcal{C}$ es \textbf{irreducible} si $\mathcal V_{\mathcal{C}} = \emptyset$.
+
+Se define el morfismo de polarizaci\'on de la cu\'adrica
 \[
 \begin{aligned}
 p_{\mathcal{C}} : \mathbb{P}(V) &\dashrightarrow \mathbb{P}(V^*) \\
 P &\longmapsto p_{\mathcal{C}}(P)
 \end{aligned}
 \]
+y es la proyectivizaci\'on del morfismo de polarizaci\'on de la m\'etrica $g$, es decir, $p_{\mc C} = \bb P(p_g)$. 
+
 Como $p_{\mathcal{C}}(P) \in \mathbb{P}(V^*)$ es un punto, se identifica con un hiperplano de $\mathbb{P}(V)$.
 Se llama \textbf{polar} de una subvariedad $X = \mathbb{P}(W)$ respecto a $\mathcal{C}$:
 \[
@@ -5434,7 +5438,7 @@ Si llamamos $H_{P,Q} = \{\mc C \in \mc C (\bb P(V)) : \Phi_{P,Q} (\mc C) = 0\}$,
 \begin{defi}
     Sea $\mc C \in \mc C (\bb P(V))$ una hipercu\'adrica, se dice que una \textbf{recta} $r \subset \bb P(V)$ es \textbf{tangente} al locus racional $\mc L(\mc C)$ si 
     $$r\cap r^{\perp_{\mc C}} \neq \emptyset$$
-    y se dice que $r\cap r^{\perp_{\mc C}}$ es el lugar de tangecia de $r$ a $\mc L(\mc C)$. 
+    y se dice que $r\cap r^{\perp_{\mc C}}$ es el lugar de tangencia de $r$ a $\mc L(\mc C)$. 
 \end{defi}
 \begin{obs}
     En particular, si $r\subset \mc L(\mc C)$ (i.e. $r\cap r^{\perp_{\mc C}} = r$) entonces $r$ es tangente a $\mc L(\mc C)$. 
@@ -5947,8 +5951,12 @@ por tanto la cu\'adrica dual va a ser una cu\'adrica definida en $\mc V(\mc C)^{
     Si $\mc C=[g]$ es una cu\'adrica con \underline{v\'ertice no vac\'io} $\mc V(\mc C)$, entonces su \textbf{cu\'adrica dual} es $\mc C^{\vee} = [(\overline{g})^{\vee}]$ de $\mc V(\mc C)^{\circ} \subset \bb P(V^*)$.
 \end{defi}
 \begin{obs}
-    Dada una c\'onica no degenerada $\mc C \equiv a^2 x_o^2- b^2 x_1^2-c^2 x_2^2=0$ en $\bb P^2_{\kk}$. Se tiene el sistema de referencia est\'andar $\mc R_S = \{P_o, P_1, P_2;U\}$ con $B_s = \{v_o,v_1,v_2\}$ que determina un sistema de referencia dual por la base dual $B^* = \{\omega_o, \omega_1, \omega_2\}$, entonces $\mc R_S^* = \{ \xi_o = [\omega_o], \xi_1 = [\omega_1], \xi_2 = [\omega_2]; U^* = [\omega_o + \omega_1 + \omega_2]\}$. Como la matriz inversa de $g$ es $\operatorname{diag}(1/a^2, -1/b^2, -1/c^2)$,  $\mc C^{\vee} \equiv \frac{1}{a^2} y_o^2- \frac{1}{b^2} y_1^2- \frac{1}{c^2} y_2^2=0$.
+    La m\'etrica inducida en el dual por $g$ tiene por matriz la inversa de la matriz de $g$, i.e. $(g^\vee)_{B^*} = (g_B)^{-1}$
 \end{obs}
+\begin{ejem}
+    Dada una c\'onica no degenerada $\mc C \equiv a^2 x_o^2- b^2 x_1^2-c^2 x_2^2=0$ en $\bb P^2_{\kk}$. Se tiene el sistema de referencia est\'andar $\mc R_S = \{P_o, P_1, P_2;U\}$ con $B_s = \{v_o,v_1,v_2\}$ que determina un sistema de referencia dual por la base dual $B^* = \{\omega_o, \omega_1, \omega_2\}$, entonces $\mc R_S^* = \{ \xi_o = [\omega_o], \xi_1 = [\omega_1], \xi_2 = [\omega_2]; U^* = [\omega_o + \omega_1 + \omega_2]\}$. Como la matriz inversa de $g$ es $\operatorname{diag}(1/a^2, -1/b^2, -1/c^2)$,  $\mc C^{\vee} \equiv \frac{1}{a^2} y_o^2- \frac{1}{b^2} y_1^2- \frac{1}{c^2} y_2^2=0$.
+\end{ejem}
+\section{Cono tangente}
 \begin{ejer}
     Determinar todas las rectas de $R_P$ que son tangentes a $\mc L(\mc C)$ si $P\nin \mc L(\mc C)$. Esto es lo que se suele llamar el cono tangente. 
     \begin{center}
@@ -6037,10 +6045,6 @@ El punto de tangencia $T = [v_o + t_o v]$ satisface:
 \]
 Por tanto, $T \in P^{\perp_{\mc C}} \cap \mc L(\mc C)$. En conclusión, las rectas tangentes de $R_P$ son exactamente $r_1 = P + T_1$ y $r_2 = P + T_2$, donde $\{T_1, T_2\} = P^{\perp_{\mc C}} \cap \mc L(\mc C)$ son los puntos de intersección de la polar de $P$ con la cónica.
 \end{dem}
-
-\begin{obs}
-    La m\'etrica inducida en el dual por $g$ tiene por matriz la inversa de la matriz de $g$, i.e. $(g^\vee)_{B^*} = (g_B)^{-1}$
-\end{obs}
 
 
 % 09/12/2026 Arreglar {red}
@@ -6257,13 +6261,13 @@ que en coordenadas afines ($x_0 = 1$, $y_i = x_i/x_0$) pasa a ser $g_{00} + 2\su
     Sobre $\bb R$ tenemos $(r,i,\sigma)$ y clasificadas salvo cuasi-isometr\'ias $(r,i)$. 
 \end{obs}\section{Clasificaci\'on de cu\'adricas afines}
 
-Sea $\bb P \bb A = (\bb P(V), H)$ una configuraci\'on proyectivo-af\'in sobre $\kk = \bb R$ o $\bb C$, con $H = \bb P(\mathscr{H})$ ($\mathscr{H} \subset V$ hiperplano vectorial), y sean $\mc C, \mc C_1, \mc C_2 \in \mc C(\bb P(V))$ cu\'adricas afines (tales que $\mc C|_H$ existe, es decir, $g|_{\mathscr{H}} \neq 0$).
+Sea $\bb P \bb A = (\bb P(V), H)$ una configuraci\'on proyectivo-af\'in sobre $\kk = \bb R$ o $\bb C$, con $H = \bb P(\mathcal{H})$ ($\mathcal{H} \subset V$ hiperplano vectorial), y sean $\mc C, \mc C_1, \mc C_2 \in \mc C(\bb P(V))$ cu\'adricas afines (tales que $\mc C|_H$ existe, es decir, $g|_{\mathcal{H}} \neq 0$).
 
 $\mc C_1 = [g_1]$ y $\mc C_2 = [g_2]$ son \emph{af\'inmente equivalentes} ($\mc C_1 \sim_A \mc C_2$) si existe $\varphi \in GA(\bb P\bb A) = \{\varphi \in P\operatorname{Aut}_{\kk}(V) : \varphi(H)=H\}$ tal que $\mc C_2 = \varphi \cdot \mc C_1$. Equivalentemente:
 \[
-    \mc C_1 \sim_A \mc C_2 \iff \exists\, T \in \operatorname{Aut}_{\kk}(V; \mathscr{H}),\; \lambda \in \kk^* \text{ tales que } T^* g_2 = \lambda \cdot g_1,
+    \mc C_1 \sim_A \mc C_2 \iff \exists\, T \in \operatorname{Aut}_{\kk}(V; \mathcal{H}),\; \lambda \in \kk^* \text{ tales que } T^* g_2 = \lambda \cdot g_1,
 \]
-es decir, $T(\mathscr{H}) = \mathscr{H}$ y $T : (V, \lambda g_1) \xrightarrow{\sim} (V, g_2)$ es una isometr\'ia.
+es decir, $T(\mathcal{H}) = \mathcal{H}$ y $T : (V, \lambda g_1) \xrightarrow{\sim} (V, g_2)$ es una isometr\'ia.
 
 \begin{teo}
     $\mc C_1 \sim_A \mc C_2 \iff \mc C_1 \sim \mc C_2 \text{ y } \mc C_1|_H \sim \mc C_2|_H$.
@@ -6271,9 +6275,9 @@ es decir, $T(\mathscr{H}) = \mathscr{H}$ y $T : (V, \lambda g_1) \xrightarrow{\s
 
 \begin{dem}
     \begin{enumerate}
-        \item[$\Rightarrow)$] Si $T : (V, \lambda g_1) \xrightarrow{\sim} (V, g_2)$ es una isometr\'ia con $T(\mathscr{H}) = \mathscr{H}$, en particular $\mc C_1 \sim \mc C_2$, y restringiendo al hiperplano se obtiene la isometr\'ia
+        \item[$\Rightarrow)$] Si $T : (V, \lambda g_1) \xrightarrow{\sim} (V, g_2)$ es una isometr\'ia con $T(\mathcal{H}) = \mathcal{H}$, en particular $\mc C_1 \sim \mc C_2$, y restringiendo al hiperplano se obtiene la isometr\'ia
         \[
-            T|_{\mathscr{H}} : (\mathscr{H}, \lambda g_1|_{\mathscr{H}}) \xrightarrow{\sim} (\mathscr{H}, g_2|_{\mathscr{H}}),
+            T|_{\mathcal{H}} : (\mathcal{H}, \lambda g_1|_{\mathcal{H}}) \xrightarrow{\sim} (\mathcal{H}, g_2|_{\mathcal{H}}),
         \]
         luego $\mc C_1|_H \sim \mc C_2|_H$.
 
@@ -6282,44 +6286,44 @@ es decir, $T(\mathscr{H}) = \mathscr{H}$ y $T : (V, \lambda g_1) \xrightarrow{\s
             \mc C_1 \sim \mc C_2 \iff \exists\, \nu \in \kk^*,\; S : (V, \nu g_1) \xrightarrow{\sim} (V, g_2),
         \]
         \[
-            \mc C_1|_H \sim \mc C_2|_H \iff \exists\, \rho \in \kk^*,\; \sigma : (\mathscr{H}, \rho g_1|_{\mathscr{H}}) \xrightarrow{\sim} (\mathscr{H}, g_2|_{\mathscr{H}}).
+            \mc C_1|_H \sim \mc C_2|_H \iff \exists\, \rho \in \kk^*,\; \sigma : (\mathcal{H}, \rho g_1|_{\mathcal{H}}) \xrightarrow{\sim} (\mathcal{H}, g_2|_{\mathcal{H}}).
         \]
-        Es un problema de coherencia: tenemos que construir una cuasi-isometr\'ia global $T : (V, \lambda g_1) \xrightarrow{\sim} (V, g_2)$ que verifique $T(\mathscr{H}) = \mathscr{H}$.
+        Es un problema de coherencia: tenemos que construir una cuasi-isometr\'ia global $T : (V, \lambda g_1) \xrightarrow{\sim} (V, g_2)$ que verifique $T(\mathcal{H}) = \mathcal{H}$.
 
-        Asumiendo la proposici\'on siguiente, sea $\mathscr{H}' \coloneqq S^{-1}(\mathscr{H}) \subset V$. Como $S^{-1} : (V, \frac{1}{\nu} g_2) \xrightarrow{\sim} (V, g_1)$ es isometr\'ia, restringiendo a $\mathscr{H}$ tenemos
+        Asumiendo la proposici\'on siguiente, sea $\mathcal{H}' \coloneqq S^{-1}(\mathcal{H}) \subset V$. Como $S^{-1} : (V, \frac{1}{\nu} g_2) \xrightarrow{\sim} (V, g_1)$ es isometr\'ia, restringiendo a $\mathcal{H}$ tenemos
         \[
-            S^{-1}|_{\mathscr{H}} : \Big(\mathscr{H}, \frac{1}{\nu} g_2|_{\mathscr{H}}\Big) \xrightarrow{\sim} (\mathscr{H}', g_1|_{\mathscr{H}'}).
+            S^{-1}|_{\mathcal{H}} : \Big(\mathcal{H}, \frac{1}{\nu} g_2|_{\mathcal{H}}\Big) \xrightarrow{\sim} (\mathcal{H}', g_1|_{\mathcal{H}'}).
         \]
-        Componiendo con $\sigma : (\mathscr{H}, \frac{\rho}{\nu} g_1|_{\mathscr{H}}) \xrightarrow{\sim} (\mathscr{H}, \frac{1}{\nu} g_2|_{\mathscr{H}})$, nos construimos la isometr\'ia
+        Componiendo con $\sigma : (\mathcal{H}, \frac{\rho}{\nu} g_1|_{\mathcal{H}}) \xrightarrow{\sim} (\mathcal{H}, \frac{1}{\nu} g_2|_{\mathcal{H}})$, nos construimos la isometr\'ia
         \[
-            \tau \coloneqq S^{-1}|_{\mathscr{H}} \circ \sigma : \Big(\mathscr{H}, \frac{\rho}{\nu} g_1|_{\mathscr{H}}\Big) \xrightarrow{\;\sigma\;} \Big(\mathscr{H}, \frac{1}{\nu} g_2|_{\mathscr{H}}\Big) \xrightarrow{\;S^{-1}|_{\mathscr{H}}\;} (\mathscr{H}' = S^{-1}(\mathscr{H}), g_1|_{\mathscr{H}'}).
+            \tau \coloneqq S^{-1}|_{\mathcal{H}} \circ \sigma : \Big(\mathcal{H}, \frac{\rho}{\nu} g_1|_{\mathcal{H}}\Big) \xrightarrow{\;\sigma\;} \Big(\mathcal{H}, \frac{1}{\nu} g_2|_{\mathcal{H}}\Big) \xrightarrow{\;S^{-1}|_{\mathcal{H}}\;} (\mathcal{H}' = S^{-1}(\mathcal{H}), g_1|_{\mathcal{H}'}).
         \]
-        Entonces, por la proposici\'on siguiente aplicada a $(V, g_1)$ con $\lambda = \frac{\rho}{\nu}$, existen $\mu \in \kk^*$ y una isometr\'ia $f : (V, \mu g_1) \xrightarrow{\sim} (V, g_1)$ tal que $f(\mathscr{H}) = \mathscr{H}'$. Definiendo $T \coloneqq S \circ f$, se tiene la composici\'on de isometr\'ias
+        Entonces, por la proposici\'on siguiente aplicada a $(V, g_1)$ con $\lambda = \frac{\rho}{\nu}$, existen $\mu \in \kk^*$ y una isometr\'ia $f : (V, \mu g_1) \xrightarrow{\sim} (V, g_1)$ tal que $f(\mathcal{H}) = \mathcal{H}'$. Definiendo $T \coloneqq S \circ f$, se tiene la composici\'on de isometr\'ias
         \[
             T = S \circ f : (V, \mu \nu g_1) \xrightarrow{\;f\;} (V, \nu g_1) \xrightarrow{\;S\;} (V, g_2),
         \]
-        y adem\'as $T(\mathscr{H}) = S(f(\mathscr{H})) = S(\mathscr{H}') = S(S^{-1}(\mathscr{H})) = \mathscr{H}$. Por tanto, $\mc C_1 \sim_A \mc C_2$.
+        y adem\'as $T(\mathcal{H}) = S(f(\mathcal{H})) = S(\mathcal{H}') = S(S^{-1}(\mathcal{H})) = \mathcal{H}$. Por tanto, $\mc C_1 \sim_A \mc C_2$.
     \end{enumerate}
 \end{dem}
 
 \begin{prop}
-    Sea $(V, g)$ una geometr\'ia finito dimensional sobre $\kk = \bb R$ o $\bb C$, sean $\mathscr{H}, \mathscr{H}'$ dos hiperplanos de $V$, $\lambda \in \kk^*$ y una isometr\'ia $\tau : (\mathscr{H}, \lambda g|_{\mathscr{H}}) \xrightarrow{\sim} (\mathscr{H}', g|_{\mathscr{H}'})$. Entonces existen $\mu \in \kk^*$ y una isometr\'ia
+    Sea $(V, g)$ una geometr\'ia finito dimensional sobre $\kk = \bb R$ o $\bb C$, sean $\mathcal{H}, \mathcal{H}'$ dos hiperplanos de $V$, $\lambda \in \kk^*$ y una isometr\'ia $\tau : (\mathcal{H}, \lambda g|_{\mathcal{H}}) \xrightarrow{\sim} (\mathcal{H}', g|_{\mathcal{H}'})$. Entonces existen $\mu \in \kk^*$ y una isometr\'ia
     \[
         f : (V, \mu g) \xrightarrow{\sim} (V, g)
     \]
-    tal que $f(\mathscr{H}) = \mathscr{H}'$.
+    tal que $f(\mathcal{H}) = \mathcal{H}'$.
 \end{prop}
 
 \begin{dem}
-    Al existir $\tau$, las restricciones $g|_{\mathscr{H}}$ y $g|_{\mathscr{H}'}$ tienen el mismo rango (ambas son no degeneradas o ambas degeneradas). Se consideran tres casos:
+    Al existir $\tau$, las restricciones $g|_{\mathcal{H}}$ y $g|_{\mathcal{H}'}$ tienen el mismo rango (ambas son no degeneradas o ambas degeneradas). Se consideran tres casos:
     \begin{itemize}
-        \item \textbf{Caso 1:} $g$ no degenerada y $g|_{\mathscr{H}}$ (luego $g|_{\mathscr{H}'}$) no degenerada.
-        \item \textbf{Caso 2:} $g$ no degenerada y $g|_{\mathscr{H}}$ (luego $g|_{\mathscr{H}'}$) degenerada.
+        \item \textbf{Caso 1:} $g$ no degenerada y $g|_{\mathcal{H}}$ (luego $g|_{\mathcal{H}'}$) no degenerada.
+        \item \textbf{Caso 2:} $g$ no degenerada y $g|_{\mathcal{H}}$ (luego $g|_{\mathcal{H}'}$) degenerada.
         \item \textbf{Caso 3:} $g$ degenerada.
     \end{itemize}
 
     \medskip
-    \noindent\textbf{Caso 1.} Como $g|_{\mathscr{H}}$ es no degenerada, se tiene $V = \mathscr{H}^\perp \perp \mathscr{H}$ con $\dim \mathscr{H}^\perp = 1$. Existe una base $g$-ortogonal $\{v_1, \ldots, v_m\}$ de $\mathscr{H}$ con $g(v_i, v_i) = a_i \in \kk^*$ que completamos con un generador $v_0 \in \mathscr{H}^\perp$ ($g(v_0, v_0) = a_0 \in \kk^*$) a una base $B = \{v_0, v_1, \ldots, v_m\}$ de $V$ $g$-ortogonal. An\'alogamente, tomando $v'_i \coloneqq \tau(v_i)$ ($i = 1, \ldots, m$), el conjunto $\{v'_1, \ldots, v'_m\}$ es una base $g$-ortogonal de $\mathscr{H}'$ con $g(v'_i, v'_i) = \lambda a_i$, que completamos con un generador $v'_0 \in (\mathscr{H}')^\perp$ ($g(v'_0, v'_0) = a'_0 \in \kk^*$) a una base $g$-ortogonal $B' = \{v'_0, v'_1, \ldots, v'_m\}$ de $V$, de forma que
+    \noindent\textbf{Caso 1.} Como $g|_{\mathcal{H}}$ es no degenerada, se tiene $V = \mathcal{H}^\perp \perp \mathcal{H}$ con $\dim \mathcal{H}^\perp = 1$. Existe una base $g$-ortogonal $\{v_1, \ldots, v_m\}$ de $\mathcal{H}$ con $g(v_i, v_i) = a_i \in \kk^*$ que completamos con un generador $v_0 \in \mathcal{H}^\perp$ ($g(v_0, v_0) = a_0 \in \kk^*$) a una base $B = \{v_0, v_1, \ldots, v_m\}$ de $V$ $g$-ortogonal. An\'alogamente, tomando $v'_i \coloneqq \tau(v_i)$ ($i = 1, \ldots, m$), el conjunto $\{v'_1, \ldots, v'_m\}$ es una base $g$-ortogonal de $\mathcal{H}'$ con $g(v'_i, v'_i) = \lambda a_i$, que completamos con un generador $v'_0 \in (\mathcal{H}')^\perp$ ($g(v'_0, v'_0) = a'_0 \in \kk^*$) a una base $g$-ortogonal $B' = \{v'_0, v'_1, \ldots, v'_m\}$ de $V$, de forma que
     \[
         g_B = \begin{pmatrix}
             a_0 & & & \\
@@ -6336,32 +6340,32 @@ es decir, $T(\mathscr{H}) = \mathscr{H}$ y $T : (V, \lambda g_1) \xrightarrow{\s
         \end{pmatrix}.
     \]
     \begin{itemize}
-        \item Si $\kk = \bb C$: todo escalar no nulo tiene ra\'iz cuadrada. Tomando $\mu = 1$ y definiendo $f(v_0) = \sqrt{\frac{a_0}{a'_0}}\, v'_0$ y $f(v_i) = \frac{1}{\sqrt{\lambda}}\, v'_i$ ($i = 1, \ldots, m$), se verifica $g(f(v_j), f(v_j)) = a_j$ para todo $j = 0, \ldots, m$ (conservando la ortogonalidad), luego $f : (V, g) \xrightarrow{\sim} (V, g)$ es isometr\'ia y $f(\mathscr{H}) = \mathscr{H}'$.
+        \item Si $\kk = \bb C$: todo escalar no nulo tiene ra\'iz cuadrada. Tomando $\mu = 1$ y definiendo $f(v_0) = \sqrt{\frac{a_0}{a'_0}}\, v'_0$ y $f(v_i) = \frac{1}{\sqrt{\lambda}}\, v'_i$ ($i = 1, \ldots, m$), se verifica $g(f(v_j), f(v_j)) = a_j$ para todo $j = 0, \ldots, m$ (conservando la ortogonalidad), luego $f : (V, g) \xrightarrow{\sim} (V, g)$ es isometr\'ia y $f(\mathcal{H}) = \mathcal{H}'$.
 
-        \item Si $\kk = \bb R$ y $\lambda > 0$: los signos de $(\lambda a_1, \ldots, \lambda a_m)$ coinciden con los de $(a_1, \ldots, a_m)$. Por la Ley de Inercia de Sylvester aplicada a $g_B$ y $g_{B'}$, necesariamente $\operatorname{sgn}(a'_0) = \operatorname{sgn}(a_0)$, luego $\frac{a_0}{a'_0} > 0$. La misma f\'ormula del caso complejo est\'a bien definida sobre $\bb R$ y da $f : (V, g) \xrightarrow{\sim} (V, g)$ ($\mu = 1$) con $f(\mathscr{H}) = \mathscr{H}'$.
+        \item Si $\kk = \bb R$ y $\lambda > 0$: los signos de $(\lambda a_1, \ldots, \lambda a_m)$ coinciden con los de $(a_1, \ldots, a_m)$. Por la Ley de Inercia de Sylvester aplicada a $g_B$ y $g_{B'}$, necesariamente $\operatorname{sgn}(a'_0) = \operatorname{sgn}(a_0)$, luego $\frac{a_0}{a'_0} > 0$. La misma f\'ormula del caso complejo est\'a bien definida sobre $\bb R$ y da $f : (V, g) \xrightarrow{\sim} (V, g)$ ($\mu = 1$) con $f(\mathcal{H}) = \mathcal{H}'$.
 
-        \item Si $\kk = \bb R$ y $\lambda < 0$: sea $(p_{\mathscr{H}}, q_{\mathscr{H}})$ la signatura de $g|_{\mathscr{H}}$; entonces $g|_{\mathscr{H}'}$ tiene signatura $(q_{\mathscr{H}}, p_{\mathscr{H}})$.
+        \item Si $\kk = \bb R$ y $\lambda < 0$: sea $(p_{\mathcal{H}}, q_{\mathcal{H}})$ la signatura de $g|_{\mathcal{H}}$; entonces $g|_{\mathcal{H}'}$ tiene signatura $(q_{\mathcal{H}}, p_{\mathcal{H}})$.
         \begin{itemize}
-            \item Si $\operatorname{sgn}(a'_0) = -\operatorname{sgn}(a_0)$, entonces $\frac{\lambda a_0}{a'_0} > 0$. Tomando $\mu = \lambda$ y definiendo $f(v_0) = \sqrt{\frac{\lambda a_0}{a'_0}}\, v'_0$, $f(v_i) = v'_i$ ($i = 1, \ldots, m$), se cumple $g(f(v_j), f(v_j)) = \lambda a_j$, luego $f : (V, \lambda g) \xrightarrow{\sim} (V, g)$ es isometr\'ia con $f(\mathscr{H}) = \mathscr{H}'$.
-            \item Si $\operatorname{sgn}(a'_0) = \operatorname{sgn}(a_0)$, por la Ley de Inercia de Sylvester las signaturas de $g|_{\mathscr{H}}$ y $g|_{\mathscr{H}'}$ coinciden ($(p_{\mathscr{H}}, q_{\mathscr{H}}) = (q_{\mathscr{H}}, p_{\mathscr{H}})$). Existe entonces una isometr\'ia $\tilde{\tau} : (\mathscr{H}, g|_{\mathscr{H}}) \xrightarrow{\sim} (\mathscr{H}', g|_{\mathscr{H}'})$, lo que reduce el problema al subcaso anterior con $\tilde{\lambda} = 1 > 0$ ($\mu = 1$).
+            \item Si $\operatorname{sgn}(a'_0) = -\operatorname{sgn}(a_0)$, entonces $\frac{\lambda a_0}{a'_0} > 0$. Tomando $\mu = \lambda$ y definiendo $f(v_0) = \sqrt{\frac{\lambda a_0}{a'_0}}\, v'_0$, $f(v_i) = v'_i$ ($i = 1, \ldots, m$), se cumple $g(f(v_j), f(v_j)) = \lambda a_j$, luego $f : (V, \lambda g) \xrightarrow{\sim} (V, g)$ es isometr\'ia con $f(\mathcal{H}) = \mathcal{H}'$.
+            \item Si $\operatorname{sgn}(a'_0) = \operatorname{sgn}(a_0)$, por la Ley de Inercia de Sylvester las signaturas de $g|_{\mathcal{H}}$ y $g|_{\mathcal{H}'}$ coinciden ($(p_{\mathcal{H}}, q_{\mathcal{H}}) = (q_{\mathcal{H}}, p_{\mathcal{H}})$). Existe entonces una isometr\'ia $\tilde{\tau} : (\mathcal{H}, g|_{\mathcal{H}}) \xrightarrow{\sim} (\mathcal{H}', g|_{\mathcal{H}'})$, lo que reduce el problema al subcaso anterior con $\tilde{\lambda} = 1 > 0$ ($\mu = 1$).
         \end{itemize}
     \end{itemize}
 
     \medskip
-    \noindent\textbf{Caso 2.} Como $g$ es no degenerada y $\dim \mathscr{H} = \dim V - 1$, se tiene $\dim \mathscr{H}^\perp = 1$. Al ser $\operatorname{rad}(g|_{\mathscr{H}}) = \mathscr{H} \cap \mathscr{H}^\perp \neq \{0\}$, necesariamente $\mathscr{H}^\perp \subset \mathscr{H}$ y $\operatorname{rad}(g|_{\mathscr{H}}) = \mathscr{H}^\perp = \langle e_1 \rangle$, donde $e_1 \neq 0$ es is\'otropo.
+    \noindent\textbf{Caso 2.} Como $g$ es no degenerada y $\dim \mathcal{H} = \dim V - 1$, se tiene $\dim \mathcal{H}^\perp = 1$. Al ser $\operatorname{rad}(g|_{\mathcal{H}}) = \mathcal{H} \cap \mathcal{H}^\perp \neq \{0\}$, necesariamente $\mathcal{H}^\perp \subset \mathcal{H}$ y $\operatorname{rad}(g|_{\mathcal{H}}) = \mathcal{H}^\perp = \langle e_1 \rangle$, donde $e_1 \neq 0$ es is\'otropo.
 
-    Tomando un suplementario $U$ de $\langle e_1 \rangle$ en $\mathscr{H}$, tenemos $\mathscr{H} = \langle e_1 \rangle \perp U$ con $g|_U$ no degenerada. Luego $V = U^\perp \perp U$, donde $U^\perp$ es no degenerado de dimensi\'on $2$ y contiene a $e_1$, por lo que $U^\perp = \Pi = \langle e_1, w_1 \rangle$ es un plano hiperb\'olico ($g(e_1, e_1) = g(w_1, w_1) = 0$, $g(e_1, w_1) = 1$). An\'alogamente, $\mathscr{H}' = \langle e'_1 \rangle \perp U'$ y $V = \Pi' \perp U'$, con $\Pi' = \langle e'_1, w'_1 \rangle$ plano hiperb\'olico.
+    Tomando un suplementario $U$ de $\langle e_1 \rangle$ en $\mathcal{H}$, tenemos $\mathcal{H} = \langle e_1 \rangle \perp U$ con $g|_U$ no degenerada. Luego $V = U^\perp \perp U$, donde $U^\perp$ es no degenerado de dimensi\'on $2$ y contiene a $e_1$, por lo que $U^\perp = \Pi = \langle e_1, w_1 \rangle$ es un plano hiperb\'olico ($g(e_1, e_1) = g(w_1, w_1) = 0$, $g(e_1, w_1) = 1$). An\'alogamente, $\mathcal{H}' = \langle e'_1 \rangle \perp U'$ y $V = \Pi' \perp U'$, con $\Pi' = \langle e'_1, w'_1 \rangle$ plano hiperb\'olico.
 
-    Como dos planos hiperb\'olicos son isom\'etricos ($\Pi \cong \Pi'$), por el Teorema de Cancelaci\'on de Witt existe una isometr\'ia $\psi : (U, g|_U) \xrightarrow{\sim} (U', g|_{U'})$. Definiendo $f : \Pi \perp U \to \Pi' \perp U'$ por $f(e_1) = e'_1$, $f(w_1) = w'_1$ y $f|_U = \psi$, resulta una isometr\'ia $f : (V, g) \xrightarrow{\sim} (V, g)$ ($\mu = 1$) tal que $f(\mathscr{H}) = \mathscr{H}'$.
+    Como dos planos hiperb\'olicos son isom\'etricos ($\Pi \cong \Pi'$), por el Teorema de Cancelaci\'on de Witt existe una isometr\'ia $\psi : (U, g|_U) \xrightarrow{\sim} (U', g|_{U'})$. Definiendo $f : \Pi \perp U \to \Pi' \perp U'$ por $f(e_1) = e'_1$, $f(w_1) = w'_1$ y $f|_U = \psi$, resulta una isometr\'ia $f : (V, g) \xrightarrow{\sim} (V, g)$ ($\mu = 1$) tal que $f(\mathcal{H}) = \mathcal{H}'$.
 
     \medskip
-    \noindent\textbf{Caso 3.} Sea $R \coloneqq \operatorname{rad} g \neq \{0\}$, $p : V \to \overline{V} \coloneqq V/R$ la proyecci\'on al cociente y $\bar{g}$ la m\'etrica no degenerada inducida en $\overline{V}$ ($g = p^* \bar{g}$). Para un hiperplano $\mathscr{H} \subset V$: si $R \not\subset \mathscr{H}$, entonces $R + \mathscr{H} = V$ y $\operatorname{rg}(g|_{\mathscr{H}}) = \operatorname{rg}(g)$; si $R \subset \mathscr{H}$, entonces $\overline{\mathscr{H}} \coloneqq p(\mathscr{H})$ es un hiperplano de $\overline{V}$ y $\operatorname{rg}(g|_{\mathscr{H}}) = \operatorname{rg}(\bar{g}|_{\overline{\mathscr{H}}}) < \operatorname{rg}(g)$. Como $\tau$ preserva el rango, hay dos subcasos:
+    \noindent\textbf{Caso 3.} Sea $R \coloneqq \operatorname{rad} g \neq \{0\}$, $p : V \to \overline{V} \coloneqq V/R$ la proyecci\'on al cociente y $\bar{g}$ la m\'etrica no degenerada inducida en $\overline{V}$ ($g = p^* \bar{g}$). Para un hiperplano $\mathcal{H} \subset V$: si $R \not\subset \mathcal{H}$, entonces $R + \mathcal{H} = V$ y $\operatorname{rg}(g|_{\mathcal{H}}) = \operatorname{rg}(g)$; si $R \subset \mathcal{H}$, entonces $\overline{\mathcal{H}} \coloneqq p(\mathcal{H})$ es un hiperplano de $\overline{V}$ y $\operatorname{rg}(g|_{\mathcal{H}}) = \operatorname{rg}(\bar{g}|_{\overline{\mathcal{H}}}) < \operatorname{rg}(g)$. Como $\tau$ preserva el rango, hay dos subcasos:
     \begin{itemize}
-        \item \emph{Subcaso 3a ($R \not\subset \mathscr{H}$ y $R \not\subset \mathscr{H}'$):} elegimos $u \in R \setminus \mathscr{H}$ y $u' \in R \setminus \mathscr{H}'$, de modo que $V = \langle u \rangle \perp \mathscr{H} = \langle u' \rangle \perp \mathscr{H}'$. La aplicaci\'on $f(c u + h) \coloneqq c u' + \tau(h)$ ($c \in \kk$, $h \in \mathscr{H}$) es una isometr\'ia $f : (V, \lambda g) \xrightarrow{\sim} (V, g)$ ($\mu = \lambda$) que cumple $f(\mathscr{H}) = \mathscr{H}'$.
+        \item \emph{Subcaso 3a ($R \not\subset \mathcal{H}$ y $R \not\subset \mathcal{H}'$):} elegimos $u \in R \setminus \mathcal{H}$ y $u' \in R \setminus \mathcal{H}'$, de modo que $V = \langle u \rangle \perp \mathcal{H} = \langle u' \rangle \perp \mathcal{H}'$. La aplicaci\'on $f(c u + h) \coloneqq c u' + \tau(h)$ ($c \in \kk$, $h \in \mathcal{H}$) es una isometr\'ia $f : (V, \lambda g) \xrightarrow{\sim} (V, g)$ ($\mu = \lambda$) que cumple $f(\mathcal{H}) = \mathcal{H}'$.
 
-        \item \emph{Subcaso 3b ($R \subset \mathscr{H}$ y $R \subset \mathscr{H}'$):} ahora $\overline{\mathscr{H}} = p(\mathscr{H})$ y $\overline{\mathscr{H}}' = p(\mathscr{H}')$ son hiperplanos de la geometr\'ia no degenerada $(\overline{V}, \bar{g})$. Como $\tau$ induce una isometr\'ia entre las partes no degeneradas $\overline{\mathscr{H}}/\operatorname{rad}(\bar{g}|_{\overline{\mathscr{H}}}) \cong \mathscr{H}/\operatorname{rad}(g|_{\mathscr{H}})$ y $\overline{\mathscr{H}}'/\operatorname{rad}(\bar{g}|_{\overline{\mathscr{H}}'}) \cong \mathscr{H}'/\operatorname{rad}(g|_{\mathscr{H}'})$ y sus radicales tienen la misma dimensi\'on, existe una isometr\'ia $\bar{\tau} : (\overline{\mathscr{H}}, \lambda \bar{g}|_{\overline{\mathscr{H}}}) \xrightarrow{\sim} (\overline{\mathscr{H}}', \bar{g}|_{\overline{\mathscr{H}}'})$.
+        \item \emph{Subcaso 3b ($R \subset \mathcal{H}$ y $R \subset \mathcal{H}'$):} ahora $\overline{\mathcal{H}} = p(\mathcal{H})$ y $\overline{\mathcal{H}}' = p(\mathcal{H}')$ son hiperplanos de la geometr\'ia no degenerada $(\overline{V}, \bar{g})$. Como $\tau$ induce una isometr\'ia entre las partes no degeneradas $\overline{\mathcal{H}}/\operatorname{rad}(\bar{g}|_{\overline{\mathcal{H}}}) \cong \mathcal{H}/\operatorname{rad}(g|_{\mathcal{H}})$ y $\overline{\mathcal{H}}'/\operatorname{rad}(\bar{g}|_{\overline{\mathcal{H}}'}) \cong \mathcal{H}'/\operatorname{rad}(g|_{\mathcal{H}'})$ y sus radicales tienen la misma dimensi\'on, existe una isometr\'ia $\bar{\tau} : (\overline{\mathcal{H}}, \lambda \bar{g}|_{\overline{\mathcal{H}}}) \xrightarrow{\sim} (\overline{\mathcal{H}}', \bar{g}|_{\overline{\mathcal{H}}'})$.
 
-        Aplicando los Casos 1 y 2 a $(\overline{V}, \bar{g})$, existen $\mu \in \kk^*$ y una isometr\'ia $\bar{f} : (\overline{V}, \mu \bar{g}) \xrightarrow{\sim} (\overline{V}, \bar{g})$ tal que $\bar{f}(\overline{\mathscr{H}}) = \overline{\mathscr{H}}'$. Tomando un suplementario $W$ de $R$ en $V$ ($V = R \oplus W$), definimos $f \in \operatorname{Aut}_{\kk}(V)$ por $f|_R = \operatorname{Id}_R$ y $f|_W = (p|_W)^{-1} \circ \bar{f} \circ p|_W$. Como $p \circ f = \bar{f} \circ p$, se verifica $f : (V, \mu g) \xrightarrow{\sim} (V, g)$ y $f(\mathscr{H}) = \mathscr{H}'$.
+        Aplicando los Casos 1 y 2 a $(\overline{V}, \bar{g})$, existen $\mu \in \kk^*$ y una isometr\'ia $\bar{f} : (\overline{V}, \mu \bar{g}) \xrightarrow{\sim} (\overline{V}, \bar{g})$ tal que $\bar{f}(\overline{\mathcal{H}}) = \overline{\mathcal{H}}'$. Tomando un suplementario $W$ de $R$ en $V$ ($V = R \oplus W$), definimos $f \in \operatorname{Aut}_{\kk}(V)$ por $f|_R = \operatorname{Id}_R$ y $f|_W = (p|_W)^{-1} \circ \bar{f} \circ p|_W$. Como $p \circ f = \bar{f} \circ p$, se verifica $f : (V, \mu g) \xrightarrow{\sim} (V, g)$ y $f(\mathcal{H}) = \mathcal{H}'$.
     \end{itemize}
 \end{dem}
 
